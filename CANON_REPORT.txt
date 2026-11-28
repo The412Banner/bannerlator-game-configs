@@ -1,9 +1,9 @@
-raw folders: 3062   total configs: 18223
+raw folders: 3062   total configs: 18222
 non-game (filtered out): 172
-MERGED canonical games (have appid): 2501
+MERGED canonical games (have appid): 2502
   folders collapsed by merge: 860
 still-unresolved real games (no appid): 753
-GAME-COUNT RATE: 2501/3254 = 77%  (vs 67% raw baseline)
+GAME-COUNT RATE: 2502/3255 = 77%  (vs 67% raw baseline)
 CONFIG-COVERAGE (matters for matching): 19018/20390 = 93%
 top-merged examples:
   appid 1665460: 24 folders, 116 configs, 27 devices  ['PES', 'PES_13', 'PES_2013']
