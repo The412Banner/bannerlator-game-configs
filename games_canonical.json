@@ -1120,6 +1120,14 @@
     ],
     "name": "F1 2020"
   },
+  "1080920": {
+    "config_count": 2,
+    "devices": [],
+    "folders": [
+      "GRID_2"
+    ],
+    "name": "Defense Grid 2 - Aftermath"
+  },
   "108600": {
     "config_count": 4,
     "devices": [],
@@ -9301,20 +9309,6 @@
     ],
     "name": "Minecraft Dungeons"
   },
-  "1675200": {
-    "config_count": 5,
-    "devices": [
-      {
-        "d": "Adreno__TM__825",
-        "m": "A024",
-        "s": "Adreno (TM) 825"
-      }
-    ],
-    "folders": [
-      "Steam"
-    ],
-    "name": "Steam Deck"
-  },
   "1676840": {
     "config_count": 1,
     "devices": [],
@@ -14441,6 +14435,20 @@
     ],
     "name": "Brothers: A Tale of Two Sons Remake"
   },
+  "2154900": {
+    "config_count": 1,
+    "devices": [
+      {
+        "d": "G52_MC2",
+        "m": "Mali",
+        "s": "Mali-G52 MC2"
+      }
+    ],
+    "folders": [
+      "Street_Fighter__6_Demo"
+    ],
+    "name": "Street Fighter 6 Demo"
+  },
   "2157560": {
     "config_count": 1,
     "devices": [
@@ -15811,7 +15819,7 @@
     "name": "Five Nights at Freddy's: Secret of the Mimic"
   },
   "221540": {
-    "config_count": 6,
+    "config_count": 4,
     "devices": [
       {
         "d": "ANGLE___Samsung_Xclipse_940__on_Vulkan_1_3_279_",
@@ -17108,7 +17116,7 @@
     "name": "Felvidek"
   },
   "2300320": {
-    "config_count": 5,
+    "config_count": 4,
     "devices": [
       {
         "d": "G52_MC2",
@@ -17119,17 +17127,11 @@
         "d": "G52",
         "m": "Mali",
         "s": "Mali-G52"
-      },
-      {
-        "d": "G720_MC7",
-        "m": "Mali",
-        "s": "Mali-G720 MC7"
       }
     ],
     "folders": [
       "FARMING_SIMULATOR_13_",
-      "Farming_Simulator_25",
-      "Farming_Simulator_25________________________________________"
+      "Farming_Simulator_25"
     ],
     "name": "Farming Simulator 25"
   },
@@ -26106,6 +26108,25 @@
     ],
     "name": "Destiny 2: The Edge of Fate"
   },
+  "3188660": {
+    "config_count": 4,
+    "devices": [
+      {
+        "d": "256",
+        "m": "8",
+        "s": "PowerVR B-Series BXM-8-256"
+      },
+      {
+        "d": "G57_MC2",
+        "m": "Mali",
+        "s": "Mali-G57 MC2"
+      }
+    ],
+    "folders": [
+      "Game"
+    ],
+    "name": "Motocross The Game"
+  },
   "3194360": {
     "config_count": 1,
     "devices": [
@@ -26266,7 +26287,7 @@
     "name": "Cursemark"
   },
   "3219630": {
-    "config_count": 16,
+    "config_count": 12,
     "devices": [
       {
         "d": "256",
@@ -26440,7 +26461,7 @@
     "name": "DRAGON BALL XENOVERSE"
   },
   "3240220": {
-    "config_count": 2536,
+    "config_count": 2548,
     "devices": [
       {
         "d": "G52_MC2",
@@ -27523,11 +27544,6 @@
         "s": "ANGLE ((Samsung Xclipse 540) on Vulkan 1.3.279)"
       },
       {
-        "d": "Adreno__TM__735",
-        "m": "24091RPADG",
-        "s": "Adreno (TM) 735"
-      },
-      {
         "d": "Adreno__TM__613",
         "m": "NX1",
         "s": "Adreno (TM) 613"
@@ -27808,11 +27824,6 @@
         "s": "PowerVR B-Series BXM-8-256"
       },
       {
-        "d": "Adreno__TM__710",
-        "m": "NX1",
-        "s": "Adreno (TM) 710"
-      },
-      {
         "d": "G610_MC6",
         "m": "Mali",
         "s": "Mali-G610 MC6"
@@ -27821,6 +27832,21 @@
         "d": "Adreno__TM__650",
         "m": "G781B",
         "s": "Adreno (TM) 650"
+      },
+      {
+        "d": "ANGLE___Samsung_Xclipse_940__on_Vulkan_1_3_304_",
+        "m": "S721B",
+        "s": "ANGLE ((Samsung Xclipse 940) on Vulkan 1.3.304)"
+      },
+      {
+        "d": "Adreno__TM__735",
+        "m": "24091RPADG",
+        "s": "Adreno (TM) 735"
+      },
+      {
+        "d": "Adreno__TM__710",
+        "m": "NX1",
+        "s": "Adreno (TM) 710"
       },
       {
         "d": "Adreno__TM__830",
@@ -29832,13 +29858,8 @@
     "name": "Stellar Blade\u2122"
   },
   "349040": {
-    "config_count": 96,
+    "config_count": 95,
     "devices": [
-      {
-        "d": "G615_MC2",
-        "m": "Mali",
-        "s": "Mali-G615 MC2"
-      },
       {
         "d": "Adreno__TM__730",
         "m": "motorola_edge_30_ultra",
@@ -29910,6 +29931,11 @@
         "s": "Adreno (TM) 720"
       },
       {
+        "d": "G615_MC2",
+        "m": "Mali",
+        "s": "Mali-G615 MC2"
+      },
+      {
         "d": "G78",
         "m": "Mali",
         "s": "Mali-G78"
@@ -29971,7 +29997,6 @@
       }
     ],
     "folders": [
-      "NARUTO_SHIPPUDEN_-_ULTIMATE_NINJA_STORM_4",
       "NARUTO_SHIPPUDEN__Ultimate_Ninja_STORM_4",
       "NARUTO_SHIPPUDEN_-_Ultimate_Ninja_STORM_4",
       "Naruto_Ultimate_Storm_4"
@@ -34357,6 +34382,20 @@
     ],
     "name": "My Winter Car"
   },
+  "4165910": {
+    "config_count": 5,
+    "devices": [
+      {
+        "d": "Adreno__TM__825",
+        "m": "A024",
+        "s": "Adreno (TM) 825"
+      }
+    ],
+    "folders": [
+      "Steam"
+    ],
+    "name": "Steam Machine"
+  },
   "418030": {
     "config_count": 1,
     "devices": [
@@ -35198,6 +35237,20 @@
       "Divinity_-_Original_Sin_2_-_Definitive_Edition"
     ],
     "name": "Divinity: Original Sin 2 - Definitive Edition"
+  },
+  "4354480": {
+    "config_count": 2,
+    "devices": [
+      {
+        "d": "G52_MC2",
+        "m": "Mali",
+        "s": "Mali-G52 MC2"
+      }
+    ],
+    "folders": [
+      "Project__home_Demo"
+    ],
+    "name": "Project: home Demo"
   },
   "435530": {
     "config_count": 1,
