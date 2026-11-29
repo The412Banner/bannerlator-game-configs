@@ -7329,7 +7329,7 @@
     "name": "Pico Park"
   },
   "15100": {
-    "config_count": 21,
+    "config_count": 22,
     "devices": [
       {
         "d": "Adreno__TM__650",
@@ -7370,6 +7370,11 @@
         "d": "Adreno__TM__720",
         "m": "I2218",
         "s": "Adreno (TM) 720"
+      },
+      {
+        "d": "Adreno__TM__735",
+        "m": "I2221",
+        "s": "Adreno (TM) 735"
       }
     ],
     "folders": [
@@ -13947,7 +13952,7 @@
     "name": "Tenebris Somnia"
   },
   "2124490": {
-    "config_count": 7,
+    "config_count": 8,
     "devices": [
       {
         "d": "Adreno__TM__840",
@@ -13972,6 +13977,7 @@
     ],
     "folders": [
       "SILENT_HILL_2",
+      "SILENT_HILL_3",
       "SilentHill"
     ],
     "name": "SILENT HILL 2"
@@ -15189,7 +15195,7 @@
     "name": "Train Simulator: New Zealand Kb Class Steam Loco Add-On"
   },
   "220240": {
-    "config_count": 133,
+    "config_count": 155,
     "devices": [
       {
         "d": "G52_MC2",
@@ -15370,6 +15376,11 @@
         "d": "Immortalis_MC11",
         "m": "G925",
         "s": "Mali-G925-Immortalis MC11"
+      },
+      {
+        "d": "G615_MC2",
+        "m": "Mali",
+        "s": "Mali-G615 MC2"
       },
       {
         "d": "Adreno__TM__740",
@@ -15909,7 +15920,7 @@
     "name": "THE KING OF FIGHTERS 2002 UNLIMITED MATCH"
   },
   "222480": {
-    "config_count": 18,
+    "config_count": 21,
     "devices": [
       {
         "d": "24040RN64Y",
@@ -15948,7 +15959,8 @@
       }
     ],
     "folders": [
-      "Resident_Evil_Revelations"
+      "Resident_Evil_Revelations",
+      "rerev"
     ],
     "name": "Resident Evil Revelations"
   },
@@ -23334,7 +23346,7 @@
     "name": "Decktamer Demo"
   },
   "287290": {
-    "config_count": 35,
+    "config_count": 32,
     "devices": [
       {
         "d": "G615_MC2",
@@ -23375,7 +23387,6 @@
     "folders": [
       "Resident_Evil_Revelations_2",
       "rerev2",
-      "rerev",
       "resident_revelations"
     ],
     "name": "Resident Evil Revelations 2"
@@ -26462,7 +26473,7 @@
     "name": "DRAGON BALL XENOVERSE"
   },
   "3240220": {
-    "config_count": 2555,
+    "config_count": 2557,
     "devices": [
       {
         "d": "G52_MC2",
@@ -27850,6 +27861,11 @@
         "s": "Adreno (TM) 618"
       },
       {
+        "d": "Adreno__TM__619",
+        "m": "moto_g62_5G",
+        "s": "Adreno (TM) 619"
+      },
+      {
         "d": "Adreno__TM__830",
         "m": "NX9",
         "s": "Adreno (TM) 830"
@@ -28719,7 +28735,7 @@
     "name": "Five Nights at Freddy's 2"
   },
   "33320": {
-    "config_count": 17,
+    "config_count": 18,
     "devices": [
       {
         "d": "G615_MC2",
@@ -28730,6 +28746,11 @@
         "d": "G720_MC7",
         "m": "Mali",
         "s": "Mali-G720 MC7"
+      },
+      {
+        "d": "Adreno__TM__710",
+        "m": "NX1",
+        "s": "Adreno (TM) 710"
       },
       {
         "d": "Adreno__TM__650",
@@ -36146,30 +36167,6 @@
     ],
     "name": "Halo Wars: Definitive Edition"
   },
-  "46": {
-    "config_count": 22,
-    "devices": [
-      {
-        "d": "Adreno__TM__642L",
-        "m": "2109119DG",
-        "s": "Adreno (TM) 642L"
-      },
-      {
-        "d": "G615_MC2",
-        "m": "Mali",
-        "s": "Mali-G615 MC2"
-      },
-      {
-        "d": "Adreno__TM__750",
-        "m": "S928B",
-        "s": "Adreno (TM) 750"
-      }
-    ],
-    "folders": [
-      "Far_Cry_3"
-    ],
-    "name": "Far Cry 3"
-  },
   "4600470": {
     "config_count": 1,
     "devices": [],
@@ -37283,6 +37280,11 @@
     "config_count": 11,
     "devices": [
       {
+        "d": "Adreno__TM__660",
+        "m": "Lenovo_L70081",
+        "s": "Adreno (TM) 660"
+      },
+      {
         "d": "Adreno__TM__610",
         "m": "23021RAAEG",
         "s": "Adreno (TM) 610"
@@ -37308,19 +37310,14 @@
         "s": "Adreno (TM) 735"
       },
       {
-        "d": "Adreno__TM__660",
-        "m": "Lenovo_L70081",
-        "s": "Adreno (TM) 660"
-      },
-      {
         "d": "G720_MC7",
         "m": "Mali",
         "s": "Mali-G720 MC7"
       }
     ],
     "folders": [
-      "State_of_Decay_2__Juggernaut_Edition",
       "State_of_Decay_2",
+      "State_of_Decay_2__Juggernaut_Edition",
       "StateOfDecay",
       "StateOfDecay2"
     ],
@@ -50327,14 +50324,6 @@
       "SHProto"
     ],
     "name": "Shproto"
-  },
-  "name:silent-hill-3": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "SILENT_HILL_3"
-    ],
-    "name": "Silent Hill 3"
   },
   "name:simpsons-hit-run": {
     "config_count": 1,
