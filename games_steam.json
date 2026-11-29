@@ -50,6 +50,10 @@
     "appid": 242050,
     "method": "alias"
   },
+  "ACFC": {
+    "appid": null,
+    "method": "unresolved"
+  },
   "ACOdyssey": {
     "appid": 812140,
     "method": "alias"
@@ -3159,6 +3163,12 @@
     "appid": 1324780,
     "method": "naive",
     "steam_name": "Easy Red 2"
+  },
+  "EclipseWitch_1_": {
+    "appid": 2952690,
+    "cover": "https://cdn.akamai.steamstatic.com/steam/apps/2952690/header.jpg",
+    "method": "fuzzy",
+    "steam_name": "Witch of Eclipse"
   },
   "Eiyuden_Chronicle__Hundred_Heroes": {
     "appid": 1658280,
@@ -9676,6 +9686,10 @@
     "appid": null,
     "method": "unresolved"
   },
+  "Ruby_Game_Scripting_System": {
+    "appid": null,
+    "method": "unresolved"
+  },
   "RuneScape__Dragonwilds": {
     "appid": 1374490,
     "method": "naive",
@@ -10680,6 +10694,12 @@
     "appid": 241540,
     "method": "naive",
     "steam_name": "State of Decay"
+  },
+  "State_of_Decay_2": {
+    "appid": 495420,
+    "cover": "https://cdn.akamai.steamstatic.com/steam/apps/495420/header.jpg",
+    "method": "naive",
+    "steam_name": "State of Decay 2: Juggernaut Edition"
   },
   "State_of_Decay_2__Juggernaut_Edition": {
     "appid": 495420,
@@ -12321,6 +12341,12 @@
     "appid": 1004750,
     "method": "naive",
     "steam_name": "WRC 8 FIA World Rally Championship"
+  },
+  "WRC_3": {
+    "appid": 2074090,
+    "cover": "https://cdn.akamai.steamstatic.com/steam/apps/2074090/header.jpg",
+    "method": "naive",
+    "steam_name": "WRC Generations - Porsche 911 GT3 RS RGT Extra liveries"
   },
   "WRC_5_FIA_World_Rally_Championship": {
     "appid": 354160,

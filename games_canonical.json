@@ -1947,14 +1947,6 @@
     ],
     "name": "Unpacking"
   },
-  "1138320": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "A51"
-    ],
-    "name": "AREA 51 - DEFENCE"
-  },
   "1139980": {
     "config_count": 1,
     "devices": [
@@ -4160,6 +4152,20 @@
     ],
     "name": "Beach Buggy Racing 2 - Island Adventure"
   },
+  "12320": {
+    "config_count": 2,
+    "devices": [
+      {
+        "d": "Adreno__TM__642L",
+        "m": "2109119DG",
+        "s": "Adreno (TM) 642L"
+      }
+    ],
+    "folders": [
+      "Sacred"
+    ],
+    "name": "Sacred Gold"
+  },
   "1232460": {
     "config_count": 1,
     "devices": [
@@ -6148,16 +6154,22 @@
     "name": "Marshmallow All The Way Home"
   },
   "1371980": {
-    "config_count": 2,
+    "config_count": 8,
     "devices": [
       {
         "d": "Adreno__TM__750",
         "m": "TB321FU",
         "s": "Adreno (TM) 750"
+      },
+      {
+        "d": "Adreno__TM__740",
+        "m": "CPH2447",
+        "s": "Adreno (TM) 740"
       }
     ],
     "folders": [
-      "No_Rest_for_the_Wicked"
+      "No_Rest_for_the_Wicked",
+      "re4"
     ],
     "name": "No Rest for the Wicked"
   },
@@ -7586,7 +7598,7 @@
     "name": "Grand Theft Auto: Vice City \u2013 The Definitive Edition"
   },
   "1547000": {
-    "config_count": 40,
+    "config_count": 41,
     "devices": [
       {
         "d": "Adreno__TM__825",
@@ -7627,6 +7639,11 @@
         "d": "Adreno__TM__750",
         "m": "NX769J",
         "s": "Adreno (TM) 750"
+      },
+      {
+        "d": "Adreno__TM__610",
+        "m": "23021RAAEG",
+        "s": "Adreno (TM) 610"
       },
       {
         "d": "MT6835",
@@ -8025,7 +8042,7 @@
     "name": "Selaco"
   },
   "1593500": {
-    "config_count": 192,
+    "config_count": 193,
     "devices": [
       {
         "d": "Adreno__TM__750",
@@ -8268,11 +8285,6 @@
         "s": "Adreno (TM) 730"
       },
       {
-        "d": "G57_MC2",
-        "m": "Mali",
-        "s": "Mali-G57 MC2"
-      },
-      {
         "d": "Adreno__TM__619",
         "m": "2201116PG",
         "s": "Adreno (TM) 619"
@@ -8301,6 +8313,11 @@
         "d": "G615_MC6",
         "m": "Mali",
         "s": "Mali-G615 MC6"
+      },
+      {
+        "d": "G57_MC2",
+        "m": "Mali",
+        "s": "Mali-G57 MC2"
       },
       {
         "d": "Adreno__TM__710",
@@ -9012,7 +9029,7 @@
     "name": "REPLACED"
   },
   "1665460": {
-    "config_count": 116,
+    "config_count": 117,
     "devices": [
       {
         "d": "Adreno__TM__610",
@@ -10481,12 +10498,17 @@
     "name": "Solarpunk\u2122"
   },
   "1805320": {
-    "config_count": 5,
+    "config_count": 7,
     "devices": [
       {
         "d": "Adreno__TM__722",
         "m": "motorola_edge_70",
         "s": "Adreno (TM) 722"
+      },
+      {
+        "d": "G720_MC7",
+        "m": "Mali",
+        "s": "Mali-G720 MC7"
       }
     ],
     "folders": [
@@ -12257,7 +12279,7 @@
     "name": "Wolfenstein: The New Order"
   },
   "201870": {
-    "config_count": 25,
+    "config_count": 26,
     "devices": [
       {
         "d": "G68_MC4",
@@ -12333,7 +12355,7 @@
     "name": "Dokimon"
   },
   "202170": {
-    "config_count": 80,
+    "config_count": 81,
     "devices": [
       {
         "d": "MT6878",
@@ -12937,7 +12959,7 @@
     "name": "Call of Juarez: Gunslinger"
   },
   "2050650": {
-    "config_count": 91,
+    "config_count": 85,
     "devices": [
       {
         "d": "G57_MC2",
@@ -13045,11 +13067,6 @@
         "s": "Adreno (TM) 840"
       },
       {
-        "d": "Adreno__TM__740",
-        "m": "CPH2447",
-        "s": "Adreno (TM) 740"
-      },
-      {
         "d": "Adreno__TM__660",
         "m": "S928B",
         "s": "Adreno (TM) 660"
@@ -13063,7 +13080,6 @@
       "Resident_Evil_4_",
       "Resident_Evil_4___Biohazard_4",
       "Resident_Evil_4_____________________________________________",
-      "re4",
       "resident_evil_4"
     ],
     "name": "Resident Evil 4"
@@ -13230,6 +13246,25 @@
       "THE_FINALS"
     ],
     "name": "THE FINALS"
+  },
+  "2074090": {
+    "config_count": 1,
+    "devices": [
+      {
+        "d": "Adreno__TM__830",
+        "m": "Odin3",
+        "s": "Adreno (TM) 830"
+      },
+      {
+        "d": "G710",
+        "m": "Mali",
+        "s": "Mali-G710"
+      }
+    ],
+    "folders": [
+      "WRC_3"
+    ],
+    "name": "WRC Generations - Porsche 911 GT3 RS RGT Extra liveries"
   },
   "207490": {
     "config_count": 3,
@@ -13912,7 +13947,7 @@
     "name": "Tenebris Somnia"
   },
   "2124490": {
-    "config_count": 8,
+    "config_count": 7,
     "devices": [
       {
         "d": "Adreno__TM__840",
@@ -13937,7 +13972,6 @@
     ],
     "folders": [
       "SILENT_HILL_2",
-      "SILENT_HILL_3",
       "SilentHill"
     ],
     "name": "SILENT HILL 2"
@@ -15155,7 +15189,7 @@
     "name": "Train Simulator: New Zealand Kb Class Steam Loco Add-On"
   },
   "220240": {
-    "config_count": 155,
+    "config_count": 133,
     "devices": [
       {
         "d": "G52_MC2",
@@ -15336,11 +15370,6 @@
         "d": "Immortalis_MC11",
         "m": "G925",
         "s": "Mali-G925-Immortalis MC11"
-      },
-      {
-        "d": "G615_MC2",
-        "m": "Mali",
-        "s": "Mali-G615 MC2"
       },
       {
         "d": "Adreno__TM__740",
@@ -15880,7 +15909,7 @@
     "name": "THE KING OF FIGHTERS 2002 UNLIMITED MATCH"
   },
   "222480": {
-    "config_count": 22,
+    "config_count": 18,
     "devices": [
       {
         "d": "24040RN64Y",
@@ -15919,9 +15948,7 @@
       }
     ],
     "folders": [
-      "Resident_Evil_Revelations",
-      "rerev",
-      "resident_revelations"
+      "Resident_Evil_Revelations"
     ],
     "name": "Resident Evil Revelations"
   },
@@ -16525,7 +16552,7 @@
     "name": "Warhammer 40,000: Dawn of War IV"
   },
   "227300": {
-    "config_count": 353,
+    "config_count": 354,
     "devices": [
       {
         "d": "PowerVR_Rogue_GE8320",
@@ -23153,7 +23180,7 @@
     "name": "SAW: Genesis"
   },
   "286690": {
-    "config_count": 41,
+    "config_count": 42,
     "devices": [
       {
         "d": "Adreno__TM__830",
@@ -23307,7 +23334,7 @@
     "name": "Decktamer Demo"
   },
   "287290": {
-    "config_count": 31,
+    "config_count": 35,
     "devices": [
       {
         "d": "G615_MC2",
@@ -23347,7 +23374,9 @@
     ],
     "folders": [
       "Resident_Evil_Revelations_2",
-      "rerev2"
+      "rerev2",
+      "rerev",
+      "resident_revelations"
     ],
     "name": "Resident Evil Revelations 2"
   },
@@ -24048,6 +24077,14 @@
       "Hades_II_Original_Soundtrack"
     ],
     "name": "Hades Ii Original Soundtrack"
+  },
+  "2952690": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "EclipseWitch_1_"
+    ],
+    "name": "Witch of Eclipse"
   },
   "2954840": {
     "config_count": 1,
@@ -25056,7 +25093,7 @@
     "name": "MotoGP\u212225"
   },
   "307780": {
-    "config_count": 54,
+    "config_count": 55,
     "devices": [
       {
         "d": "Adreno__TM__840",
@@ -26091,25 +26128,6 @@
     ],
     "name": "Destiny 2: The Edge of Fate"
   },
-  "3188660": {
-    "config_count": 4,
-    "devices": [
-      {
-        "d": "256",
-        "m": "8",
-        "s": "PowerVR B-Series BXM-8-256"
-      },
-      {
-        "d": "G57_MC2",
-        "m": "Mali",
-        "s": "Mali-G57 MC2"
-      }
-    ],
-    "folders": [
-      "Game"
-    ],
-    "name": "Motocross The Game"
-  },
   "3194360": {
     "config_count": 1,
     "devices": [
@@ -26270,7 +26288,7 @@
     "name": "Cursemark"
   },
   "3219630": {
-    "config_count": 12,
+    "config_count": 16,
     "devices": [
       {
         "d": "256",
@@ -26444,7 +26462,7 @@
     "name": "DRAGON BALL XENOVERSE"
   },
   "3240220": {
-    "config_count": 2549,
+    "config_count": 2555,
     "devices": [
       {
         "d": "G52_MC2",
@@ -27357,11 +27375,6 @@
         "s": "Adreno (TM) 610"
       },
       {
-        "d": "Adreno__TM__618",
-        "m": "Redmi_Note_9S",
-        "s": "Adreno (TM) 618"
-      },
-      {
         "d": "Adreno__TM__710",
         "m": "RMX3844",
         "s": "Adreno (TM) 710"
@@ -27830,6 +27843,11 @@
         "d": "Adreno__TM__710",
         "m": "NX1",
         "s": "Adreno (TM) 710"
+      },
+      {
+        "d": "Adreno__TM__618",
+        "m": "Redmi_Note_9S",
+        "s": "Adreno (TM) 618"
       },
       {
         "d": "Adreno__TM__830",
@@ -28326,14 +28344,6 @@
       "Heretic___Hexen"
     ],
     "name": "Heretic + Hexen"
-  },
-  "3287490": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "GBVSR"
-    ],
-    "name": "GBVSR - Deluxe Character Pass 2"
   },
   "3287520": {
     "config_count": 1,
@@ -30775,6 +30785,14 @@
     ],
     "name": "Mafia III: Definitive Edition"
   },
+  "3604390": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "GBVSR"
+    ],
+    "name": "GBVSR - Additional Character Set (Galleon)"
+  },
   "361420": {
     "config_count": 2,
     "devices": [
@@ -32710,20 +32728,6 @@
     ],
     "name": "TEKKEN 7"
   },
-  "3906660": {
-    "config_count": 2,
-    "devices": [
-      {
-        "d": "Adreno__TM__642L",
-        "m": "2109119DG",
-        "s": "Adreno (TM) 642L"
-      }
-    ],
-    "folders": [
-      "Sacred"
-    ],
-    "name": "Sacred 2 Remaster"
-  },
   "3907880": {
     "config_count": 1,
     "devices": [],
@@ -32747,7 +32751,7 @@
     "name": "Dementium: The Ward"
   },
   "391220": {
-    "config_count": 242,
+    "config_count": 243,
     "devices": [
       {
         "d": "Adreno__TM__650",
@@ -32758,6 +32762,11 @@
         "d": "Adreno__TM__619",
         "m": "moto_g45_5G",
         "s": "Adreno (TM) 619"
+      },
+      {
+        "d": "G615_MC6",
+        "m": "Mali",
+        "s": "Mali-G615 MC6"
       },
       {
         "d": "Pocket_FIT",
@@ -32833,11 +32842,6 @@
         "d": "Adreno__TM__825",
         "m": "25097RP43I",
         "s": "Adreno (TM) 825"
-      },
-      {
-        "d": "G615_MC6",
-        "m": "Mali",
-        "s": "Mali-G615 MC6"
       },
       {
         "d": "Adreno__TM__830",
@@ -35697,7 +35701,7 @@
     "name": "Farming Simulator 17"
   },
   "447040": {
-    "config_count": 32,
+    "config_count": 33,
     "devices": [
       {
         "d": "G720_MC7",
@@ -36141,6 +36145,30 @@
       "Halo_Wars__Definitive_Edition"
     ],
     "name": "Halo Wars: Definitive Edition"
+  },
+  "46": {
+    "config_count": 22,
+    "devices": [
+      {
+        "d": "Adreno__TM__642L",
+        "m": "2109119DG",
+        "s": "Adreno (TM) 642L"
+      },
+      {
+        "d": "G615_MC2",
+        "m": "Mali",
+        "s": "Mali-G615 MC2"
+      },
+      {
+        "d": "Adreno__TM__750",
+        "m": "S928B",
+        "s": "Adreno (TM) 750"
+      }
+    ],
+    "folders": [
+      "Far_Cry_3"
+    ],
+    "name": "Far Cry 3"
   },
   "4600470": {
     "config_count": 1,
@@ -37228,7 +37256,7 @@
     "name": "NARUTO STORM 4 : Road to Boruto Expansion"
   },
   "49520": {
-    "config_count": 6,
+    "config_count": 7,
     "devices": [
       {
         "d": "Adreno__TM__830",
@@ -37252,7 +37280,7 @@
     "name": "Borderlands 2"
   },
   "495420": {
-    "config_count": 10,
+    "config_count": 11,
     "devices": [
       {
         "d": "Adreno__TM__610",
@@ -37280,6 +37308,11 @@
         "s": "Adreno (TM) 735"
       },
       {
+        "d": "Adreno__TM__660",
+        "m": "Lenovo_L70081",
+        "s": "Adreno (TM) 660"
+      },
+      {
         "d": "G720_MC7",
         "m": "Mali",
         "s": "Mali-G720 MC7"
@@ -37287,6 +37320,7 @@
     ],
     "folders": [
       "State_of_Decay_2__Juggernaut_Edition",
+      "State_of_Decay_2",
       "StateOfDecay",
       "StateOfDecay2"
     ],
@@ -37997,6 +38031,14 @@
       "Hello_Neighbor"
     ],
     "name": "Hello Neighbor"
+  },
+  "5224540": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "A51"
+    ],
+    "name": "AREA 51: The Awakening"
   },
   "524220": {
     "config_count": 20,
@@ -41535,7 +41577,7 @@
     "name": "Five Nights at Freddy's: Security Breach"
   },
   "750920": {
-    "config_count": 23,
+    "config_count": 25,
     "devices": [
       {
         "d": "SM8850",
@@ -41576,6 +41618,16 @@
         "d": "Adreno__TM__825",
         "m": "25053PC47G",
         "s": "Adreno (TM) 825"
+      },
+      {
+        "d": "Adreno__TM__830",
+        "m": "2410DPN6CC",
+        "s": "Adreno (TM) 830"
+      },
+      {
+        "d": "Adreno__TM__830",
+        "m": "NX789J_V1B",
+        "s": "Adreno (TM) 830"
       },
       {
         "d": "Adreno__TM__650",
@@ -47822,7 +47874,7 @@
     "name": "PES 2012"
   },
   "name:pes-2013": {
-    "config_count": 3390,
+    "config_count": 3396,
     "devices": [
       {
         "d": "G52_MC2",
@@ -48650,11 +48702,6 @@
         "s": "Adreno (TM) 730"
       },
       {
-        "d": "G76",
-        "m": "Mali",
-        "s": "Mali-G76"
-      },
-      {
         "d": "Adreno__TM__610",
         "m": "23021RAAEG",
         "s": "Adreno (TM) 610"
@@ -48725,11 +48772,6 @@
         "s": "Adreno (TM) 610"
       },
       {
-        "d": "G615_MC6",
-        "m": "Mali",
-        "s": "Mali-G615 MC6"
-      },
-      {
         "d": "Adreno__TM__710",
         "m": "25118PC98G",
         "s": "Adreno (TM) 710"
@@ -48795,11 +48837,6 @@
         "s": "Adreno (TM) 710"
       },
       {
-        "d": "G68",
-        "m": "Mali",
-        "s": "Mali-G68"
-      },
-      {
         "d": "Adreno__TM__650",
         "m": "G781B",
         "s": "Adreno (TM) 650"
@@ -48830,11 +48867,6 @@
         "s": "Mali-G615 MC2"
       },
       {
-        "d": "G57_MC2",
-        "m": "Mali",
-        "s": "Mali-G57 MC2"
-      },
-      {
         "d": "Adreno__TM__610",
         "m": "moto_e_7__plus",
         "s": "Adreno (TM) 610"
@@ -48858,6 +48890,26 @@
         "d": "Adreno__TM__610",
         "m": "moto_g52",
         "s": "Adreno (TM) 610"
+      },
+      {
+        "d": "G615_MC6",
+        "m": "Mali",
+        "s": "Mali-G615 MC6"
+      },
+      {
+        "d": "G57_MC2",
+        "m": "Mali",
+        "s": "Mali-G57 MC2"
+      },
+      {
+        "d": "G76",
+        "m": "Mali",
+        "s": "Mali-G76"
+      },
+      {
+        "d": "G68",
+        "m": "Mali",
+        "s": "Mali-G68"
       },
       {
         "d": "Adreno__TM__740",
@@ -50275,6 +50327,14 @@
       "SHProto"
     ],
     "name": "Shproto"
+  },
+  "name:silent-hill-3": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "SILENT_HILL_3"
+    ],
+    "name": "Silent Hill 3"
   },
   "name:simpsons-hit-run": {
     "config_count": 1,
