@@ -15887,7 +15887,7 @@
     "name": "Five Nights at Freddy's: Secret of the Mimic"
   },
   "221540": {
-    "config_count": 6,
+    "config_count": 4,
     "devices": [
       {
         "d": "ANGLE___Samsung_Xclipse_940__on_Vulkan_1_3_279_",
@@ -19673,9 +19673,10 @@
     "name": "Command & Conquer\u2122 3: Kane\u2019s Wrath"
   },
   "248140": {
-    "config_count": 1,
+    "config_count": 3,
     "devices": [],
     "folders": [
+      "GRID_2",
       "grid2"
     ],
     "name": "GRID 2 Demo"
@@ -31689,7 +31690,7 @@
     "name": "Bruisers 2D Boxing"
   },
   "374320": {
-    "config_count": 46,
+    "config_count": 49,
     "devices": [
       {
         "d": "Adreno__TM__710",
@@ -31780,6 +31781,11 @@
         "d": "Adreno__TM__650",
         "m": "Retroid_Pocket_Flip2",
         "s": "Adreno (TM) 650"
+      },
+      {
+        "d": "Adreno__TM__660",
+        "m": "S928B",
+        "s": "Adreno (TM) 660"
       }
     ],
     "folders": [
@@ -31790,7 +31796,8 @@
       "DARK_SOULS_III",
       "DarkSoulsII",
       "DarkSoulsIII",
-      "Dark_Souls_III"
+      "Dark_Souls_III",
+      "Dark_Souls_Remastered"
     ],
     "name": "DARK SOULS\u2122 III"
   },
@@ -39152,7 +39159,7 @@
     "name": "Dota 2"
   },
   "570940": {
-    "config_count": 57,
+    "config_count": 54,
     "devices": [
       {
         "d": "G57",
@@ -39273,18 +39280,12 @@
         "d": "Adreno__TM__810",
         "m": "NX1",
         "s": "Adreno (TM) 810"
-      },
-      {
-        "d": "Adreno__TM__660",
-        "m": "S928B",
-        "s": "Adreno (TM) 660"
       }
     ],
     "folders": [
       "DARK_SOULS__REMASTERED",
       "DARK_SOULS___REMASTERED",
-      "DARK_SOULS_-_REMASTERED",
-      "Dark_Souls_Remastered"
+      "DARK_SOULS_-_REMASTERED"
     ],
     "name": "DARK SOULS\u2122: REMASTERED"
   },
