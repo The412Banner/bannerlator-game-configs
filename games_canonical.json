@@ -3265,7 +3265,7 @@
     "name": "Bully: Scholarship Edition"
   },
   "12210": {
-    "config_count": 516,
+    "config_count": 517,
     "devices": [
       {
         "d": "ANGLE___Samsung_Xclipse_960__on_Vulkan_1_4_304_",
@@ -3723,14 +3723,14 @@
         "s": "Adreno (TM) 710"
       },
       {
-        "d": "Adreno__TM__610",
-        "m": "V2434",
-        "s": "Adreno (TM) 610"
-      },
-      {
         "d": "G57_MC2",
         "m": "Mali",
         "s": "Mali-G57 MC2"
+      },
+      {
+        "d": "Adreno__TM__610",
+        "m": "V2434",
+        "s": "Adreno (TM) 610"
       },
       {
         "d": "Adreno__TM__735",
@@ -5701,7 +5701,7 @@
     "name": "Sons Of The Forest"
   },
   "1328660": {
-    "config_count": 12,
+    "config_count": 13,
     "devices": [
       {
         "d": "Adreno__TM__740",
@@ -5724,7 +5724,8 @@
       "Need_For_Speed_Hot_Pursuit_",
       "Need_for_Speed__Hot_Pursuit_",
       "Need_for_Speed__Hot_Pursuit_Remastered",
-      "Need_for_Speed_Hot_Pursuit"
+      "Need_for_Speed_Hot_Pursuit",
+      "Need_for_Speed_Hot_Pursuit_2010"
     ],
     "name": "Need for Speed\u2122 Hot Pursuit Remastered"
   },
@@ -14083,7 +14084,7 @@
     "name": "Outcore: Desktop Adventure: The Amazing Super Duper Ultra Hyper Mama Mia Papa Pipa Wawa Wee Waa Five Shekel Kosher Falafel Deluxe Extra Sugoi Mega Kawaii Gold Diamond Nirosta Plastic Director's Cut Special Edition Supporter Pack Plus PLUS"
   },
   "2129530": {
-    "config_count": 13,
+    "config_count": 14,
     "devices": [
       {
         "d": "G57",
@@ -15970,7 +15971,7 @@
     "name": "THE KING OF FIGHTERS 2002 UNLIMITED MATCH"
   },
   "222480": {
-    "config_count": 22,
+    "config_count": 21,
     "devices": [
       {
         "d": "24040RN64Y",
@@ -16010,8 +16011,7 @@
     ],
     "folders": [
       "Resident_Evil_Revelations",
-      "rerev",
-      "resident_revelations"
+      "rerev"
     ],
     "name": "Resident Evil Revelations"
   },
@@ -20789,6 +20789,14 @@
     ],
     "name": "Promise Mascot Agency"
   },
+  "2590240": {
+    "config_count": 2,
+    "devices": [],
+    "folders": [
+      "metro"
+    ],
+    "name": "METRO 2039"
+  },
   "2592160": {
     "config_count": 8,
     "devices": [
@@ -23408,7 +23416,7 @@
     "name": "Decktamer Demo"
   },
   "287290": {
-    "config_count": 31,
+    "config_count": 32,
     "devices": [
       {
         "d": "G615_MC2",
@@ -23448,7 +23456,8 @@
     ],
     "folders": [
       "Resident_Evil_Revelations_2",
-      "rerev2"
+      "rerev2",
+      "resident_revelations"
     ],
     "name": "Resident Evil Revelations 2"
   },
@@ -23824,7 +23833,7 @@
     "name": "Terrible Lizards"
   },
   "292030": {
-    "config_count": 20,
+    "config_count": 21,
     "devices": [
       {
         "d": "Adreno__TM__830",
@@ -23857,6 +23866,11 @@
         "s": "Adreno (TM) 830"
       },
       {
+        "d": "Adreno__TM__750",
+        "m": "V2425A",
+        "s": "Adreno (TM) 750"
+      },
+      {
         "d": "G57_MC2",
         "m": "Mali",
         "s": "Mali-G57 MC2"
@@ -23885,6 +23899,7 @@
       "The_Witcher_3_-_Wild_Hunt_-_Complete_Edition",
       "The_Witcher_3_-_Wild_Hunt_-_Game_of_the_Year_Edition",
       "The_Witcher_3_-_Wild_Hunt___Remastered",
+      "Witcher_1",
       "_Witcher",
       "witcher3"
     ],
@@ -30523,16 +30538,42 @@
     "name": "Money Simulator: Brokeville (Free Prologue)"
   },
   "3558670": {
-    "config_count": 4,
+    "config_count": 20,
     "devices": [
       {
         "d": "G57_MC4",
         "m": "Mali",
         "s": "Mali-G57 MC4"
+      },
+      {
+        "d": "Adreno__TM__610",
+        "m": "moto_g42",
+        "s": "Adreno (TM) 610"
+      },
+      {
+        "d": "Adreno__TM__730",
+        "m": "CPH2521",
+        "s": "Adreno (TM) 730"
+      },
+      {
+        "d": "Adreno__TM__830",
+        "m": "V2408A",
+        "s": "Adreno (TM) 830"
+      },
+      {
+        "d": "G57_MC2",
+        "m": "Mali",
+        "s": "Mali-G57 MC2"
+      },
+      {
+        "d": "Adreno__TM__810",
+        "m": "RMX5079",
+        "s": "Adreno (TM) 810"
       }
     ],
     "folders": [
-      "Atla"
+      "Atla",
+      "TombRaider"
     ],
     "name": "Tomb Raider: Legacy of Atlantis"
   },
@@ -32256,6 +32297,14 @@
     ],
     "name": "BEYBLADE X EVOBATTLE"
   },
+  "3825560": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "Fairy_Land"
+    ],
+    "name": "Fairy Land"
+  },
   "3825870": {
     "config_count": 1,
     "devices": [
@@ -32797,7 +32846,7 @@
     "name": "Dementium: The Ward"
   },
   "391220": {
-    "config_count": 259,
+    "config_count": 243,
     "devices": [
       {
         "d": "Adreno__TM__650",
@@ -33148,26 +33197,6 @@
         "d": "G57",
         "m": "Mali",
         "s": "Mali-G57"
-      },
-      {
-        "d": "Adreno__TM__610",
-        "m": "moto_g42",
-        "s": "Adreno (TM) 610"
-      },
-      {
-        "d": "Adreno__TM__730",
-        "m": "CPH2521",
-        "s": "Adreno (TM) 730"
-      },
-      {
-        "d": "Adreno__TM__830",
-        "m": "V2408A",
-        "s": "Adreno (TM) 830"
-      },
-      {
-        "d": "Adreno__TM__810",
-        "m": "RMX5079",
-        "s": "Adreno (TM) 810"
       }
     ],
     "folders": [
@@ -33175,8 +33204,7 @@
       "Rise_of_the_Tomb_Raider_",
       "Tomb_Raider",
       "Tomb_Raider_-_Definitive_Edition",
-      "Tomb_Raider_________________________________________________",
-      "TombRaider"
+      "Tomb_Raider_________________________________________________"
     ],
     "name": "Rise of the Tomb Raider\u2122"
   },
@@ -34197,7 +34225,7 @@
     "name": "SENRAN KAGURA SHINOVI VERSUS"
   },
   "412020": {
-    "config_count": 6,
+    "config_count": 4,
     "devices": [
       {
         "d": "Adreno__TM__825",
@@ -34207,8 +34235,7 @@
     ],
     "folders": [
       "Metro_Exodus",
-      "MetroExodus",
-      "metro"
+      "MetroExodus"
     ],
     "name": "Metro Exodus"
   },
@@ -39942,7 +39969,7 @@
     "name": "Fallout 4 VR"
   },
   "612880": {
-    "config_count": 11,
+    "config_count": 12,
     "devices": [
       {
         "d": "Adreno__TM__830",
@@ -43067,6 +43094,14 @@
       "SuperSeducer"
     ],
     "name": "Super Seducer 2 - Advanced Seduction Tactics"
+  },
+  "865360": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "We_Were_Here_Together"
+    ],
+    "name": "We Were Here Together"
   },
   "865940": {
     "config_count": 1,
@@ -50982,28 +51017,6 @@
     ],
     "name": "Wasteland 3 Colorado Survival Gear Dlc"
   },
-  "name:we-were-here-together": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "We_Were_Here_Together"
-    ],
-    "name": "We Were Here Together"
-  },
-  "name:witcher-1": {
-    "config_count": 1,
-    "devices": [
-      {
-        "d": "Adreno__TM__750",
-        "m": "V2425A",
-        "s": "Adreno (TM) 750"
-      }
-    ],
-    "folders": [
-      "Witcher_1"
-    ],
-    "name": "Witcher 1"
-  },
   "name:wizard-school-exchange-student": {
     "config_count": 1,
     "devices": [],
@@ -51011,14 +51024,6 @@
       "Wizard_School_Exchange_Student"
     ],
     "name": "Wizard School Exchange Student"
-  },
-  "name:wolfenstein-2009": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "Wolfenstein__2009_"
-    ],
-    "name": "Wolfenstein 2009"
   },
   "name:wwe-2k22": {
     "config_count": 1,
