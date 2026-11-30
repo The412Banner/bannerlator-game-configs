@@ -917,7 +917,7 @@
     "name": "Terraria"
   },
   "1057090": {
-    "config_count": 10,
+    "config_count": 11,
     "devices": [
       {
         "d": "Adreno__TM__610",
@@ -958,10 +958,16 @@
         "d": "Adreno__TM__740",
         "m": "2211133C",
         "s": "Adreno (TM) 740"
+      },
+      {
+        "d": "Adreno__TM__740",
+        "m": "S928B",
+        "s": "Adreno (TM) 740"
       }
     ],
     "folders": [
       "Ori_and_the_Will_of_the_Wisps",
+      "Ori",
       "Ori_and_the_will_of_the_wisps"
     ],
     "name": "Ori and the Will of the Wisps"
@@ -1118,14 +1124,6 @@
       "F1_2020"
     ],
     "name": "F1 2020"
-  },
-  "1080920": {
-    "config_count": 2,
-    "devices": [],
-    "folders": [
-      "GRID_2"
-    ],
-    "name": "Defense Grid 2 - Aftermath"
   },
   "108600": {
     "config_count": 4,
@@ -3000,6 +2998,14 @@
       "NARAKA__BLADEPOINT"
     ],
     "name": "NARAKA: BLADEPOINT"
+  },
+  "1203620": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "Enshrouded"
+    ],
+    "name": "Enshrouded"
   },
   "1203710": {
     "config_count": 1,
@@ -5912,6 +5918,14 @@
     ],
     "name": "DRACU-RIOT!"
   },
+  "1340720": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "StateOfDecay"
+    ],
+    "name": "State of Decay 3"
+  },
   "1343240": {
     "config_count": 2,
     "devices": [
@@ -6161,22 +6175,16 @@
     "name": "Marshmallow All The Way Home"
   },
   "1371980": {
-    "config_count": 8,
+    "config_count": 2,
     "devices": [
       {
         "d": "Adreno__TM__750",
         "m": "TB321FU",
         "s": "Adreno (TM) 750"
-      },
-      {
-        "d": "Adreno__TM__740",
-        "m": "CPH2447",
-        "s": "Adreno (TM) 740"
       }
     ],
     "folders": [
-      "No_Rest_for_the_Wicked",
-      "re4"
+      "No_Rest_for_the_Wicked"
     ],
     "name": "No Rest for the Wicked"
   },
@@ -7092,7 +7100,7 @@
     "name": "Lords of the Fallen"
   },
   "1506830": {
-    "config_count": 125,
+    "config_count": 127,
     "devices": [
       {
         "d": "Adreno__TM__735",
@@ -7275,6 +7283,11 @@
         "s": "Adreno (TM) 710"
       },
       {
+        "d": "Adreno__TM__830",
+        "m": "AN10",
+        "s": "Adreno (TM) 830"
+      },
+      {
         "d": "Adreno__TM__710",
         "m": "CPH2743",
         "s": "Adreno (TM) 710"
@@ -7336,7 +7349,7 @@
     "name": "Pico Park"
   },
   "15100": {
-    "config_count": 23,
+    "config_count": 24,
     "devices": [
       {
         "d": "Adreno__TM__650",
@@ -11563,7 +11576,7 @@
     "name": "Darkest Dungeon\u00ae II"
   },
   "1941540": {
-    "config_count": 2,
+    "config_count": 3,
     "devices": [
       {
         "d": "Adreno__TM__830",
@@ -12971,7 +12984,7 @@
     "name": "Call of Juarez: Gunslinger"
   },
   "2050650": {
-    "config_count": 85,
+    "config_count": 91,
     "devices": [
       {
         "d": "G57_MC2",
@@ -13079,6 +13092,11 @@
         "s": "Adreno (TM) 840"
       },
       {
+        "d": "Adreno__TM__740",
+        "m": "CPH2447",
+        "s": "Adreno (TM) 740"
+      },
+      {
         "d": "Adreno__TM__660",
         "m": "S928B",
         "s": "Adreno (TM) 660"
@@ -13092,6 +13110,7 @@
       "Resident_Evil_4_",
       "Resident_Evil_4___Biohazard_4",
       "Resident_Evil_4_____________________________________________",
+      "re4",
       "resident_evil_4"
     ],
     "name": "Resident Evil 4"
@@ -15849,7 +15868,7 @@
     "name": "Five Nights at Freddy's: Secret of the Mimic"
   },
   "221540": {
-    "config_count": 4,
+    "config_count": 6,
     "devices": [
       {
         "d": "ANGLE___Samsung_Xclipse_940__on_Vulkan_1_3_279_",
@@ -15932,7 +15951,7 @@
     "name": "THE KING OF FIGHTERS 2002 UNLIMITED MATCH"
   },
   "222480": {
-    "config_count": 21,
+    "config_count": 22,
     "devices": [
       {
         "d": "24040RN64Y",
@@ -15972,7 +15991,8 @@
     ],
     "folders": [
       "Resident_Evil_Revelations",
-      "rerev"
+      "rerev",
+      "resident_revelations"
     ],
     "name": "Resident Evil Revelations"
   },
@@ -16576,7 +16596,7 @@
     "name": "Warhammer 40,000: Dawn of War IV"
   },
   "227300": {
-    "config_count": 358,
+    "config_count": 360,
     "devices": [
       {
         "d": "PowerVR_Rogue_GE8320",
@@ -16899,11 +16919,6 @@
         "s": "Adreno (TM) 830"
       },
       {
-        "d": "G615_MC6",
-        "m": "Mali",
-        "s": "Mali-G615 MC6"
-      },
-      {
         "d": "G76_MC4",
         "m": "Mali",
         "s": "Mali-G76 MC4"
@@ -16934,11 +16949,6 @@
         "s": "Mali-G68"
       },
       {
-        "d": "G57_MC2",
-        "m": "Mali",
-        "s": "Mali-G57 MC2"
-      },
-      {
         "d": "Adreno__TM__642L",
         "m": "22101320G",
         "s": "Adreno (TM) 642L"
@@ -16947,6 +16957,16 @@
         "d": "Adreno__TM__619",
         "m": "2201116PG",
         "s": "Adreno (TM) 619"
+      },
+      {
+        "d": "G615_MC6",
+        "m": "Mali",
+        "s": "Mali-G615 MC6"
+      },
+      {
+        "d": "G57_MC2",
+        "m": "Mali",
+        "s": "Mali-G57 MC2"
       },
       {
         "d": "PowerVR_Rogue_GE8320",
@@ -20750,6 +20770,14 @@
     ],
     "name": "Promise Mascot Agency"
   },
+  "2590240": {
+    "config_count": 2,
+    "devices": [],
+    "folders": [
+      "metro"
+    ],
+    "name": "METRO 2039"
+  },
   "2592160": {
     "config_count": 8,
     "devices": [
@@ -23214,7 +23242,7 @@
     "name": "SAW: Genesis"
   },
   "286690": {
-    "config_count": 43,
+    "config_count": 44,
     "devices": [
       {
         "d": "Adreno__TM__830",
@@ -23306,7 +23334,8 @@
       "Metro_2033",
       "Metro_2033_Redux",
       "Metro_2033_Redux____________________________________________",
-      "Metro_Redux"
+      "Metro_Redux",
+      "Metro_2033__________________________________________________"
     ],
     "name": "METRO 2033 Redux"
   },
@@ -23368,7 +23397,7 @@
     "name": "Decktamer Demo"
   },
   "287290": {
-    "config_count": 32,
+    "config_count": 31,
     "devices": [
       {
         "d": "G615_MC2",
@@ -23408,8 +23437,7 @@
     ],
     "folders": [
       "Resident_Evil_Revelations_2",
-      "rerev2",
-      "resident_revelations"
+      "rerev2"
     ],
     "name": "Resident Evil Revelations 2"
   },
@@ -28752,7 +28780,7 @@
     "name": "Five Nights at Freddy's 2"
   },
   "33320": {
-    "config_count": 18,
+    "config_count": 19,
     "devices": [
       {
         "d": "G615_MC2",
@@ -28788,7 +28816,8 @@
     "folders": [
       "Prince_of_Persia_-_The_Forgotten_Sands",
       "Prince_of_Persia_-_The_Forgotten_Sands______________________",
-      "Prince_of_Persia_the_Forgotten_Sands"
+      "Prince_of_Persia_the_Forgotten_Sands",
+      "Prince_of_Persia__The_Forgotten_Sands"
     ],
     "name": "Prince of Persia: The Forgotten Sands\u2122"
   },
@@ -34077,14 +34106,6 @@
     ],
     "name": "BioShock\u2122 2 Remastered"
   },
-  "40990": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "Mafia"
-    ],
-    "name": "Mafia"
-  },
   "4100940": {
     "config_count": 9,
     "devices": [
@@ -34160,7 +34181,7 @@
     "name": "SENRAN KAGURA SHINOVI VERSUS"
   },
   "412020": {
-    "config_count": 6,
+    "config_count": 4,
     "devices": [
       {
         "d": "Adreno__TM__825",
@@ -34170,8 +34191,7 @@
     ],
     "folders": [
       "Metro_Exodus",
-      "MetroExodus",
-      "metro"
+      "MetroExodus"
     ],
     "name": "Metro Exodus"
   },
@@ -34860,25 +34880,6 @@
       "Milki_Delivery"
     ],
     "name": "Milki Delivery"
-  },
-  "4264000": {
-    "config_count": 1,
-    "devices": [
-      {
-        "d": "Adreno__TM__740",
-        "m": "2211133C",
-        "s": "Adreno (TM) 740"
-      },
-      {
-        "d": "Adreno__TM__740",
-        "m": "S928B",
-        "s": "Adreno (TM) 740"
-      }
-    ],
-    "folders": [
-      "Ori"
-    ],
-    "name": "Orion Blue"
   },
   "4265410": {
     "config_count": 1,
@@ -35973,7 +35974,7 @@
     "name": "Zenonia 1"
   },
   "454650": {
-    "config_count": 8,
+    "config_count": 7,
     "devices": [
       {
         "d": "G57_MC2",
@@ -35997,8 +35998,7 @@
       }
     ],
     "folders": [
-      "DRAGON_BALL_XENOVERSE_2",
-      "DragonBall_XenoVerse"
+      "DRAGON_BALL_XENOVERSE_2"
     ],
     "name": "DRAGON BALL XENOVERSE 2"
   },
@@ -37314,7 +37314,7 @@
     "name": "Borderlands 2"
   },
   "495420": {
-    "config_count": 11,
+    "config_count": 10,
     "devices": [
       {
         "d": "Adreno__TM__660",
@@ -37355,7 +37355,6 @@
     "folders": [
       "State_of_Decay_2",
       "State_of_Decay_2__Juggernaut_Edition",
-      "StateOfDecay",
       "StateOfDecay2"
     ],
     "name": "State of Decay 2: Juggernaut Edition"
@@ -39495,6 +39494,14 @@
       "Counter_Strike_1_6__________________________________________"
     ],
     "name": "Fantasy Grounds - CS1 After Winter's Dark: Aihrde Setting (Castles & Crusades)"
+  },
+  "59191": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "DragonBall_XenoVerse"
+    ],
+    "name": "DRAGONBALL XENOVERSE Bundle Edition"
   },
   "593280": {
     "config_count": 1,
