@@ -214,7 +214,7 @@
     "name": "The Long Drive"
   },
   "10180": {
-    "config_count": 53,
+    "config_count": 54,
     "devices": [
       {
         "d": "Adreno__TM__710",
@@ -340,6 +340,11 @@
         "d": "Adreno__TM__720",
         "m": "NX9",
         "s": "Adreno (TM) 720"
+      },
+      {
+        "d": "Adreno__TM__810",
+        "m": "RMX5051",
+        "s": "Adreno (TM) 810"
       }
     ],
     "folders": [
@@ -912,7 +917,7 @@
     "name": "Terraria"
   },
   "1057090": {
-    "config_count": 11,
+    "config_count": 10,
     "devices": [
       {
         "d": "Adreno__TM__610",
@@ -953,16 +958,10 @@
         "d": "Adreno__TM__740",
         "m": "2211133C",
         "s": "Adreno (TM) 740"
-      },
-      {
-        "d": "Adreno__TM__740",
-        "m": "S928B",
-        "s": "Adreno (TM) 740"
       }
     ],
     "folders": [
       "Ori_and_the_Will_of_the_Wisps",
-      "Ori",
       "Ori_and_the_will_of_the_wisps"
     ],
     "name": "Ori and the Will of the Wisps"
@@ -3252,7 +3251,7 @@
     "name": "Bully: Scholarship Edition"
   },
   "12210": {
-    "config_count": 512,
+    "config_count": 513,
     "devices": [
       {
         "d": "ANGLE___Samsung_Xclipse_960__on_Vulkan_1_4_304_",
@@ -4319,7 +4318,7 @@
     "name": "Mass Effect\u2122 3 N7 Digital Deluxe Edition (2012)"
   },
   "1238060": {
-    "config_count": 16,
+    "config_count": 17,
     "devices": [
       {
         "d": "Adreno__TM__750",
@@ -7329,7 +7328,7 @@
     "name": "Pico Park"
   },
   "15100": {
-    "config_count": 22,
+    "config_count": 23,
     "devices": [
       {
         "d": "Adreno__TM__650",
@@ -7696,7 +7695,7 @@
     "name": "Grand Theft Auto: San Andreas \u2013 The Definitive Edition"
   },
   "1551360": {
-    "config_count": 16,
+    "config_count": 17,
     "devices": [
       {
         "d": "Adreno__TM__750",
@@ -7712,11 +7711,6 @@
         "d": "G57_MC2",
         "m": "Mali",
         "s": "Mali-G57 MC2"
-      },
-      {
-        "d": "G52_MC2",
-        "m": "Mali",
-        "s": "Mali-G52 MC2"
       },
       {
         "d": "Adreno__TM__830",
@@ -7742,6 +7736,11 @@
         "d": "ANGLE___Samsung_Xclipse_530__on_Vulkan_1_3_279_",
         "m": "A556E",
         "s": "ANGLE ((Samsung Xclipse 530) on Vulkan 1.3.279)"
+      },
+      {
+        "d": "G52_MC2",
+        "m": "Mali",
+        "s": "Mali-G52 MC2"
       }
     ],
     "folders": [
@@ -11556,7 +11555,7 @@
     "name": "Darkest Dungeon\u00ae II"
   },
   "1941540": {
-    "config_count": 3,
+    "config_count": 2,
     "devices": [
       {
         "d": "Adreno__TM__830",
@@ -13999,7 +13998,7 @@
     "name": "FTL: Faster Than Light"
   },
   "2128470": {
-    "config_count": 11,
+    "config_count": 13,
     "devices": [
       {
         "d": "MT6835",
@@ -14025,6 +14024,11 @@
         "d": "G720_MC7",
         "m": "Mali",
         "s": "Mali-G720 MC7"
+      },
+      {
+        "d": "G57",
+        "m": "Mali",
+        "s": "Mali-G57"
       }
     ],
     "folders": [
@@ -16564,7 +16568,7 @@
     "name": "Warhammer 40,000: Dawn of War IV"
   },
   "227300": {
-    "config_count": 354,
+    "config_count": 358,
     "devices": [
       {
         "d": "PowerVR_Rogue_GE8320",
@@ -16925,6 +16929,16 @@
         "d": "G57_MC2",
         "m": "Mali",
         "s": "Mali-G57 MC2"
+      },
+      {
+        "d": "Adreno__TM__642L",
+        "m": "22101320G",
+        "s": "Adreno (TM) 642L"
+      },
+      {
+        "d": "Adreno__TM__619",
+        "m": "2201116PG",
+        "s": "Adreno (TM) 619"
       },
       {
         "d": "PowerVR_Rogue_GE8320",
@@ -23192,7 +23206,7 @@
     "name": "SAW: Genesis"
   },
   "286690": {
-    "config_count": 42,
+    "config_count": 43,
     "devices": [
       {
         "d": "Adreno__TM__830",
@@ -26473,7 +26487,7 @@
     "name": "DRAGON BALL XENOVERSE"
   },
   "3240220": {
-    "config_count": 2557,
+    "config_count": 2559,
     "devices": [
       {
         "d": "G52_MC2",
@@ -26489,11 +26503,6 @@
         "d": "G57_MC2",
         "m": "Mali",
         "s": "Mali-G57 MC2"
-      },
-      {
-        "d": "Adreno__TM__630",
-        "m": "N960U",
-        "s": "Adreno (TM) 630"
       },
       {
         "d": "Odin2",
@@ -27990,7 +27999,6 @@
       "GRAND_THEFT_AUTO_V",
       "GTA5",
       "GTA_V",
-      "Grand_Theft_Auto_5",
       "Grand_Theft_Auto_V",
       "Grand_Theft_Auto_V_",
       "Grand_Theft_Auto_V_Enhanced",
@@ -28004,6 +28012,7 @@
       "gta_5",
       "gta_v",
       "GTA5_Enhanced",
+      "Grand_Theft_Auto_5",
       "Grand_Theft_Auto___V"
     ],
     "name": "Grand Theft Auto V Enhanced"
@@ -28361,6 +28370,14 @@
     ],
     "name": "Heretic + Hexen"
   },
+  "3287490": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "GBVSR"
+    ],
+    "name": "GBVSR - Deluxe Character Pass 2"
+  },
   "3287520": {
     "config_count": 1,
     "devices": [],
@@ -28590,14 +28607,6 @@
       "The_Sims__2_Legacy_Collection"
     ],
     "name": "The Sims\u2122 2 Legacy Collection"
-  },
-  "3314580": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "tra"
-    ],
-    "name": "Trash Day"
   },
   "3314790": {
     "config_count": 2,
@@ -30805,14 +30814,6 @@
       "Mafia_III__Definitive_Edition"
     ],
     "name": "Mafia III: Definitive Edition"
-  },
-  "3604390": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "GBVSR"
-    ],
-    "name": "GBVSR - Additional Character Set (Galleon)"
   },
   "361420": {
     "config_count": 2,
@@ -34068,6 +34069,14 @@
     ],
     "name": "BioShock\u2122 2 Remastered"
   },
+  "40990": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "Mafia"
+    ],
+    "name": "Mafia"
+  },
   "4100940": {
     "config_count": 9,
     "devices": [
@@ -34843,6 +34852,25 @@
       "Milki_Delivery"
     ],
     "name": "Milki Delivery"
+  },
+  "4264000": {
+    "config_count": 1,
+    "devices": [
+      {
+        "d": "Adreno__TM__740",
+        "m": "2211133C",
+        "s": "Adreno (TM) 740"
+      },
+      {
+        "d": "Adreno__TM__740",
+        "m": "S928B",
+        "s": "Adreno (TM) 740"
+      }
+    ],
+    "folders": [
+      "Ori"
+    ],
+    "name": "Orion Blue"
   },
   "4265410": {
     "config_count": 1,
@@ -37929,8 +37957,14 @@
     "name": "Hood Warfare 2"
   },
   "5160800": {
-    "config_count": 1,
-    "devices": [],
+    "config_count": 2,
+    "devices": [
+      {
+        "d": "Adreno__TM__730",
+        "m": "23013PC75G",
+        "s": "Adreno (TM) 730"
+      }
+    ],
     "folders": [
       "Find_The_Needle"
     ],
@@ -38872,6 +38906,14 @@
       "GOAT_OF_DUTY"
     ],
     "name": "GOAT OF DUTY"
+  },
+  "5571450": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "tra"
+    ],
+    "name": "The Botanist and the Translator"
   },
   "557340": {
     "config_count": 7,
@@ -46615,7 +46657,7 @@
     "name": "Gtav"
   },
   "name:gtavlauncher": {
-    "config_count": 15,
+    "config_count": 16,
     "devices": [
       {
         "d": "Adreno__TM__825",

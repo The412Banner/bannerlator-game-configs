@@ -4750,11 +4750,6 @@
     "method": "norm",
     "steam_name": "Grand Theft Auto: San Andreas \u2013 The Definitive Edition"
   },
-  "Grand_Theft_Auto_5": {
-    "appid": 3240220,
-    "method": "naive",
-    "steam_name": "Grand Theft Auto V Enhanced"
-  },
   "Grand_Theft_Auto_Connected_Server": {
     "appid": null,
     "method": "unresolved"
@@ -6982,6 +6977,12 @@
     "appid": 412020,
     "method": "naive",
     "steam_name": "Metro Exodus"
+  },
+  "Metro_Redux": {
+    "appid": 286690,
+    "cover": "https://cdn.akamai.steamstatic.com/steam/apps/286690/header.jpg",
+    "method": "naive",
+    "steam_name": "METRO 2033 Redux"
   },
   "Metro__Last_Light_Redux": {
     "appid": 287390,
@@ -14304,6 +14305,10 @@
     "appid": 447040,
     "method": "naive",
     "steam_name": "Watch_Dogs\u00ae 2"
+  },
+  "wget": {
+    "appid": null,
+    "method": "unresolved"
   },
   "windows-7-sp1-64-bits-sp1": {
     "appid": null,
