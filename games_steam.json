@@ -3238,7 +3238,6 @@
   },
   "Enshrouded": {
     "appid": 1203620,
-    "cover": "https://cdn.akamai.steamstatic.com/steam/apps/1203620/header.jpg",
     "method": "naive",
     "steam_name": "Enshrouded"
   },
@@ -6981,7 +6980,6 @@
   },
   "Metro_2033__________________________________________________": {
     "appid": 286690,
-    "cover": "https://cdn.akamai.steamstatic.com/steam/apps/286690/header.jpg",
     "method": "naive",
     "steam_name": "METRO 2033 Redux"
   },
@@ -7046,6 +7044,12 @@
   "Microsoft_Windows_Operating_System": {
     "appid": null,
     "method": "unresolved"
+  },
+  "Microsoft__Flight_Simulator_X": {
+    "appid": 314160,
+    "cover": "https://cdn.akamai.steamstatic.com/steam/apps/314160/header.jpg",
+    "method": "naive",
+    "steam_name": "Microsoft Flight Simulator X: Steam Edition"
   },
   "Microsoft__Games_for_Windows__-_LIVE": {
     "appid": null,
@@ -8806,7 +8810,6 @@
   },
   "Prince_of_Persia__The_Forgotten_Sands": {
     "appid": 33320,
-    "cover": "https://cdn.akamai.steamstatic.com/steam/apps/33320/header.jpg",
     "method": "naive",
     "steam_name": "Prince of Persia: The Forgotten Sands\u2122"
   },

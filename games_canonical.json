@@ -3265,7 +3265,7 @@
     "name": "Bully: Scholarship Edition"
   },
   "12210": {
-    "config_count": 513,
+    "config_count": 515,
     "devices": [
       {
         "d": "ANGLE___Samsung_Xclipse_960__on_Vulkan_1_4_304_",
@@ -3726,6 +3726,11 @@
         "d": "Adreno__TM__710",
         "m": "23122PCD1G",
         "s": "Adreno (TM) 710"
+      },
+      {
+        "d": "Adreno__TM__610",
+        "m": "V2434",
+        "s": "Adreno (TM) 610"
       },
       {
         "d": "Adreno__TM__735",
@@ -9329,6 +9334,20 @@
     ],
     "name": "Minecraft Dungeons"
   },
+  "1675200": {
+    "config_count": 5,
+    "devices": [
+      {
+        "d": "Adreno__TM__825",
+        "m": "A024",
+        "s": "Adreno (TM) 825"
+      }
+    ],
+    "folders": [
+      "Steam"
+    ],
+    "name": "Steam Deck"
+  },
   "1676840": {
     "config_count": 1,
     "devices": [],
@@ -11576,7 +11595,7 @@
     "name": "Darkest Dungeon\u00ae II"
   },
   "1941540": {
-    "config_count": 3,
+    "config_count": 2,
     "devices": [
       {
         "d": "Adreno__TM__830",
@@ -23334,8 +23353,8 @@
       "Metro_2033",
       "Metro_2033_Redux",
       "Metro_2033_Redux____________________________________________",
-      "Metro_Redux",
-      "Metro_2033__________________________________________________"
+      "Metro_2033__________________________________________________",
+      "Metro_Redux"
     ],
     "name": "METRO 2033 Redux"
   },
@@ -25922,6 +25941,14 @@
       "Lego_Batman_3"
     ],
     "name": "LEGO\u00ae Batman\u2122 3: Beyond Gotham"
+  },
+  "314160": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "Microsoft__Flight_Simulator_X"
+    ],
+    "name": "Microsoft Flight Simulator X: Steam Edition"
   },
   "3141630": {
     "config_count": 1,
@@ -28816,8 +28843,8 @@
     "folders": [
       "Prince_of_Persia_-_The_Forgotten_Sands",
       "Prince_of_Persia_-_The_Forgotten_Sands______________________",
-      "Prince_of_Persia_the_Forgotten_Sands",
-      "Prince_of_Persia__The_Forgotten_Sands"
+      "Prince_of_Persia__The_Forgotten_Sands",
+      "Prince_of_Persia_the_Forgotten_Sands"
     ],
     "name": "Prince of Persia: The Forgotten Sands\u2122"
   },
@@ -34106,6 +34133,14 @@
     ],
     "name": "BioShock\u2122 2 Remastered"
   },
+  "40990": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "Mafia"
+    ],
+    "name": "Mafia"
+  },
   "4100940": {
     "config_count": 9,
     "devices": [
@@ -34440,20 +34475,6 @@
       "mywintercar"
     ],
     "name": "My Winter Car"
-  },
-  "4165910": {
-    "config_count": 5,
-    "devices": [
-      {
-        "d": "Adreno__TM__825",
-        "m": "A024",
-        "s": "Adreno (TM) 825"
-      }
-    ],
-    "folders": [
-      "Steam"
-    ],
-    "name": "Steam Machine"
   },
   "418030": {
     "config_count": 1,
