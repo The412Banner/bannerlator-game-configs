@@ -3273,7 +3273,7 @@
     "name": "Bully: Scholarship Edition"
   },
   "12210": {
-    "config_count": 518,
+    "config_count": 519,
     "devices": [
       {
         "d": "ANGLE___Samsung_Xclipse_960__on_Vulkan_1_4_304_",
@@ -3744,6 +3744,11 @@
         "d": "Adreno__TM__644",
         "m": "2210129SG",
         "s": "Adreno (TM) 644"
+      },
+      {
+        "d": "Adreno__TM__610",
+        "m": "26012RN62Y",
+        "s": "Adreno (TM) 610"
       },
       {
         "d": "Adreno__TM__735",
@@ -9337,20 +9342,6 @@
       "Minecraft_Dungeons"
     ],
     "name": "Minecraft Dungeons"
-  },
-  "1675200": {
-    "config_count": 5,
-    "devices": [
-      {
-        "d": "Adreno__TM__825",
-        "m": "A024",
-        "s": "Adreno (TM) 825"
-      }
-    ],
-    "folders": [
-      "Steam"
-    ],
-    "name": "Steam Deck"
   },
   "1676840": {
     "config_count": 1,
@@ -15993,7 +15984,7 @@
     "name": "THE KING OF FIGHTERS 2002 UNLIMITED MATCH"
   },
   "222480": {
-    "config_count": 22,
+    "config_count": 18,
     "devices": [
       {
         "d": "24040RN64Y",
@@ -16032,9 +16023,7 @@
       }
     ],
     "folders": [
-      "Resident_Evil_Revelations",
-      "rerev",
-      "resident_revelations"
+      "Resident_Evil_Revelations"
     ],
     "name": "Resident Evil Revelations"
   },
@@ -23419,7 +23408,7 @@
     "name": "Decktamer Demo"
   },
   "287290": {
-    "config_count": 31,
+    "config_count": 35,
     "devices": [
       {
         "d": "G615_MC2",
@@ -23459,7 +23448,9 @@
     ],
     "folders": [
       "Resident_Evil_Revelations_2",
-      "rerev2"
+      "rerev2",
+      "rerev",
+      "resident_revelations"
     ],
     "name": "Resident Evil Revelations 2"
   },
@@ -29462,6 +29453,14 @@
     ],
     "name": "Heavy Weapon Deluxe"
   },
+  "3419290": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "GodForsaken"
+    ],
+    "name": "GOD FORSAKEN"
+  },
   "341940": {
     "config_count": 4,
     "devices": [
@@ -33712,14 +33711,6 @@
     ],
     "name": "The Spike Cross"
   },
-  "3985080": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "GodForsaken"
-    ],
-    "name": "GOD FORSAKEN - Costume Expansion Pack"
-  },
   "3991860": {
     "config_count": 1,
     "devices": [],
@@ -34536,6 +34527,20 @@
       "R-Type_III_Dimensions"
     ],
     "name": "R-Type Dimensions III"
+  },
+  "4165890": {
+    "config_count": 5,
+    "devices": [
+      {
+        "d": "Adreno__TM__825",
+        "m": "A024",
+        "s": "Adreno (TM) 825"
+      }
+    ],
+    "folders": [
+      "Steam"
+    ],
+    "name": "Steam Frame"
   },
   "418030": {
     "config_count": 1,
@@ -36056,7 +36061,7 @@
     "name": "Zenonia 1"
   },
   "454650": {
-    "config_count": 7,
+    "config_count": 8,
     "devices": [
       {
         "d": "G57_MC2",
@@ -36080,7 +36085,8 @@
       }
     ],
     "folders": [
-      "DRAGON_BALL_XENOVERSE_2"
+      "DRAGON_BALL_XENOVERSE_2",
+      "DragonBall_XenoVerse"
     ],
     "name": "DRAGON BALL XENOVERSE 2"
   },
@@ -39577,14 +39583,6 @@
     ],
     "name": "Fantasy Grounds - CS1 After Winter's Dark: Aihrde Setting (Castles & Crusades)"
   },
-  "59191": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "DragonBall_XenoVerse"
-    ],
-    "name": "DRAGONBALL XENOVERSE Bundle Edition"
-  },
   "593280": {
     "config_count": 1,
     "devices": [
@@ -39991,6 +39989,14 @@
       "Blazing_Chrome"
     ],
     "name": "Blazing Chrome"
+  },
+  "609920": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "Hotshot_Racing"
+    ],
+    "name": "Hotshot Racing"
   },
   "610190": {
     "config_count": 1,
@@ -40767,8 +40773,14 @@
     "name": "The Darkness II"
   },
   "674520": {
-    "config_count": 2,
-    "devices": [],
+    "config_count": 3,
+    "devices": [
+      {
+        "d": "G57",
+        "m": "Mali",
+        "s": "Mali-G57"
+      }
+    ],
     "folders": [
       "Fight_N_Rage"
     ],
@@ -42213,7 +42225,7 @@
     "name": "Dynast.io"
   },
   "7940": {
-    "config_count": 42,
+    "config_count": 43,
     "devices": [
       {
         "d": "G720_MC7",
@@ -43897,6 +43909,20 @@
       "Cars_2"
     ],
     "name": "Cartoony Cars 2"
+  },
+  "916440": {
+    "config_count": 1,
+    "devices": [
+      {
+        "d": "Immortalis_MC12",
+        "m": "G720",
+        "s": "Mali-G720-Immortalis MC12"
+      }
+    ],
+    "folders": [
+      "Anno"
+    ],
+    "name": "Anno 1800"
   },
   "917040": {
     "config_count": 1,
