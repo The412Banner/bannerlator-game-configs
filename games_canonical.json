@@ -9325,6 +9325,20 @@
     ],
     "name": "Minecraft Dungeons"
   },
+  "1675200": {
+    "config_count": 5,
+    "devices": [
+      {
+        "d": "Adreno__TM__825",
+        "m": "A024",
+        "s": "Adreno (TM) 825"
+      }
+    ],
+    "folders": [
+      "Steam"
+    ],
+    "name": "Steam Deck"
+  },
   "1676840": {
     "config_count": 1,
     "devices": [],
@@ -19947,6 +19961,14 @@
     ],
     "name": "METAL SLUG 3"
   },
+  "2502780": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "Rangers"
+    ],
+    "name": "Ranger\u2019s Path: National Park Simulator"
+  },
   "2503690": {
     "config_count": 2,
     "devices": [],
@@ -22481,14 +22503,6 @@
     ],
     "name": "Dynasty Warriors 8 - Xtreme Legends Complete Edition"
   },
-  "2787680": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "Rangers"
-    ],
-    "name": "Candy Rangers"
-  },
   "2796520": {
     "config_count": 1,
     "devices": [
@@ -23470,7 +23484,7 @@
     "name": "Exospace"
   },
   "287700": {
-    "config_count": 22,
+    "config_count": 23,
     "devices": [
       {
         "d": "MT6789",
@@ -23516,6 +23530,11 @@
         "d": "Adreno__TM__730",
         "m": "TB320FC",
         "s": "Adreno (TM) 730"
+      },
+      {
+        "d": "Adreno__TM__830",
+        "m": "S938B",
+        "s": "Adreno (TM) 830"
       }
     ],
     "folders": [
@@ -25729,6 +25748,14 @@
     ],
     "name": "FINAL FANTASY XIV Online Free Trial"
   },
+  "3120600": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "RoomGirl"
+    ],
+    "name": "VR Harem Life ~ Your Room Became a Hang-Out for Girls!? ~"
+  },
   "3121490": {
     "config_count": 1,
     "devices": [
@@ -26552,7 +26579,7 @@
     "name": "DRAGON BALL XENOVERSE"
   },
   "3240220": {
-    "config_count": 2565,
+    "config_count": 2566,
     "devices": [
       {
         "d": "G52_MC2",
@@ -30872,14 +30899,6 @@
     ],
     "name": "Mafia III: Definitive Edition"
   },
-  "3606830": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "RoomGirl"
-    ],
-    "name": "Life in The Janitor's Room with A JK Girl"
-  },
   "361420": {
     "config_count": 2,
     "devices": [
@@ -34491,20 +34510,6 @@
     ],
     "name": "My Winter Car"
   },
-  "4165890": {
-    "config_count": 5,
-    "devices": [
-      {
-        "d": "Adreno__TM__825",
-        "m": "A024",
-        "s": "Adreno (TM) 825"
-      }
-    ],
-    "folders": [
-      "Steam"
-    ],
-    "name": "Steam Frame"
-  },
   "418030": {
     "config_count": 1,
     "devices": [
@@ -37572,7 +37577,7 @@
     "name": "Trails in the Sky 2nd Chapter Demo"
   },
   "50130": {
-    "config_count": 61,
+    "config_count": 62,
     "devices": [
       {
         "d": "MT6781",
@@ -37650,11 +37655,6 @@
         "s": "Adreno (TM) 619"
       },
       {
-        "d": "G52_MC2",
-        "m": "Mali",
-        "s": "Mali-G52 MC2"
-      },
-      {
         "d": "G610_MC6",
         "m": "Mali",
         "s": "Mali-G610 MC6"
@@ -37703,6 +37703,11 @@
         "d": "Adreno__TM__512",
         "m": "V2408A",
         "s": "Adreno (TM) 512"
+      },
+      {
+        "d": "G52_MC2",
+        "m": "Mali",
+        "s": "Mali-G52 MC2"
       }
     ],
     "folders": [
