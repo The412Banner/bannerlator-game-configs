@@ -1521,6 +1521,12 @@
     "method": "norm",
     "steam_name": "Car Service Together"
   },
+  "CarX_Drift_Racing_Online": {
+    "appid": 635260,
+    "cover": "https://cdn.akamai.steamstatic.com/steam/apps/635260/header.jpg",
+    "method": "naive",
+    "steam_name": "CarX Drift Racing Online"
+  },
   "CarX_Street": {
     "appid": 1114150,
     "method": "naive",
@@ -9264,6 +9270,12 @@
     "appid": 3241660,
     "method": "naive",
     "steam_name": "R.E.P.O."
+  },
+  "Race_Max_Pro": {
+    "appid": 3042650,
+    "cover": "https://cdn.akamai.steamstatic.com/steam/apps/3042650/header.jpg",
+    "method": "naive",
+    "steam_name": "Race Max Pro"
   },
   "Raft": {
     "appid": 648800,
