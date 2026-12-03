@@ -1198,7 +1198,7 @@
     "name": "The Gunk"
   },
   "108800": {
-    "config_count": 9,
+    "config_count": 11,
     "devices": [
       {
         "d": "Adreno__TM__825",
@@ -1214,6 +1214,11 @@
         "d": "G720_MC7",
         "m": "Mali",
         "s": "Mali-G720 MC7"
+      },
+      {
+        "d": "Adreno__TM__650",
+        "m": "TB371FC",
+        "s": "Adreno (TM) 650"
       }
     ],
     "folders": [
@@ -3299,7 +3304,7 @@
     "name": "Bully: Scholarship Edition"
   },
   "12210": {
-    "config_count": 522,
+    "config_count": 523,
     "devices": [
       {
         "d": "ANGLE___Samsung_Xclipse_960__on_Vulkan_1_4_304_",
@@ -5693,6 +5698,14 @@
       "Cassette_Beasts"
     ],
     "name": "Cassette Beasts"
+  },
+  "1321720": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "Hello_Neighbor_2_Demo"
+    ],
+    "name": "Hello Neighbor 2 Demo"
   },
   "1323260": {
     "config_count": 1,
@@ -8121,7 +8134,7 @@
     "name": "Selaco"
   },
   "1593500": {
-    "config_count": 193,
+    "config_count": 194,
     "devices": [
       {
         "d": "Adreno__TM__750",
@@ -8252,11 +8265,6 @@
         "d": "Adreno__TM__740",
         "m": "NX729J",
         "s": "Adreno (TM) 740"
-      },
-      {
-        "d": "Immortalis_MC12",
-        "m": "G925",
-        "s": "Mali-G925-Immortalis MC12"
       },
       {
         "d": "Adreno__TM__840",
@@ -8397,6 +8405,11 @@
         "d": "G57_MC2",
         "m": "Mali",
         "s": "Mali-G57 MC2"
+      },
+      {
+        "d": "Immortalis_MC12",
+        "m": "G925",
+        "s": "Mali-G925-Immortalis MC12"
       },
       {
         "d": "Adreno__TM__710",
@@ -15929,7 +15942,7 @@
     "name": "Five Nights at Freddy's: Secret of the Mimic"
   },
   "221540": {
-    "config_count": 6,
+    "config_count": 4,
     "devices": [
       {
         "d": "ANGLE___Samsung_Xclipse_940__on_Vulkan_1_3_279_",
@@ -16012,7 +16025,7 @@
     "name": "THE KING OF FIGHTERS 2002 UNLIMITED MATCH"
   },
   "222480": {
-    "config_count": 18,
+    "config_count": 22,
     "devices": [
       {
         "d": "24040RN64Y",
@@ -16051,7 +16064,9 @@
       }
     ],
     "folders": [
-      "Resident_Evil_Revelations"
+      "Resident_Evil_Revelations",
+      "rerev",
+      "resident_revelations"
     ],
     "name": "Resident Evil Revelations"
   },
@@ -19713,9 +19728,10 @@
     "name": "Command & Conquer\u2122 3: Kane\u2019s Wrath"
   },
   "248140": {
-    "config_count": 1,
+    "config_count": 3,
     "devices": [],
     "folders": [
+      "GRID_2",
       "grid2"
     ],
     "name": "GRID 2 Demo"
@@ -23470,7 +23486,7 @@
     "name": "Decktamer Demo"
   },
   "287290": {
-    "config_count": 35,
+    "config_count": 31,
     "devices": [
       {
         "d": "G615_MC2",
@@ -23510,9 +23526,7 @@
     ],
     "folders": [
       "Resident_Evil_Revelations_2",
-      "rerev2",
-      "rerev",
-      "resident_revelations"
+      "rerev2"
     ],
     "name": "Resident Evil Revelations 2"
   },
@@ -25821,14 +25835,6 @@
     ],
     "name": "FINAL FANTASY XIV Online Free Trial"
   },
-  "3120600": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "RoomGirl"
-    ],
-    "name": "VR Harem Life ~ Your Room Became a Hang-Out for Girls!? ~"
-  },
   "3121490": {
     "config_count": 1,
     "devices": [
@@ -26633,7 +26639,7 @@
     "name": "DRAGON BALL XENOVERSE"
   },
   "3240220": {
-    "config_count": 2581,
+    "config_count": 2586,
     "devices": [
       {
         "d": "G52_MC2",
@@ -27976,11 +27982,6 @@
         "s": "PowerVR B-Series BXM-8-256"
       },
       {
-        "d": "G610_MC6",
-        "m": "Mali",
-        "s": "Mali-G610 MC6"
-      },
-      {
         "d": "Adreno__TM__650",
         "m": "G781B",
         "s": "Adreno (TM) 650"
@@ -28024,6 +28025,16 @@
         "d": "Adreno__TM__630",
         "m": "N960U",
         "s": "Adreno (TM) 630"
+      },
+      {
+        "d": "G610_MC6",
+        "m": "Mali",
+        "s": "Mali-G610 MC6"
+      },
+      {
+        "d": "Adreno__TM__642L",
+        "m": "RMX3461",
+        "s": "Adreno (TM) 642L"
       },
       {
         "d": "Adreno__TM__830",
@@ -29542,6 +29553,14 @@
     ],
     "name": "Heavy Weapon Deluxe"
   },
+  "3419290": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "GodForsaken"
+    ],
+    "name": "GOD FORSAKEN"
+  },
   "341940": {
     "config_count": 4,
     "devices": [
@@ -29585,7 +29604,7 @@
     "name": "Quarantine Zone: The Last Check"
   },
   "341960": {
-    "config_count": 21,
+    "config_count": 19,
     "devices": [
       {
         "d": "Adreno__TM__722",
@@ -29621,16 +29640,6 @@
         "d": "Adreno__TM__825",
         "m": "25053PC47G",
         "s": "Adreno (TM) 825"
-      },
-      {
-        "d": "Adreno__TM__740",
-        "m": "F731B",
-        "s": "Adreno (TM) 740"
-      },
-      {
-        "d": "G68_MC4",
-        "m": "Mali",
-        "s": "Mali-G68 MC4"
       }
     ],
     "folders": [
@@ -30963,6 +30972,14 @@
       "Mafia_III__Definitive_Edition"
     ],
     "name": "Mafia III: Definitive Edition"
+  },
+  "3606830": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "RoomGirl"
+    ],
+    "name": "Life in The Janitor's Room with A JK Girl"
   },
   "361420": {
     "config_count": 2,
@@ -33782,14 +33799,6 @@
       "The_Spike"
     ],
     "name": "The Spike Cross"
-  },
-  "3985080": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "GodForsaken"
-    ],
-    "name": "GOD FORSAKEN - Costume Expansion Pack"
   },
   "3991860": {
     "config_count": 1,
@@ -36867,12 +36876,17 @@
     "name": "LIMBO"
   },
   "480490": {
-    "config_count": 5,
+    "config_count": 6,
     "devices": [
       {
         "d": "Adreno__TM__830",
         "m": "OPD2415",
         "s": "Adreno (TM) 830"
+      },
+      {
+        "d": "Adreno__TM__750",
+        "m": "OPD2403",
+        "s": "Adreno (TM) 750"
       }
     ],
     "folders": [
@@ -38195,6 +38209,20 @@
     ],
     "name": "Just Cause 4 Reloaded"
   },
+  "518790": {
+    "config_count": 1,
+    "devices": [
+      {
+        "d": "G57_MC2",
+        "m": "Mali",
+        "s": "Mali-G57 MC2"
+      }
+    ],
+    "folders": [
+      "the-hunter"
+    ],
+    "name": "theHunter: Call of the Wild\u2122"
+  },
   "5190450": {
     "config_count": 1,
     "devices": [
@@ -39172,6 +39200,25 @@
     ],
     "name": "Tanki Online"
   },
+  "5634060": {
+    "config_count": 2,
+    "devices": [
+      {
+        "d": "Adreno__TM__740",
+        "m": "F731B",
+        "s": "Adreno (TM) 740"
+      },
+      {
+        "d": "G68_MC4",
+        "m": "Mali",
+        "s": "Mali-G68 MC4"
+      }
+    ],
+    "folders": [
+      "DP"
+    ],
+    "name": "DP-47"
+  },
   "564230": {
     "config_count": 1,
     "devices": [
@@ -39765,7 +39812,7 @@
     "name": "Carcassonne - Tiles & Tactics"
   },
   "599140": {
-    "config_count": 2,
+    "config_count": 3,
     "devices": [
       {
         "d": "Adreno__TM__740",
@@ -48132,7 +48179,7 @@
     "name": "PES 2012"
   },
   "name:pes-2013": {
-    "config_count": 3409,
+    "config_count": 3410,
     "devices": [
       {
         "d": "G52_MC2",

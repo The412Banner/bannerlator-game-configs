@@ -1523,7 +1523,6 @@
   },
   "CarX_Drift_Racing_Online": {
     "appid": 635260,
-    "cover": "https://cdn.akamai.steamstatic.com/steam/apps/635260/header.jpg",
     "method": "naive",
     "steam_name": "CarX Drift Racing Online"
   },
@@ -4859,6 +4858,10 @@
     "appid": null,
     "method": "unresolved"
   },
+  "Grand_Theft_Auto_V_Legacy___": {
+    "appid": null,
+    "method": "unresolved"
+  },
   "Grand_Theft_Auto_V____": {
     "appid": 3240220,
     "method": "naive",
@@ -5236,6 +5239,12 @@
     "appid": 521890,
     "method": "naive",
     "steam_name": "Hello Neighbor"
+  },
+  "Hello_Neighbor_2_Demo": {
+    "appid": 1321720,
+    "cover": "https://cdn.akamai.steamstatic.com/steam/apps/1321720/header.jpg",
+    "method": "naive",
+    "steam_name": "Hello Neighbor 2 Demo"
   },
   "Hello_Neighbor_Alpha_1": {
     "appid": 1092710,
@@ -9273,7 +9282,6 @@
   },
   "Race_Max_Pro": {
     "appid": 3042650,
-    "cover": "https://cdn.akamai.steamstatic.com/steam/apps/3042650/header.jpg",
     "method": "naive",
     "steam_name": "Race Max Pro"
   },
@@ -14292,6 +14300,12 @@
     "appid": 440,
     "method": "naive",
     "steam_name": "Team Fortress 2"
+  },
+  "the-hunter": {
+    "appid": 518790,
+    "cover": "https://cdn.akamai.steamstatic.com/steam/apps/518790/header.jpg",
+    "method": "naive",
+    "steam_name": "theHunter: Call of the Wild\u2122"
   },
   "the_Sims": {
     "appid": 1222670,
