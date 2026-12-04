@@ -8134,7 +8134,7 @@
     "name": "Selaco"
   },
   "1593500": {
-    "config_count": 194,
+    "config_count": 195,
     "devices": [
       {
         "d": "Adreno__TM__750",
@@ -11627,7 +11627,7 @@
     "name": "Fifa 19"
   },
   "1938090": {
-    "config_count": 4,
+    "config_count": 3,
     "devices": [
       {
         "d": "Adreno__TM__650",
@@ -11637,7 +11637,6 @@
     ],
     "folders": [
       "Call_Of_Duty_MW2",
-      "CallOf_Duty",
       "Call_of_Duty"
     ],
     "name": "Call of Duty\u00ae"
@@ -20892,26 +20891,6 @@
       "Dispatch"
     ],
     "name": "Dispatch"
-  },
-  "2593290": {
-    "config_count": 3,
-    "devices": [
-      {
-        "d": "Adreno__TM__642L",
-        "m": "RMX3363",
-        "s": "Adreno (TM) 642L"
-      },
-      {
-        "d": "Adreno__TM__840",
-        "m": "S948U",
-        "s": "Adreno (TM) 840"
-      }
-    ],
-    "folders": [
-      "Dragon_s_Dogma_-_Dark_Arisen",
-      "Dragon_s_Dogma__Dark_Arisen"
-    ],
-    "name": "Dragon's Dogma 2: Dark Arisen Expansion"
   },
   "2594540": {
     "config_count": 1,
@@ -30406,8 +30385,8 @@
       }
     ],
     "folders": [
-      "Batman__Arkham_Asylum_Game_of_the_Year_Edition",
       "Batman_Arkham_Asylum_GOTY___________________________________",
+      "Batman__Arkham_Asylum_Game_of_the_Year_Edition",
       "Batman_-_Arkham_Asylum_Game_of_the_Year_Edition",
       "Batman_Arkham_Asylum",
       "Batman__Arkham_Asylum_GOTY_Edition"
@@ -31297,7 +31276,7 @@
     "name": "Batman\u2122: Arkham Knight Season Pass"
   },
   "367500": {
-    "config_count": 5,
+    "config_count": 8,
     "devices": [
       {
         "d": "Adreno__TM__830",
@@ -31313,11 +31292,22 @@
         "d": "Adreno__TM__619",
         "m": "moto_g45_5G",
         "s": "Adreno (TM) 619"
+      },
+      {
+        "d": "Adreno__TM__642L",
+        "m": "RMX3363",
+        "s": "Adreno (TM) 642L"
+      },
+      {
+        "d": "Adreno__TM__840",
+        "m": "S948U",
+        "s": "Adreno (TM) 840"
       }
     ],
     "folders": [
       "Dragon_s_Dogma__Dark_Arisen",
-      "DDDA"
+      "DDDA",
+      "Dragon_s_Dogma_-_Dark_Arisen"
     ],
     "name": "Dragon's Dogma: Dark Arisen"
   },
@@ -35777,7 +35767,7 @@
     "name": "Dragon Ball Sparking Zero - Super Limit-Breaking Neo"
   },
   "4435490": {
-    "config_count": 8,
+    "config_count": 9,
     "devices": [
       {
         "d": "G57_MC2",
@@ -35805,6 +35795,7 @@
       "Call_of_Duty_4",
       "Call_of_Duty___Modern_Warfare_",
       "COD__Modern_Warfare",
+      "CallOf_Duty",
       "Call_of_Duty_4_Modern_Warfare",
       "Call_of_duty_Modern_Warfare",
       "call_of_duty_4_modern_Warfare"
