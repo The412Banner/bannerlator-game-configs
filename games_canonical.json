@@ -14,6 +14,20 @@
     ],
     "name": "Counter-Strike"
   },
+  "1002300": {
+    "config_count": 1,
+    "devices": [
+      {
+        "d": "Adreno__TM__840",
+        "m": "NX809J",
+        "s": "Adreno (TM) 840"
+      }
+    ],
+    "folders": [
+      "Fear___Hunger"
+    ],
+    "name": "Fear & Hunger"
+  },
   "1004640": {
     "config_count": 3,
     "devices": [
@@ -1110,14 +1124,6 @@
       "F1_2020"
     ],
     "name": "F1 2020"
-  },
-  "1080920": {
-    "config_count": 2,
-    "devices": [],
-    "folders": [
-      "GRID_2"
-    ],
-    "name": "Defense Grid 2 - Aftermath"
   },
   "108600": {
     "config_count": 4,
@@ -12350,7 +12356,7 @@
     "name": "Voidwrought"
   },
   "201810": {
-    "config_count": 2,
+    "config_count": 3,
     "devices": [
       {
         "d": "Adreno__TM__830",
@@ -12359,7 +12365,8 @@
       }
     ],
     "folders": [
-      "WolfNewOrder"
+      "WolfNewOrder",
+      "Wolfenstein__2009_"
     ],
     "name": "Wolfenstein: The New Order"
   },
@@ -14902,20 +14909,6 @@
     ],
     "name": "Of Orcs And Men"
   },
-  "2171440": {
-    "config_count": 1,
-    "devices": [
-      {
-        "d": "Adreno__TM__840",
-        "m": "NX809J",
-        "s": "Adreno (TM) 840"
-      }
-    ],
-    "folders": [
-      "Fear___Hunger"
-    ],
-    "name": "Fear & Hunger 2: Termina"
-  },
   "2172910": {
     "config_count": 1,
     "devices": [
@@ -15945,7 +15938,7 @@
     "name": "Five Nights at Freddy's: Secret of the Mimic"
   },
   "221540": {
-    "config_count": 4,
+    "config_count": 6,
     "devices": [
       {
         "d": "ANGLE___Samsung_Xclipse_940__on_Vulkan_1_3_279_",
@@ -20892,6 +20885,26 @@
     ],
     "name": "Dispatch"
   },
+  "2593290": {
+    "config_count": 3,
+    "devices": [
+      {
+        "d": "Adreno__TM__642L",
+        "m": "RMX3363",
+        "s": "Adreno (TM) 642L"
+      },
+      {
+        "d": "Adreno__TM__840",
+        "m": "S948U",
+        "s": "Adreno (TM) 840"
+      }
+    ],
+    "folders": [
+      "Dragon_s_Dogma_-_Dark_Arisen",
+      "Dragon_s_Dogma__Dark_Arisen"
+    ],
+    "name": "Dragon's Dogma 2: Dark Arisen Expansion"
+  },
   "2594540": {
     "config_count": 1,
     "devices": [
@@ -24981,7 +24994,7 @@
     "name": "Unturned"
   },
   "3050220": {
-    "config_count": 46,
+    "config_count": 47,
     "devices": [
       {
         "d": "2412DPC0AG",
@@ -25039,11 +25052,6 @@
         "s": "Adreno (TM) 710"
       },
       {
-        "d": "G52_MC2",
-        "m": "Mali",
-        "s": "Mali-G52 MC2"
-      },
-      {
         "d": "G615_MC2",
         "m": "Mali",
         "s": "Mali-G615 MC2"
@@ -25052,6 +25060,11 @@
         "d": "G57_MC2",
         "m": "Mali",
         "s": "Mali-G57 MC2"
+      },
+      {
+        "d": "G52_MC2",
+        "m": "Mali",
+        "s": "Mali-G52 MC2"
       },
       {
         "d": "Adreno__TM__840",
@@ -31276,7 +31289,7 @@
     "name": "Batman\u2122: Arkham Knight Season Pass"
   },
   "367500": {
-    "config_count": 8,
+    "config_count": 5,
     "devices": [
       {
         "d": "Adreno__TM__830",
@@ -31292,22 +31305,11 @@
         "d": "Adreno__TM__619",
         "m": "moto_g45_5G",
         "s": "Adreno (TM) 619"
-      },
-      {
-        "d": "Adreno__TM__642L",
-        "m": "RMX3363",
-        "s": "Adreno (TM) 642L"
-      },
-      {
-        "d": "Adreno__TM__840",
-        "m": "S948U",
-        "s": "Adreno (TM) 840"
       }
     ],
     "folders": [
       "Dragon_s_Dogma__Dark_Arisen",
-      "DDDA",
-      "Dragon_s_Dogma_-_Dark_Arisen"
+      "DDDA"
     ],
     "name": "Dragon's Dogma: Dark Arisen"
   },
@@ -37198,7 +37200,7 @@
     "name": "Warhammer 40,000: Gladius - Relics of War"
   },
   "489830": {
-    "config_count": 77,
+    "config_count": 78,
     "devices": [
       {
         "d": "G615_MC6",
@@ -40197,7 +40199,7 @@
     "name": "Fallout 4 VR"
   },
   "612880": {
-    "config_count": 12,
+    "config_count": 11,
     "devices": [
       {
         "d": "Adreno__TM__830",
