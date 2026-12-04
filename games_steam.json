@@ -5242,7 +5242,6 @@
   },
   "Hello_Neighbor_2_Demo": {
     "appid": 1321720,
-    "cover": "https://cdn.akamai.steamstatic.com/steam/apps/1321720/header.jpg",
     "method": "naive",
     "steam_name": "Hello Neighbor 2 Demo"
   },
@@ -6810,6 +6809,12 @@
     "appid": 4090330,
     "method": "naive",
     "steam_name": "Mall Rivals"
+  },
+  "Mall_Simulator__Prologue": {
+    "appid": 3502270,
+    "cover": "https://cdn.akamai.steamstatic.com/steam/apps/3502270/header.jpg",
+    "method": "naive",
+    "steam_name": "Mall Simulator: Prologue"
   },
   "Maneater": {
     "appid": 629820,
@@ -10354,6 +10359,12 @@
     "method": "norm",
     "steam_name": "The Elder Scrolls V: Skyrim Special Edition"
   },
+  "Slapshot__Rebound": {
+    "appid": 1173370,
+    "cover": "https://cdn.akamai.steamstatic.com/steam/apps/1173370/header.jpg",
+    "method": "naive",
+    "steam_name": "Slapshot: Rebound"
+  },
   "SlayTheSpire2": {
     "appid": 2868840,
     "method": "naive",
@@ -11307,6 +11318,10 @@
     "method": "non-game"
   },
   "The_Amazing_Spider_Man_2_Bundle_____________________________": {
+    "appid": null,
+    "method": "unresolved"
+  },
+  "The_Amazing_Spider_Man______________________________________": {
     "appid": null,
     "method": "unresolved"
   },
@@ -14303,7 +14318,6 @@
   },
   "the-hunter": {
     "appid": 518790,
-    "cover": "https://cdn.akamai.steamstatic.com/steam/apps/518790/header.jpg",
     "method": "naive",
     "steam_name": "theHunter: Call of the Wild\u2122"
   },
