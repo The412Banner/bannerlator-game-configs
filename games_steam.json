@@ -694,6 +694,12 @@
     "appid": null,
     "method": "unresolved"
   },
+  "BIOHAZARD_7_resident_evil": {
+    "appid": 418370,
+    "cover": "https://cdn.akamai.steamstatic.com/steam/apps/418370/header.jpg",
+    "method": "naive",
+    "steam_name": "Resident Evil 7 Biohazard"
+  },
   "BLAZBLUE_CENTRALFICTION": {
     "appid": 586140,
     "method": "naive",
@@ -10303,6 +10309,12 @@
     "appid": 19000,
     "method": "naive",
     "steam_name": "Silent Hill Homecoming"
+  },
+  "Silver_Pines": {
+    "appid": 2333000,
+    "cover": "https://cdn.akamai.steamstatic.com/steam/apps/2333000/header.jpg",
+    "method": "naive",
+    "steam_name": "Silver Pines"
   },
   "SimCity_4": {
     "appid": 24780,
