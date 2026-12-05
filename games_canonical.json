@@ -1663,16 +1663,22 @@
     "name": "Civilization V: Korea and Wonders of the Ancient World - Combo Pack "
   },
   "1110100": {
-    "config_count": 2,
+    "config_count": 5,
     "devices": [
       {
         "d": "Adreno__TM__730",
         "m": "2201123G",
         "s": "Adreno (TM) 730"
+      },
+      {
+        "d": "Adreno__TM__830",
+        "m": "S938B",
+        "s": "Adreno (TM) 830"
       }
     ],
     "folders": [
       "BattleForTheGrid",
+      "GRID",
       "Rangers"
     ],
     "name": "Power Rangers: Battle for the Grid"
@@ -4224,6 +4230,20 @@
       "Beach_Buggy_Racing_2_-_Island_Adventure"
     ],
     "name": "Beach Buggy Racing 2 - Island Adventure"
+  },
+  "12320": {
+    "config_count": 2,
+    "devices": [
+      {
+        "d": "Adreno__TM__642L",
+        "m": "2109119DG",
+        "s": "Adreno (TM) 642L"
+      }
+    ],
+    "folders": [
+      "Sacred"
+    ],
+    "name": "Sacred Gold"
   },
   "1232460": {
     "config_count": 1,
@@ -8112,7 +8132,7 @@
     "name": "Selaco"
   },
   "1593500": {
-    "config_count": 195,
+    "config_count": 196,
     "devices": [
       {
         "d": "Adreno__TM__750",
@@ -8789,7 +8809,7 @@
     "name": "Minishoot' Adventures"
   },
   "1636440": {
-    "config_count": 5,
+    "config_count": 3,
     "devices": [
       {
         "d": "A566E",
@@ -8808,8 +8828,7 @@
       }
     ],
     "folders": [
-      "SILENT_HILL_3",
-      "SilentHill"
+      "SILENT_HILL_3"
     ],
     "name": "SILENT HILL: Townfall"
   },
@@ -10176,6 +10195,25 @@
       "Crab_Game"
     ],
     "name": "Crab Game"
+  },
+  "1785910": {
+    "config_count": 4,
+    "devices": [
+      {
+        "d": "Adreno__TM__830",
+        "m": "Odin3",
+        "s": "Adreno (TM) 830"
+      },
+      {
+        "d": "Adreno__TM__735",
+        "m": "24069PC21G",
+        "s": "Adreno (TM) 735"
+      }
+    ],
+    "folders": [
+      "SB"
+    ],
+    "name": "SBK\u212222"
   },
   "1790600": {
     "config_count": 187,
@@ -11628,7 +11666,7 @@
     "name": "Darkest Dungeon\u00ae II"
   },
   "1941540": {
-    "config_count": 2,
+    "config_count": 3,
     "devices": [
       {
         "d": "Adreno__TM__830",
@@ -14030,7 +14068,7 @@
     "name": "Tenebris Somnia"
   },
   "2124490": {
-    "config_count": 6,
+    "config_count": 8,
     "devices": [
       {
         "d": "Adreno__TM__840",
@@ -14054,7 +14092,9 @@
       }
     ],
     "folders": [
-      "SILENT_HILL_2"
+      "SILENT_HILL_2",
+      "SILENT_HILL_3",
+      "SilentHill"
     ],
     "name": "SILENT HILL 2"
   },
@@ -16006,7 +16046,7 @@
     "name": "THE KING OF FIGHTERS 2002 UNLIMITED MATCH"
   },
   "222480": {
-    "config_count": 22,
+    "config_count": 21,
     "devices": [
       {
         "d": "24040RN64Y",
@@ -16046,8 +16086,7 @@
     ],
     "folders": [
       "Resident_Evil_Revelations",
-      "rerev",
-      "resident_revelations"
+      "rerev"
     ],
     "name": "Resident Evil Revelations"
   },
@@ -18736,14 +18775,6 @@
     ],
     "name": "MOUSE: P.I. For Hire"
   },
-  "2417610": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "Metal_Gear_Solid"
-    ],
-    "name": "METAL GEAR SOLID \u0394: SNAKE EATER"
-  },
   "241930": {
     "config_count": 10,
     "devices": [
@@ -19401,14 +19432,6 @@
       "Assetto_Corsa"
     ],
     "name": "Assetto Corsa"
-  },
-  "2442460": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "Vector"
-    ],
-    "name": "Citizen Sleeper 2: Starward Vector"
   },
   "244450": {
     "config_count": 2,
@@ -22162,25 +22185,6 @@
     ],
     "name": "Karos Classic"
   },
-  "2723810": {
-    "config_count": 4,
-    "devices": [
-      {
-        "d": "Adreno__TM__830",
-        "m": "Odin3",
-        "s": "Adreno (TM) 830"
-      },
-      {
-        "d": "Adreno__TM__735",
-        "m": "24069PC21G",
-        "s": "Adreno (TM) 735"
-      }
-    ],
-    "folders": [
-      "SB"
-    ],
-    "name": "SBcatfight game"
-  },
   "272510": {
     "config_count": 12,
     "devices": [
@@ -23480,7 +23484,7 @@
     "name": "Decktamer Demo"
   },
   "287290": {
-    "config_count": 31,
+    "config_count": 32,
     "devices": [
       {
         "d": "G615_MC2",
@@ -23520,7 +23524,8 @@
     ],
     "folders": [
       "Resident_Evil_Revelations_2",
-      "rerev2"
+      "rerev2",
+      "resident_revelations"
     ],
     "name": "Resident Evil Revelations 2"
   },
@@ -24350,7 +24355,7 @@
     "name": "Heatwave"
   },
   "298110": {
-    "config_count": 26,
+    "config_count": 27,
     "devices": [
       {
         "d": "G68_MC4",
@@ -24406,6 +24411,11 @@
         "d": "G720_MC7",
         "m": "Mali",
         "s": "Mali-G720 MC7"
+      },
+      {
+        "d": "Adreno__TM__735",
+        "m": "24069PC21I",
+        "s": "Adreno (TM) 735"
       },
       {
         "d": "Adreno__TM__750",
@@ -26647,7 +26657,7 @@
     "name": "DRAGON BALL XENOVERSE"
   },
   "3240220": {
-    "config_count": 2596,
+    "config_count": 2597,
     "devices": [
       {
         "d": "G52_MC2",
@@ -31159,7 +31169,7 @@
     "name": "Plants vs. Zombies\u2122: Replanted"
   },
   "3659280": {
-    "config_count": 8,
+    "config_count": 5,
     "devices": [
       {
         "d": "Adreno__TM__840",
@@ -31180,11 +31190,6 @@
         "d": "G78",
         "m": "Mali",
         "s": "Mali-G78"
-      },
-      {
-        "d": "Adreno__TM__830",
-        "m": "S938B",
-        "s": "Adreno (TM) 830"
       }
     ],
     "folders": [
@@ -31479,6 +31484,14 @@
       "Nioh"
     ],
     "name": "Nioh 3"
+  },
+  "3681610": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "DRAGON_QUEST_MONSTERS__The_Withered_World"
+    ],
+    "name": "DRAGON QUEST MONSTERS: The Withered World"
   },
   "368230": {
     "config_count": 1,
@@ -32504,6 +32517,14 @@
     ],
     "name": "Dead Island: Riptide Definitive Edition"
   },
+  "3832030": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "Vector"
+    ],
+    "name": "BOOST VECTOR EX"
+  },
   "383870": {
     "config_count": 2,
     "devices": [
@@ -32589,6 +32610,14 @@
       "WATERPUNK"
     ],
     "name": "Waterpunk"
+  },
+  "3859630": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "Metal_Gear_Solid"
+    ],
+    "name": "METAL GEAR SOLID: MASTER COLLECTION Vol.2"
   },
   "3864890": {
     "config_count": 1,
@@ -32945,20 +32974,6 @@
       "Tekken_7"
     ],
     "name": "TEKKEN 7"
-  },
-  "3906660": {
-    "config_count": 2,
-    "devices": [
-      {
-        "d": "Adreno__TM__642L",
-        "m": "2109119DG",
-        "s": "Adreno (TM) 642L"
-      }
-    ],
-    "folders": [
-      "Sacred"
-    ],
-    "name": "Sacred 2 Remaster"
   },
   "3907880": {
     "config_count": 1,
@@ -34296,14 +34311,6 @@
     ],
     "name": "BioShock\u2122 2 Remastered"
   },
-  "40990": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "Mafia"
-    ],
-    "name": "Mafia"
-  },
   "4100940": {
     "config_count": 9,
     "devices": [
@@ -35102,7 +35109,7 @@
     "name": "Innocent Assault SS"
   },
   "42680": {
-    "config_count": 51,
+    "config_count": 50,
     "devices": [
       {
         "d": "Infinix_X6833B",
@@ -36186,7 +36193,7 @@
     "name": "Zenonia 1"
   },
   "454650": {
-    "config_count": 7,
+    "config_count": 8,
     "devices": [
       {
         "d": "G57_MC2",
@@ -36210,7 +36217,8 @@
       }
     ],
     "folders": [
-      "DRAGON_BALL_XENOVERSE_2"
+      "DRAGON_BALL_XENOVERSE_2",
+      "DragonBall_XenoVerse"
     ],
     "name": "DRAGON BALL XENOVERSE 2"
   },
@@ -39746,14 +39754,6 @@
     ],
     "name": "Fantasy Grounds - CS1 After Winter's Dark: Aihrde Setting (Castles & Crusades)"
   },
-  "59191": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "DragonBall_XenoVerse"
-    ],
-    "name": "DRAGONBALL XENOVERSE Bundle Edition"
-  },
   "593280": {
     "config_count": 1,
     "devices": [
@@ -40121,7 +40121,7 @@
     "name": "Moonlighter"
   },
   "606280": {
-    "config_count": 11,
+    "config_count": 10,
     "devices": [
       {
         "d": "Adreno__TM__710",
@@ -40134,19 +40134,13 @@
         "s": "Adreno (TM) 825"
       },
       {
-        "d": "Adreno__TM__750",
-        "m": "Pocket_S2_Pro",
-        "s": "Adreno (TM) 750"
-      },
-      {
         "d": "Immortalis_MC12",
         "m": "G925",
         "s": "Mali-G925-Immortalis MC12"
       }
     ],
     "folders": [
-      "Darksiders_III",
-      "Darksiders"
+      "Darksiders_III"
     ],
     "name": "Darksiders III"
   },
@@ -41521,7 +41515,7 @@
     "name": "Death Coming/\u6b7b\u795e\u6765\u4e86"
   },
   "710920": {
-    "config_count": 6,
+    "config_count": 7,
     "devices": [
       {
         "d": "Adreno__TM__A32",
@@ -41534,6 +41528,11 @@
         "s": "Mali-G720 MC7"
       },
       {
+        "d": "Adreno__TM__750",
+        "m": "Pocket_S2_Pro",
+        "s": "Adreno (TM) 750"
+      },
+      {
         "d": "Immortalis_MC12",
         "m": "G925",
         "s": "Mali-G925-Immortalis MC12"
@@ -41541,6 +41540,7 @@
     ],
     "folders": [
       "Darksiders_Genesis",
+      "Darksiders",
       "DarksidersGenesis",
       "Darksiders_genesis"
     ],
@@ -48231,7 +48231,7 @@
     "name": "PES 2012"
   },
   "name:pes-2013": {
-    "config_count": 3410,
+    "config_count": 3411,
     "devices": [
       {
         "d": "G52_MC2",
@@ -51314,6 +51314,14 @@
       "Wasteland_3_Colorado_Survival_Gear_DLC"
     ],
     "name": "Wasteland 3 Colorado Survival Gear Dlc"
+  },
+  "name:windows-steam-client-x64": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "Windows_Steam_Client_x64"
+    ],
+    "name": "Windows Steam Client X64"
   },
   "name:wizard-school-exchange-student": {
     "config_count": 1,
