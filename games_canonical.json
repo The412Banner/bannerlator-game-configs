@@ -1133,14 +1133,6 @@
     ],
     "name": "F1 2020"
   },
-  "1080920": {
-    "config_count": 2,
-    "devices": [],
-    "folders": [
-      "GRID_2"
-    ],
-    "name": "Defense Grid 2 - Aftermath"
-  },
   "108600": {
     "config_count": 4,
     "devices": [],
@@ -9431,6 +9423,20 @@
     ],
     "name": "Minecraft Dungeons"
   },
+  "1675200": {
+    "config_count": 5,
+    "devices": [
+      {
+        "d": "Adreno__TM__825",
+        "m": "A024",
+        "s": "Adreno (TM) 825"
+      }
+    ],
+    "folders": [
+      "Steam"
+    ],
+    "name": "Steam Deck"
+  },
   "1676840": {
     "config_count": 1,
     "devices": [],
@@ -14648,7 +14654,7 @@
     "name": "Aero GPX"
   },
   "2161700": {
-    "config_count": 18,
+    "config_count": 17,
     "devices": [
       {
         "d": "Adreno__TM__830",
@@ -14699,8 +14705,7 @@
     "folders": [
       "Persona_3_Reload",
       "____-_______Persona_3_Reload",
-      "P3R",
-      "re3"
+      "P3R"
     ],
     "name": "Persona 3 Reload"
   },
@@ -15987,7 +15992,7 @@
     "name": "Five Nights at Freddy's: Secret of the Mimic"
   },
   "221540": {
-    "config_count": 4,
+    "config_count": 6,
     "devices": [
       {
         "d": "ANGLE___Samsung_Xclipse_940__on_Vulkan_1_3_279_",
@@ -20924,26 +20929,6 @@
     ],
     "name": "Dispatch"
   },
-  "2593290": {
-    "config_count": 3,
-    "devices": [
-      {
-        "d": "Adreno__TM__642L",
-        "m": "RMX3363",
-        "s": "Adreno (TM) 642L"
-      },
-      {
-        "d": "Adreno__TM__840",
-        "m": "S948U",
-        "s": "Adreno (TM) 840"
-      }
-    ],
-    "folders": [
-      "Dragon_s_Dogma_-_Dark_Arisen",
-      "Dragon_s_Dogma__Dark_Arisen"
-    ],
-    "name": "Dragon's Dogma 2: Dark Arisen Expansion"
-  },
   "2594540": {
     "config_count": 1,
     "devices": [
@@ -21831,6 +21816,20 @@
     ],
     "name": "Outbound"
   },
+  "2688": {
+    "config_count": 2,
+    "devices": [
+      {
+        "d": "Adreno__TM__725",
+        "m": "23049PCD8G",
+        "s": "Adreno (TM) 725"
+      }
+    ],
+    "folders": [
+      "Watch_Dogs_2"
+    ],
+    "name": "Watch Dogs 2"
+  },
   "268910": {
     "config_count": 47,
     "devices": [
@@ -21942,6 +21941,14 @@
       "Kindergarten3"
     ],
     "name": "Kindergarten 3"
+  },
+  "2696230": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "GBVSR"
+    ],
+    "name": "GBVSR - System Voice Set"
   },
   "269650": {
     "config_count": 1,
@@ -22235,6 +22242,25 @@
       "Karos_Classic"
     ],
     "name": "Karos Classic"
+  },
+  "2723810": {
+    "config_count": 4,
+    "devices": [
+      {
+        "d": "Adreno__TM__830",
+        "m": "Odin3",
+        "s": "Adreno (TM) 830"
+      },
+      {
+        "d": "Adreno__TM__735",
+        "m": "24069PC21G",
+        "s": "Adreno (TM) 735"
+      }
+    ],
+    "folders": [
+      "SB"
+    ],
+    "name": "SBcatfight game"
   },
   "272510": {
     "config_count": 12,
@@ -22839,6 +22865,20 @@
       "Castlevania_Lords_of_Shadow___Mirror_of_Fate_HD"
     ],
     "name": "Castlevania Lords Of Shadow Mirror Of Fate Hd"
+  },
+  "2825860": {
+    "config_count": 1,
+    "devices": [
+      {
+        "d": "Adreno__TM__850",
+        "m": "AN00",
+        "s": "Adreno (TM) 850"
+      }
+    ],
+    "folders": [
+      "The_Sinking_City_2"
+    ],
+    "name": "The Sinking City 2"
   },
   "2830030": {
     "config_count": 1,
@@ -26115,25 +26155,6 @@
     ],
     "name": "Montabi"
   },
-  "3145740": {
-    "config_count": 4,
-    "devices": [
-      {
-        "d": "Adreno__TM__830",
-        "m": "Odin3",
-        "s": "Adreno (TM) 830"
-      },
-      {
-        "d": "Adreno__TM__735",
-        "m": "24069PC21G",
-        "s": "Adreno (TM) 735"
-      }
-    ],
-    "folders": [
-      "SB"
-    ],
-    "name": "VRider SBK\u2122"
-  },
   "314660": {
     "config_count": 1,
     "devices": [],
@@ -26726,7 +26747,7 @@
     "name": "DRAGON BALL XENOVERSE"
   },
   "3240220": {
-    "config_count": 2597,
+    "config_count": 2599,
     "devices": [
       {
         "d": "G52_MC2",
@@ -28124,6 +28145,11 @@
         "s": "Adreno (TM) 642L"
       },
       {
+        "d": "Adreno__TM__710",
+        "m": "V2339",
+        "s": "Adreno (TM) 710"
+      },
+      {
         "d": "Adreno__TM__830",
         "m": "NX9",
         "s": "Adreno (TM) 830"
@@ -28626,14 +28652,6 @@
       "Heretic___Hexen"
     ],
     "name": "Heretic + Hexen"
-  },
-  "3287490": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "GBVSR"
-    ],
-    "name": "GBVSR - Deluxe Character Pass 2"
   },
   "3287520": {
     "config_count": 1,
@@ -31350,7 +31368,7 @@
     "name": "Batman\u2122: Arkham Knight Season Pass"
   },
   "367500": {
-    "config_count": 5,
+    "config_count": 8,
     "devices": [
       {
         "d": "Adreno__TM__830",
@@ -31366,11 +31384,22 @@
         "d": "Adreno__TM__619",
         "m": "moto_g45_5G",
         "s": "Adreno (TM) 619"
+      },
+      {
+        "d": "Adreno__TM__642L",
+        "m": "RMX3363",
+        "s": "Adreno (TM) 642L"
+      },
+      {
+        "d": "Adreno__TM__840",
+        "m": "S948U",
+        "s": "Adreno (TM) 840"
       }
     ],
     "folders": [
       "Dragon_s_Dogma__Dark_Arisen",
-      "DDDA"
+      "DDDA",
+      "Dragon_s_Dogma_-_Dark_Arisen"
     ],
     "name": "Dragon's Dogma: Dark Arisen"
   },
@@ -34711,20 +34740,6 @@
     ],
     "name": "R-Type Dimensions III"
   },
-  "4165910": {
-    "config_count": 5,
-    "devices": [
-      {
-        "d": "Adreno__TM__825",
-        "m": "A024",
-        "s": "Adreno (TM) 825"
-      }
-    ],
-    "folders": [
-      "Steam"
-    ],
-    "name": "Steam Machine"
-  },
   "418030": {
     "config_count": 1,
     "devices": [
@@ -36035,7 +36050,7 @@
     "name": "Farming Simulator 17"
   },
   "447040": {
-    "config_count": 33,
+    "config_count": 32,
     "devices": [
       {
         "d": "G720_MC7",
@@ -39022,6 +39037,14 @@
       "SaintsRowTheThird"
     ],
     "name": "Saints Row: The Third"
+  },
+  "5523250": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "_________________________________100___"
+    ],
+    "name": "100,000 Tickets"
   },
   "552520": {
     "config_count": 22,
@@ -44576,7 +44599,7 @@
     "name": "Volcanoids"
   },
   "952060": {
-    "config_count": 95,
+    "config_count": 96,
     "devices": [
       {
         "d": "Adreno__TM__750",
@@ -44733,7 +44756,8 @@
       "Resident_Evil_3",
       "Resident_Evil_3_____________________________________________",
       "_Resident_Evil_3_",
-      "Resident_Evil_3__DX11_"
+      "Resident_Evil_3__DX11_",
+      "re3"
     ],
     "name": "Resident Evil 3"
   },
@@ -48297,7 +48321,7 @@
     "name": "PES 2012"
   },
   "name:pes-2013": {
-    "config_count": 3411,
+    "config_count": 3412,
     "devices": [
       {
         "d": "G52_MC2",
@@ -49933,7 +49957,7 @@
     "name": "PES 2017 Online Warriors Crack"
   },
   "name:pes-2018": {
-    "config_count": 48,
+    "config_count": 50,
     "devices": [
       {
         "d": "G57",
@@ -50011,11 +50035,6 @@
         "s": "Mali-G720 MC7"
       },
       {
-        "d": "Adreno__TM__825",
-        "m": "25053PC47G",
-        "s": "Adreno (TM) 825"
-      },
-      {
         "d": "Adreno__TM__840",
         "m": "S948B",
         "s": "Adreno (TM) 840"
@@ -50034,6 +50053,11 @@
         "d": "G52_MC2",
         "m": "Mali",
         "s": "Mali-G52 MC2"
+      },
+      {
+        "d": "Adreno__TM__825",
+        "m": "25053PC47G",
+        "s": "Adreno (TM) 825"
       }
     ],
     "folders": [
