@@ -1133,14 +1133,6 @@
     ],
     "name": "F1 2020"
   },
-  "1080920": {
-    "config_count": 2,
-    "devices": [],
-    "folders": [
-      "GRID_2"
-    ],
-    "name": "Defense Grid 2 - Aftermath"
-  },
   "108600": {
     "config_count": 4,
     "devices": [],
@@ -2627,7 +2619,7 @@
     "name": "FINAL FANTASY"
   },
   "1174180": {
-    "config_count": 82,
+    "config_count": 83,
     "devices": [
       {
         "d": "SM8750P",
@@ -2765,11 +2757,6 @@
         "s": "Adreno (TM) 750"
       },
       {
-        "d": "Adreno__TM__825",
-        "m": "25053PC47G",
-        "s": "Adreno (TM) 825"
-      },
-      {
         "d": "PowerVR_Rogue_GE8322",
         "m": "VILLAON_V654L",
         "s": "PowerVR Rogue GE8322"
@@ -2778,6 +2765,11 @@
         "d": "Adreno__TM__710",
         "m": "23122PCD1G",
         "s": "Adreno (TM) 710"
+      },
+      {
+        "d": "Adreno__TM__825",
+        "m": "25053PC47G",
+        "s": "Adreno (TM) 825"
       },
       {
         "d": "Adreno__TM__650",
@@ -3342,7 +3334,7 @@
     "name": "Bully: Scholarship Edition"
   },
   "12210": {
-    "config_count": 524,
+    "config_count": 526,
     "devices": [
       {
         "d": "ANGLE___Samsung_Xclipse_960__on_Vulkan_1_4_304_",
@@ -3841,7 +3833,8 @@
       "Grand_Theft_Auto_IV__The_Complete_Edition_",
       "Grand_Theft_Auto_IV_________________________________________",
       "Grand_Theft_Auto_IV__________________________________________",
-      "Grand_Theft_Auto_IV_-_The_Complete_Edition"
+      "Grand_Theft_Auto_IV_-_The_Complete_Edition",
+      "grand_Theft_Auto_IV"
     ],
     "name": "Grand Theft Auto IV: The Complete Edition"
   },
@@ -16005,7 +15998,7 @@
     "name": "Five Nights at Freddy's: Secret of the Mimic"
   },
   "221540": {
-    "config_count": 4,
+    "config_count": 6,
     "devices": [
       {
         "d": "ANGLE___Samsung_Xclipse_940__on_Vulkan_1_3_279_",
@@ -16733,7 +16726,7 @@
     "name": "Warhammer 40,000: Dawn of War IV"
   },
   "227300": {
-    "config_count": 364,
+    "config_count": 365,
     "devices": [
       {
         "d": "PowerVR_Rogue_GE8320",
@@ -17076,11 +17069,6 @@
         "s": "Adreno (TM) 619"
       },
       {
-        "d": "G68",
-        "m": "Mali",
-        "s": "Mali-G68"
-      },
-      {
         "d": "Adreno__TM__642L",
         "m": "22101320G",
         "s": "Adreno (TM) 642L"
@@ -17104,6 +17092,11 @@
         "d": "Adreno__TM__710",
         "m": "2312DRA50G",
         "s": "Adreno (TM) 710"
+      },
+      {
+        "d": "G68",
+        "m": "Mali",
+        "s": "Mali-G68"
       },
       {
         "d": "PowerVR_Rogue_GE8320",
@@ -26771,7 +26764,7 @@
     "name": "DRAGON BALL XENOVERSE"
   },
   "3240220": {
-    "config_count": 2599,
+    "config_count": 2602,
     "devices": [
       {
         "d": "G52_MC2",
@@ -27654,11 +27647,6 @@
         "s": "Adreno (TM) 740"
       },
       {
-        "d": "Adreno__TM__610",
-        "m": "23129RA5FL",
-        "s": "Adreno (TM) 610"
-      },
-      {
         "d": "Adreno__TM__613",
         "m": "23076RN4BI",
         "s": "Adreno (TM) 613"
@@ -28172,6 +28160,11 @@
         "d": "Adreno__TM__710",
         "m": "V2339",
         "s": "Adreno (TM) 710"
+      },
+      {
+        "d": "Adreno__TM__610",
+        "m": "23129RA5FL",
+        "s": "Adreno (TM) 610"
       },
       {
         "d": "Adreno__TM__830",
@@ -33688,7 +33681,7 @@
     "name": "OPEN FOR BUSINESS: Game & Movie Store Simulator"
   },
   "39210": {
-    "config_count": 20,
+    "config_count": 21,
     "devices": [
       {
         "d": "Adreno__TM__825",
@@ -33719,13 +33712,19 @@
         "d": "Adreno__TM__650",
         "m": "M2102J2SC",
         "s": "Adreno (TM) 650"
+      },
+      {
+        "d": "G57_MC2",
+        "m": "Mali",
+        "s": "Mali-G57 MC2"
       }
     ],
     "folders": [
       "Final_Fantasy_XI",
       "Final_Fantasy_XI_",
       "____14_____",
-      "_____1"
+      "_____1",
+      "_____________________________________1___________"
     ],
     "name": "FINAL FANTASY XIV Online"
   },
@@ -36305,7 +36304,7 @@
     "name": "Zenonia 1"
   },
   "454650": {
-    "config_count": 8,
+    "config_count": 7,
     "devices": [
       {
         "d": "G57_MC2",
@@ -36329,8 +36328,7 @@
       }
     ],
     "folders": [
-      "DRAGON_BALL_XENOVERSE_2",
-      "DragonBall_XenoVerse"
+      "DRAGON_BALL_XENOVERSE_2"
     ],
     "name": "DRAGON BALL XENOVERSE 2"
   },
@@ -36703,6 +36701,14 @@
       "Planescape__Torment__Enhanced_Edition"
     ],
     "name": "Planescape: Torment: Enhanced Edition"
+  },
+  "4664250": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "A51"
+    ],
+    "name": "Motel 51: Papers, Keys & Aliens"
   },
   "4676340": {
     "config_count": 1,
@@ -38423,14 +38429,6 @@
     ],
     "name": "Hello Neighbor"
   },
-  "5224540": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "A51"
-    ],
-    "name": "AREA 51: The Awakening"
-  },
   "524220": {
     "config_count": 20,
     "devices": [
@@ -39873,6 +39871,14 @@
       "Counter_Strike_1_6__________________________________________"
     ],
     "name": "Fantasy Grounds - CS1 After Winter's Dark: Aihrde Setting (Castles & Crusades)"
+  },
+  "59191": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "DragonBall_XenoVerse"
+    ],
+    "name": "DRAGONBALL XENOVERSE Bundle Edition"
   },
   "593280": {
     "config_count": 1,
@@ -48375,7 +48381,7 @@
     "name": "PES 2012"
   },
   "name:pes-2013": {
-    "config_count": 3412,
+    "config_count": 3415,
     "devices": [
       {
         "d": "G52_MC2",
