@@ -1,10 +1,10 @@
 raw folders: 3102   total configs: 18500
 non-game (filtered out): 173
-MERGED canonical games (have appid): 2532
-  folders collapsed by merge: 867
+MERGED canonical games (have appid): 2531
+  folders collapsed by merge: 868
 still-unresolved real games (no appid): 766
-GAME-COUNT RATE: 2532/3298 = 77%  (vs 67% raw baseline)
-CONFIG-COVERAGE (matters for matching): 19291/20690 = 93%
+GAME-COUNT RATE: 2531/3297 = 77%  (vs 67% raw baseline)
+CONFIG-COVERAGE (matters for matching): 19292/20691 = 93%
 top-merged examples:
   appid 1665460: 24 folders, 118 configs, 27 devices  ['PES', 'PES_13', 'PES_2013']
   appid 1506830: 18 folders, 127 configs, 43 devices  ['FIFA_06_____________________________________________________', 'FIFA_13', 'FIFA_13_____________________________________________________']
@@ -13,4 +13,4 @@ top-merged examples:
   appid name:pes-2013: 16 folders, 3412 configs, 213 devices  ['PES2013', 'PES_2013_Fix', 'PES_2013_LEND_RIO_']
   appid 311210: 10 folders, 65 configs, 25 devices  ['BlackOps', 'Call_of_Duty_', 'Call_of_Duty_3______________________________________________']
   appid 292030: 10 folders, 21 configs, 11 devices  ['The_Witcher_3__Wild_Hunt_-_Complete_Edition', 'The_Witcher_3__Wild_Hunt___Remastered', 'The_Witcher_3']
-  appid 2050650: 9 folders, 92 configs, 23 devices  ['RE4', 'RE_4', 'Re4']
+  appid 2050650: 9 folders, 93 configs, 23 devices  ['RE4', 'RE_4', 'Re4']
