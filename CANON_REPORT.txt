@@ -3,8 +3,8 @@ non-game (filtered out): 173
 MERGED canonical games (have appid): 2533
   folders collapsed by merge: 867
 still-unresolved real games (no appid): 768
-GAME-COUNT RATE: 2533/3301 = 77%  (vs 67% raw baseline)
-CONFIG-COVERAGE (matters for matching): 19315/20718 = 93%
+GAME-COUNT RATE: 2532/3300 = 77%  (vs 67% raw baseline)
+CONFIG-COVERAGE (matters for matching): 19316/20719 = 93%
 top-merged examples:
   appid 1665460: 24 folders, 118 configs, 27 devices  ['PES', 'PES_13', 'PES_2013']
   appid 1506830: 18 folders, 127 configs, 43 devices  ['FIFA_06_____________________________________________________', 'FIFA_13', 'FIFA_13_____________________________________________________']
