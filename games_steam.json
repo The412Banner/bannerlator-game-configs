@@ -3431,6 +3431,12 @@
     "method": "fuzzy",
     "steam_name": "F1\u00ae 25"
   },
+  "F1_2012": {
+    "appid": 3059520,
+    "cover": "https://cdn.akamai.steamstatic.com/steam/apps/3059520/header.jpg",
+    "method": "fuzzy",
+    "steam_name": "F1\u00ae 25"
+  },
   "F1_2013": {
     "appid": 3059520,
     "method": "fuzzy",
@@ -11706,6 +11712,12 @@
     "appid": 1121640,
     "method": "naive",
     "steam_name": "The Wandering Village"
+  },
+  "The_Witcher": {
+    "appid": 292030,
+    "cover": "https://cdn.akamai.steamstatic.com/steam/apps/292030/header.jpg",
+    "method": "naive",
+    "steam_name": "The Witcher 3: Wild Hunt \u2014 Remastered"
   },
   "The_Witcher_2_-_Assassins_of_Kings_Enhanced_Edition_________": {
     "appid": 20920,
