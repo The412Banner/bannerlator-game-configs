@@ -9934,6 +9934,14 @@
     ],
     "name": "Mirror's Edge\u2122"
   },
+  "17430": {
+    "config_count": 2,
+    "devices": [],
+    "folders": [
+      "Need_for_Speed_Undercover"
+    ],
+    "name": "Need For Speed Undercover"
+  },
   "17460": {
     "config_count": 1,
     "devices": [
@@ -45873,6 +45881,20 @@
     ],
     "name": "Bootstrappackagedgame"
   },
+  "name:burnout-paradise-the-ultimate-box": {
+    "config_count": 1,
+    "devices": [
+      {
+        "d": "G615_MC2",
+        "m": "Mali",
+        "s": "Mali-G615 MC2"
+      }
+    ],
+    "folders": [
+      "Burnout_Paradise_The_Ultimate_Box"
+    ],
+    "name": "Burnout Paradise The Ultimate Box"
+  },
   "name:call-of-duty-world-at-war-game": {
     "config_count": 1,
     "devices": [
@@ -47868,11 +47890,20 @@
     ],
     "name": "Need For Speed Black Edition"
   },
+  "name:need-for-speed-carbon": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "Need_For_Speed_Carbon"
+    ],
+    "name": "Need For Speed Carbon"
+  },
   "name:need-for-speed-most-wanted-black-edition": {
-    "config_count": 3,
+    "config_count": 4,
     "devices": [],
     "folders": [
       "Need_For_Speed_Most_Wanted_Black_Edition",
+      "Need_For_Speed_Most_wanted_black_edition",
       "Need_For_Speed__Most_Wanted_Black_Edition"
     ],
     "name": "Need For Speed Most Wanted Black Edition"
@@ -47929,14 +47960,6 @@
       "Need_for_Speed_The_Run"
     ],
     "name": "Need For Speed The Run"
-  },
-  "name:need-for-speed-undercover": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "Need_for_Speed_Undercover"
-    ],
-    "name": "Need For Speed Undercover"
   },
   "name:need-for-speed-underground": {
     "config_count": 2,
