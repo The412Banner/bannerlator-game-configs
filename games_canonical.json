@@ -2619,7 +2619,7 @@
     "name": "FINAL FANTASY"
   },
   "1174180": {
-    "config_count": 83,
+    "config_count": 85,
     "devices": [
       {
         "d": "SM8750P",
@@ -2770,6 +2770,11 @@
         "d": "Adreno__TM__825",
         "m": "25053PC47G",
         "s": "Adreno (TM) 825"
+      },
+      {
+        "d": "Adreno__TM__840",
+        "m": "2607APCA5G",
+        "s": "Adreno (TM) 840"
       },
       {
         "d": "Adreno__TM__650",
@@ -3334,7 +3339,7 @@
     "name": "Bully: Scholarship Edition"
   },
   "12210": {
-    "config_count": 533,
+    "config_count": 535,
     "devices": [
       {
         "d": "ANGLE___Samsung_Xclipse_960__on_Vulkan_1_4_304_",
@@ -4254,6 +4259,20 @@
       "Beach_Buggy_Racing_2_-_Island_Adventure"
     ],
     "name": "Beach Buggy Racing 2 - Island Adventure"
+  },
+  "12320": {
+    "config_count": 2,
+    "devices": [
+      {
+        "d": "Adreno__TM__642L",
+        "m": "2109119DG",
+        "s": "Adreno (TM) 642L"
+      }
+    ],
+    "folders": [
+      "Sacred"
+    ],
+    "name": "Sacred Gold"
   },
   "1232460": {
     "config_count": 1,
@@ -11665,7 +11684,7 @@
     "name": "Fifa 19"
   },
   "1938090": {
-    "config_count": 4,
+    "config_count": 3,
     "devices": [
       {
         "d": "Adreno__TM__650",
@@ -11675,7 +11694,6 @@
     ],
     "folders": [
       "Call_Of_Duty_MW2",
-      "CallOf_Duty",
       "Call_of_Duty"
     ],
     "name": "Call of Duty\u00ae"
@@ -16720,7 +16738,7 @@
     "name": "Warhammer 40,000: Dawn of War IV"
   },
   "227300": {
-    "config_count": 365,
+    "config_count": 366,
     "devices": [
       {
         "d": "PowerVR_Rogue_GE8320",
@@ -18811,6 +18829,14 @@
     ],
     "name": "MOUSE: P.I. For Hire"
   },
+  "2417610": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "Metal_Gear_Solid"
+    ],
+    "name": "METAL GEAR SOLID \u0394: SNAKE EATER"
+  },
   "241930": {
     "config_count": 10,
     "devices": [
@@ -19332,7 +19358,7 @@
     "name": "The Legend of Heroes: Trails into Reverie - SSS Summer Splash Set"
   },
   "243470": {
-    "config_count": 46,
+    "config_count": 47,
     "devices": [
       {
         "d": "Adreno__TM__619",
@@ -19446,7 +19472,7 @@
     "name": "DRAGON QUEST BUILDERS"
   },
   "244210": {
-    "config_count": 3,
+    "config_count": 1,
     "devices": [
       {
         "d": "G77_MC9",
@@ -26542,8 +26568,14 @@
     "name": "Soccer Manager 2027"
   },
   "3218630": {
-    "config_count": 1,
-    "devices": [],
+    "config_count": 2,
+    "devices": [
+      {
+        "d": "G68",
+        "m": "Mali",
+        "s": "Mali-G68"
+      }
+    ],
     "folders": [
       "Super_Woden_Rally_Edge"
     ],
@@ -26752,7 +26784,7 @@
     "name": "DRAGON BALL XENOVERSE"
   },
   "3240220": {
-    "config_count": 2603,
+    "config_count": 2605,
     "devices": [
       {
         "d": "G52_MC2",
@@ -29691,14 +29723,6 @@
       "Heavy_Weapon"
     ],
     "name": "Heavy Weapon Deluxe"
-  },
-  "3419290": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "GodForsaken"
-    ],
-    "name": "GOD FORSAKEN"
   },
   "341940": {
     "config_count": 4,
@@ -32730,14 +32754,6 @@
     ],
     "name": "Waterpunk"
   },
-  "3859630": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "Metal_Gear_Solid"
-    ],
-    "name": "METAL GEAR SOLID: MASTER COLLECTION Vol.2"
-  },
   "3864890": {
     "config_count": 1,
     "devices": [
@@ -33093,20 +33109,6 @@
       "Tekken_7"
     ],
     "name": "TEKKEN 7"
-  },
-  "3906660": {
-    "config_count": 2,
-    "devices": [
-      {
-        "d": "Adreno__TM__642L",
-        "m": "2109119DG",
-        "s": "Adreno (TM) 642L"
-      }
-    ],
-    "folders": [
-      "Sacred"
-    ],
-    "name": "Sacred 2 Remaster"
   },
   "3907880": {
     "config_count": 1,
@@ -33986,6 +33988,14 @@
       "The_Spike"
     ],
     "name": "The Spike Cross"
+  },
+  "3985080": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "GodForsaken"
+    ],
+    "name": "GOD FORSAKEN - Costume Expansion Pack"
   },
   "3991860": {
     "config_count": 1,
@@ -35100,7 +35110,7 @@
     "name": "Trails in the Sky 2nd Chapter"
   },
   "4231820": {
-    "config_count": 7,
+    "config_count": 8,
     "devices": [
       {
         "d": "Adreno__TM__830",
@@ -35111,6 +35121,11 @@
         "d": "G57_MC2",
         "m": "Mali",
         "s": "Mali-G57 MC2"
+      },
+      {
+        "d": "Adreno__TM__650",
+        "m": "Retroid_Pocket_5",
+        "s": "Adreno (TM) 650"
       }
     ],
     "folders": [
@@ -35919,7 +35934,7 @@
     "name": "Dragon Ball Sparking Zero - Super Limit-Breaking Neo"
   },
   "4435490": {
-    "config_count": 8,
+    "config_count": 9,
     "devices": [
       {
         "d": "G57_MC2",
@@ -35947,6 +35962,7 @@
       "Call_of_Duty_4",
       "Call_of_Duty___Modern_Warfare_",
       "COD__Modern_Warfare",
+      "CallOf_Duty",
       "Call_of_Duty_4_Modern_Warfare",
       "Call_of_duty_Modern_Warfare",
       "call_of_duty_4_modern_Warfare"
@@ -42895,7 +42911,7 @@
     "name": "Monster Sanctuary"
   },
   "814380": {
-    "config_count": 100,
+    "config_count": 101,
     "devices": [
       {
         "d": "Adreno__TM__650",
@@ -46400,7 +46416,7 @@
     "name": "Easy Anti Cheat Bootstrapper Eos"
   },
   "name:efootball-2021": {
-    "config_count": 64,
+    "config_count": 65,
     "devices": [
       {
         "d": "Adreno__TM__650",
@@ -48405,7 +48421,7 @@
     "name": "PES 2012"
   },
   "name:pes-2013": {
-    "config_count": 3418,
+    "config_count": 3421,
     "devices": [
       {
         "d": "G52_MC2",
@@ -49293,11 +49309,6 @@
         "s": "PowerVR Rogue GE8320"
       },
       {
-        "d": "Adreno__TM__610",
-        "m": "25062RN2DL",
-        "s": "Adreno (TM) 610"
-      },
-      {
         "d": "Adreno__TM__710",
         "m": "25118PC98G",
         "s": "Adreno (TM) 710"
@@ -49418,11 +49429,6 @@
         "s": "Mali-G615 MC6"
       },
       {
-        "d": "G57_MC2",
-        "m": "Mali",
-        "s": "Mali-G57 MC2"
-      },
-      {
         "d": "G76",
         "m": "Mali",
         "s": "Mali-G76"
@@ -49451,6 +49457,16 @@
         "d": "Adreno__TM__612",
         "m": "motorola_one_hyper",
         "s": "Adreno (TM) 612"
+      },
+      {
+        "d": "Adreno__TM__610",
+        "m": "25062RN2DL",
+        "s": "Adreno (TM) 610"
+      },
+      {
+        "d": "G57_MC2",
+        "m": "Mali",
+        "s": "Mali-G57 MC2"
       },
       {
         "d": "Adreno__TM__740",
