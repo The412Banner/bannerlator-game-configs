@@ -1,14 +1,14 @@
-raw folders: 3106   total configs: 18572
+raw folders: 3106   total configs: 18575
 non-game (filtered out): 173
-MERGED canonical games (have appid): 2531
+MERGED canonical games (have appid): 2532
   folders collapsed by merge: 868
 still-unresolved real games (no appid): 769
-GAME-COUNT RATE: 2531/3300 = 77%  (vs 67% raw baseline)
-CONFIG-COVERAGE (matters for matching): 19359/20766 = 93%
+GAME-COUNT RATE: 2532/3301 = 77%  (vs 67% raw baseline)
+CONFIG-COVERAGE (matters for matching): 19362/20769 = 93%
 top-merged examples:
-  appid 1665460: 24 folders, 118 configs, 27 devices  ['PES', 'PES_13', 'PES_2013']
+  appid 1665460: 24 folders, 119 configs, 27 devices  ['PES', 'PES_13', 'PES_2013']
   appid 1506830: 18 folders, 128 configs, 44 devices  ['FIFA_06_____________________________________________________', 'FIFA_13', 'FIFA_13_____________________________________________________']
-  appid 3240220: 18 folders, 2607 configs, 304 devices  ['GRAND_THEFT_AUTO_V', 'GTA5', 'GTA_V']
+  appid 3240220: 18 folders, 2608 configs, 304 devices  ['GRAND_THEFT_AUTO_V', 'GTA5', 'GTA_V']
   appid 1262560: 18 folders, 72 configs, 25 devices  ['Need_For_Speed__Most_Wanted__2005_', 'Need_for_Speed_-_Most_Wanted________________________________', 'Need_for_Speed_Most_Wanted']
   appid name:pes-2013: 16 folders, 3423 configs, 213 devices  ['PES2013', 'PES_2013_Fix', 'PES_2013_LEND_RIO_']
   appid 292030: 11 folders, 22 configs, 11 devices  ['The_Witcher', 'The_Witcher_3__Wild_Hunt_-_Complete_Edition', 'The_Witcher_3__Wild_Hunt___Remastered']
