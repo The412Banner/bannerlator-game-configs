@@ -4261,6 +4261,20 @@
     ],
     "name": "Beach Buggy Racing 2 - Island Adventure"
   },
+  "12320": {
+    "config_count": 2,
+    "devices": [
+      {
+        "d": "Adreno__TM__642L",
+        "m": "2109119DG",
+        "s": "Adreno (TM) 642L"
+      }
+    ],
+    "folders": [
+      "Sacred"
+    ],
+    "name": "Sacred Gold"
+  },
   "1232460": {
     "config_count": 1,
     "devices": [
@@ -5798,6 +5812,14 @@
       "Need_for_Speed_Hot_Pursuit"
     ],
     "name": "Need for Speed\u2122 Hot Pursuit Remastered"
+  },
+  "1328670": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "Mass_Effect"
+    ],
+    "name": "Mass Effect\u2122 Legendary Edition"
   },
   "1330000": {
     "config_count": 1,
@@ -9911,7 +9933,7 @@
     "name": "Mirror's Edge\u2122"
   },
   "17460": {
-    "config_count": 2,
+    "config_count": 1,
     "devices": [
       {
         "d": "Adreno__TM__825",
@@ -11695,7 +11717,7 @@
     "name": "Darkest Dungeon\u00ae II"
   },
   "1941540": {
-    "config_count": 2,
+    "config_count": 3,
     "devices": [
       {
         "d": "Adreno__TM__830",
@@ -15997,7 +16019,7 @@
     "name": "Five Nights at Freddy's: Secret of the Mimic"
   },
   "221540": {
-    "config_count": 6,
+    "config_count": 4,
     "devices": [
       {
         "d": "ANGLE___Samsung_Xclipse_940__on_Vulkan_1_3_279_",
@@ -18871,7 +18893,7 @@
     "name": "Horizon Forbidden West\u2122 Complete Edition"
   },
   "242050": {
-    "config_count": 107,
+    "config_count": 108,
     "devices": [
       {
         "d": "MT6789",
@@ -19783,9 +19805,10 @@
     "name": "Command & Conquer\u2122 3: Kane\u2019s Wrath"
   },
   "248140": {
-    "config_count": 1,
+    "config_count": 3,
     "devices": [],
     "folders": [
+      "GRID_2",
       "grid2"
     ],
     "name": "GRID 2 Demo"
@@ -25933,6 +25956,14 @@
     ],
     "name": "FINAL FANTASY XIV Online Free Trial"
   },
+  "3120600": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "RoomGirl"
+    ],
+    "name": "VR Harem Life ~ Your Room Became a Hang-Out for Girls!? ~"
+  },
   "3121490": {
     "config_count": 1,
     "devices": [
@@ -31123,14 +31154,6 @@
     ],
     "name": "GBVSR - Additional Character Set (Galleon)"
   },
-  "3606830": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "RoomGirl"
-    ],
-    "name": "Life in The Janitor's Room with A JK Girl"
-  },
   "361420": {
     "config_count": 2,
     "devices": [
@@ -33088,20 +33111,6 @@
     ],
     "name": "TEKKEN 7"
   },
-  "3906660": {
-    "config_count": 2,
-    "devices": [
-      {
-        "d": "Adreno__TM__642L",
-        "m": "2109119DG",
-        "s": "Adreno (TM) 642L"
-      }
-    ],
-    "folders": [
-      "Sacred"
-    ],
-    "name": "Sacred 2 Remaster"
-  },
   "3907880": {
     "config_count": 1,
     "devices": [],
@@ -34428,14 +34437,6 @@
     ],
     "name": "BioShock\u2122 2 Remastered"
   },
-  "40990": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "Mafia"
-    ],
-    "name": "Mafia"
-  },
   "4100940": {
     "config_count": 9,
     "devices": [
@@ -34798,7 +34799,7 @@
     ],
     "name": "R-Type Dimensions III"
   },
-  "4165890": {
+  "4165870": {
     "config_count": 5,
     "devices": [
       {
@@ -34810,7 +34811,7 @@
     "folders": [
       "Steam"
     ],
-    "name": "Steam Frame"
+    "name": "Steam Controller"
   },
   "418030": {
     "config_count": 1,
@@ -45597,6 +45598,14 @@
     ],
     "name": "Assasins Creed Iv Black Flag"
   },
+  "name:assassin-s-creed-black-blag": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "Assassin_s_Creed_Black_Blag"
+    ],
+    "name": "Assassin S Creed Black Blag"
+  },
   "name:assassinscreed-dx9": {
     "config_count": 2,
     "devices": [],
@@ -48436,7 +48445,7 @@
     "name": "PES 2012"
   },
   "name:pes-2013": {
-    "config_count": 3423,
+    "config_count": 3425,
     "devices": [
       {
         "d": "G52_MC2",
@@ -48876,11 +48885,6 @@
       {
         "d": "Adreno__TM__610",
         "m": "23028RA60L",
-        "s": "Adreno (TM) 610"
-      },
-      {
-        "d": "Adreno__TM__610",
-        "m": "moto_g_30_",
         "s": "Adreno (TM) 610"
       },
       {
@@ -49482,6 +49486,11 @@
         "d": "G57_MC2",
         "m": "Mali",
         "s": "Mali-G57 MC2"
+      },
+      {
+        "d": "Adreno__TM__610",
+        "m": "moto_g_30_",
+        "s": "Adreno (TM) 610"
       },
       {
         "d": "Adreno__TM__740",
