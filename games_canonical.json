@@ -3949,7 +3949,7 @@
     "name": "The Sims\u2122 4"
   },
   "1222680": {
-    "config_count": 64,
+    "config_count": 65,
     "devices": [
       {
         "d": "Adreno__TM__830",
@@ -16747,7 +16747,7 @@
     "name": "Warhammer 40,000: Dawn of War IV"
   },
   "227300": {
-    "config_count": 369,
+    "config_count": 370,
     "devices": [
       {
         "d": "PowerVR_Rogue_GE8320",
@@ -17065,11 +17065,6 @@
         "s": "Adreno (TM) 830"
       },
       {
-        "d": "G76_MC4",
-        "m": "Mali",
-        "s": "Mali-G76 MC4"
-      },
-      {
         "d": "G57",
         "m": "Mali",
         "s": "Mali-G57"
@@ -17118,6 +17113,11 @@
         "d": "G68",
         "m": "Mali",
         "s": "Mali-G68"
+      },
+      {
+        "d": "G76_MC4",
+        "m": "Mali",
+        "s": "Mali-G76 MC4"
       },
       {
         "d": "PowerVR_Rogue_GE8320",
@@ -32787,6 +32787,14 @@
     ],
     "name": "Nba 2K17"
   },
+  "3858850": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "Hydra"
+    ],
+    "name": "Hydra Heli"
+  },
   "3859430": {
     "config_count": 1,
     "devices": [
@@ -35255,14 +35263,6 @@
     ],
     "name": "Deadlight: Director's Cut"
   },
-  "4241690": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "Hydra"
-    ],
-    "name": "Hydra Heli 2"
-  },
   "424280": {
     "config_count": 1,
     "devices": [
@@ -36446,7 +36446,7 @@
     "name": "Zenonia 1"
   },
   "454650": {
-    "config_count": 8,
+    "config_count": 7,
     "devices": [
       {
         "d": "G57_MC2",
@@ -36470,8 +36470,7 @@
       }
     ],
     "folders": [
-      "DRAGON_BALL_XENOVERSE_2",
-      "DragonBall_XenoVerse"
+      "DRAGON_BALL_XENOVERSE_2"
     ],
     "name": "DRAGON BALL XENOVERSE 2"
   },
@@ -40042,6 +40041,14 @@
       "Counter_Strike_1_6__________________________________________"
     ],
     "name": "Fantasy Grounds - CS1 After Winter's Dark: Aihrde Setting (Castles & Crusades)"
+  },
+  "59191": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "DragonBall_XenoVerse"
+    ],
+    "name": "DRAGONBALL XENOVERSE Bundle Edition"
   },
   "593280": {
     "config_count": 1,
