@@ -925,7 +925,7 @@
     "name": "Terraria"
   },
   "1057090": {
-    "config_count": 10,
+    "config_count": 11,
     "devices": [
       {
         "d": "Adreno__TM__610",
@@ -966,10 +966,16 @@
         "d": "Adreno__TM__740",
         "m": "2211133C",
         "s": "Adreno (TM) 740"
+      },
+      {
+        "d": "Adreno__TM__740",
+        "m": "S928B",
+        "s": "Adreno (TM) 740"
       }
     ],
     "folders": [
       "Ori_and_the_Will_of_the_Wisps",
+      "Ori",
       "Ori_and_the_will_of_the_wisps"
     ],
     "name": "Ori and the Will of the Wisps"
@@ -4259,20 +4265,6 @@
     ],
     "name": "Beach Buggy Racing 2 - Island Adventure"
   },
-  "12320": {
-    "config_count": 2,
-    "devices": [
-      {
-        "d": "Adreno__TM__642L",
-        "m": "2109119DG",
-        "s": "Adreno (TM) 642L"
-      }
-    ],
-    "folders": [
-      "Sacred"
-    ],
-    "name": "Sacred Gold"
-  },
   "1232460": {
     "config_count": 1,
     "devices": [
@@ -5297,7 +5289,7 @@
     "name": "Need for Speed\u2122 Rivals"
   },
   "1263240": {
-    "config_count": 2,
+    "config_count": 1,
     "devices": [
       {
         "d": "SM8250",
@@ -5306,8 +5298,7 @@
       }
     ],
     "folders": [
-      "Skate_Story",
-      "skate__"
+      "Skate_Story"
     ],
     "name": "Skate Story"
   },
@@ -9156,7 +9147,7 @@
     "name": "REPLACED"
   },
   "1665460": {
-    "config_count": 120,
+    "config_count": 119,
     "devices": [
       {
         "d": "Adreno__TM__610",
@@ -9317,7 +9308,6 @@
       "pes_2013_",
       "pes_2019",
       "pes__2013",
-      "PES_2019",
       "eFootball_PES_2021"
     ],
     "name": "eFootball\u2122"
@@ -12410,7 +12400,7 @@
     "name": "Voidwrought"
   },
   "201810": {
-    "config_count": 3,
+    "config_count": 2,
     "devices": [
       {
         "d": "Adreno__TM__830",
@@ -12419,8 +12409,7 @@
       }
     ],
     "folders": [
-      "WolfNewOrder",
-      "Wolfenstein__2009_"
+      "WolfNewOrder"
     ],
     "name": "Wolfenstein: The New Order"
   },
@@ -16020,7 +16009,7 @@
     "name": "Five Nights at Freddy's: Secret of the Mimic"
   },
   "221540": {
-    "config_count": 6,
+    "config_count": 4,
     "devices": [
       {
         "d": "ANGLE___Samsung_Xclipse_940__on_Vulkan_1_3_279_",
@@ -19817,9 +19806,10 @@
     "name": "Command & Conquer\u2122 3: Kane\u2019s Wrath"
   },
   "248140": {
-    "config_count": 1,
+    "config_count": 3,
     "devices": [],
     "folders": [
+      "GRID_2",
       "grid2"
     ],
     "name": "GRID 2 Demo"
@@ -20409,6 +20399,40 @@
       "Pixel_Gun_3D__PC_Edition"
     ],
     "name": "Pixel Gun 3D: PC Edition"
+  },
+  "2525380": {
+    "config_count": 17,
+    "devices": [
+      {
+        "d": "Adreno__TM__610",
+        "m": "moto_g42",
+        "s": "Adreno (TM) 610"
+      },
+      {
+        "d": "Adreno__TM__730",
+        "m": "CPH2521",
+        "s": "Adreno (TM) 730"
+      },
+      {
+        "d": "Adreno__TM__830",
+        "m": "V2408A",
+        "s": "Adreno (TM) 830"
+      },
+      {
+        "d": "G57_MC2",
+        "m": "Mali",
+        "s": "Mali-G57 MC2"
+      },
+      {
+        "d": "Adreno__TM__810",
+        "m": "RMX5079",
+        "s": "Adreno (TM) 810"
+      }
+    ],
+    "folders": [
+      "TombRaider"
+    ],
+    "name": "Tomb Raider IV-VI Remastered"
   },
   "2527160": {
     "config_count": 3,
@@ -29210,7 +29234,7 @@
     "name": "Transformice"
   },
   "3354750": {
-    "config_count": 2,
+    "config_count": 3,
     "devices": [
       {
         "d": "PowerVR_Rogue_GE8322",
@@ -29219,7 +29243,8 @@
       }
     ],
     "folders": [
-      "skate_"
+      "skate_",
+      "skate__"
     ],
     "name": "skate."
   },
@@ -29766,14 +29791,6 @@
       "Heavy_Weapon"
     ],
     "name": "Heavy Weapon Deluxe"
-  },
-  "3419290": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "GodForsaken"
-    ],
-    "name": "GOD FORSAKEN"
   },
   "341940": {
     "config_count": 4,
@@ -30869,42 +30886,16 @@
     "name": "Money Simulator: Brokeville (Free Prologue)"
   },
   "3558670": {
-    "config_count": 21,
+    "config_count": 4,
     "devices": [
       {
         "d": "G57_MC4",
         "m": "Mali",
         "s": "Mali-G57 MC4"
-      },
-      {
-        "d": "Adreno__TM__610",
-        "m": "moto_g42",
-        "s": "Adreno (TM) 610"
-      },
-      {
-        "d": "Adreno__TM__730",
-        "m": "CPH2521",
-        "s": "Adreno (TM) 730"
-      },
-      {
-        "d": "Adreno__TM__830",
-        "m": "V2408A",
-        "s": "Adreno (TM) 830"
-      },
-      {
-        "d": "G57_MC2",
-        "m": "Mali",
-        "s": "Mali-G57 MC2"
-      },
-      {
-        "d": "Adreno__TM__810",
-        "m": "RMX5079",
-        "s": "Adreno (TM) 810"
       }
     ],
     "folders": [
-      "Atla",
-      "TombRaider"
+      "Atla"
     ],
     "name": "Tomb Raider: Legacy of Atlantis"
   },
@@ -31645,7 +31636,7 @@
     "name": "TBH: Task Bar Hero"
   },
   "3679080": {
-    "config_count": 14,
+    "config_count": 13,
     "devices": [
       {
         "d": "G68_MC4",
@@ -31666,22 +31657,11 @@
         "d": "G57_MC2",
         "m": "Mali",
         "s": "Mali-G57 MC2"
-      },
-      {
-        "d": "Adreno__TM__740",
-        "m": "2211133C",
-        "s": "Adreno (TM) 740"
-      },
-      {
-        "d": "Adreno__TM__740",
-        "m": "S928B",
-        "s": "Adreno (TM) 740"
       }
     ],
     "folders": [
       "The_Seven_Deadly_Sins__Origin",
-      "oriDE",
-      "Ori"
+      "oriDE"
     ],
     "name": "The Seven Deadly Sins: Origin"
   },
@@ -32817,6 +32797,14 @@
     ],
     "name": "Nba 2K17"
   },
+  "3858850": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "Hydra"
+    ],
+    "name": "Hydra Heli"
+  },
   "3859430": {
     "config_count": 1,
     "devices": [
@@ -33205,6 +33193,20 @@
       "Tekken_7"
     ],
     "name": "TEKKEN 7"
+  },
+  "3906660": {
+    "config_count": 2,
+    "devices": [
+      {
+        "d": "Adreno__TM__642L",
+        "m": "2109119DG",
+        "s": "Adreno (TM) 642L"
+      }
+    ],
+    "folders": [
+      "Sacred"
+    ],
+    "name": "Sacred 2 Remaster"
   },
   "3907880": {
     "config_count": 1,
@@ -34089,6 +34091,14 @@
       "The_Spike"
     ],
     "name": "The Spike Cross"
+  },
+  "3985080": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "GodForsaken"
+    ],
+    "name": "GOD FORSAKEN - Costume Expansion Pack"
   },
   "3991860": {
     "config_count": 1,
@@ -35287,14 +35297,6 @@
       "Deadlight_-_Director_s_Cut"
     ],
     "name": "Deadlight: Director's Cut"
-  },
-  "4241690": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "Hydra"
-    ],
-    "name": "Hydra Heli 2"
   },
   "424280": {
     "config_count": 1,
@@ -39585,6 +39587,14 @@
     ],
     "name": "DP-47"
   },
+  "5639770": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "PES_2019"
+    ],
+    "name": "PESTBOUND"
+  },
   "564230": {
     "config_count": 1,
     "devices": [
@@ -40530,7 +40540,7 @@
     "name": "Fallout 4 VR"
   },
   "612880": {
-    "config_count": 11,
+    "config_count": 12,
     "devices": [
       {
         "d": "Adreno__TM__830",
