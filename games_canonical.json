@@ -5812,6 +5812,14 @@
     ],
     "name": "Need for Speed\u2122 Hot Pursuit Remastered"
   },
+  "1328670": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "Mass_Effect"
+    ],
+    "name": "Mass Effect\u2122 Legendary Edition"
+  },
   "1330000": {
     "config_count": 1,
     "devices": [],
@@ -9156,7 +9164,7 @@
     "name": "REPLACED"
   },
   "1665460": {
-    "config_count": 118,
+    "config_count": 119,
     "devices": [
       {
         "d": "Adreno__TM__610",
@@ -9931,7 +9939,7 @@
     "name": "Need For Speed Undercover"
   },
   "17460": {
-    "config_count": 2,
+    "config_count": 1,
     "devices": [
       {
         "d": "Adreno__TM__825",
@@ -12409,7 +12417,7 @@
     "name": "Voidwrought"
   },
   "201810": {
-    "config_count": 3,
+    "config_count": 2,
     "devices": [
       {
         "d": "Adreno__TM__830",
@@ -12418,8 +12426,7 @@
       }
     ],
     "folders": [
-      "WolfNewOrder",
-      "Wolfenstein__2009_"
+      "WolfNewOrder"
     ],
     "name": "Wolfenstein: The New Order"
   },
@@ -32807,6 +32814,14 @@
     ],
     "name": "Nba 2K17"
   },
+  "3858850": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "Hydra"
+    ],
+    "name": "Hydra Heli"
+  },
   "3859430": {
     "config_count": 1,
     "devices": [
@@ -34825,6 +34840,20 @@
     ],
     "name": "Torchlight"
   },
+  "4150720": {
+    "config_count": 1,
+    "devices": [
+      {
+        "d": "Adreno__TM__710",
+        "m": "A366B",
+        "s": "Adreno (TM) 710"
+      }
+    ],
+    "folders": [
+      "Drunken_Goddess_Reflux"
+    ],
+    "name": "Drunken Goddess Reflux"
+  },
   "4163270": {
     "config_count": 1,
     "devices": [],
@@ -35236,14 +35265,6 @@
       "Deadlight_-_Director_s_Cut"
     ],
     "name": "Deadlight: Director's Cut"
-  },
-  "4241690": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "Hydra"
-    ],
-    "name": "Hydra Heli 2"
   },
   "424280": {
     "config_count": 1,
@@ -39404,6 +39425,20 @@
     ],
     "name": "GOAT OF DUTY"
   },
+  "5553190": {
+    "config_count": 1,
+    "devices": [
+      {
+        "d": "Adreno__TM__613",
+        "m": "V2354A",
+        "s": "Adreno (TM) 613"
+      }
+    ],
+    "folders": [
+      "SecretFlasherManaka"
+    ],
+    "name": "Secret Flasher Manaka"
+  },
   "557340": {
     "config_count": 7,
     "devices": [
@@ -40460,7 +40495,7 @@
     "name": "Fallout 4 VR"
   },
   "612880": {
-    "config_count": 11,
+    "config_count": 12,
     "devices": [
       {
         "d": "Adreno__TM__830",
@@ -48535,7 +48570,7 @@
     "name": "PES 2012"
   },
   "name:pes-2013": {
-    "config_count": 3429,
+    "config_count": 3431,
     "devices": [
       {
         "d": "G52_MC2",
@@ -49213,11 +49248,6 @@
         "s": "Adreno (TM) 710"
       },
       {
-        "d": "Adreno__TM__610",
-        "m": "Redmi_Note_8",
-        "s": "Adreno (TM) 610"
-      },
-      {
         "d": "Adreno__TM__640",
         "m": "M2102J20SG",
         "s": "Adreno (TM) 640"
@@ -49581,6 +49611,11 @@
         "d": "Adreno__TM__618",
         "m": "2209116AG",
         "s": "Adreno (TM) 618"
+      },
+      {
+        "d": "Adreno__TM__610",
+        "m": "Redmi_Note_8",
+        "s": "Adreno (TM) 610"
       },
       {
         "d": "Adreno__TM__740",
@@ -50940,20 +50975,6 @@
       "sdhdship"
     ],
     "name": "Sdhdship"
-  },
-  "name:secretflashermanaka": {
-    "config_count": 1,
-    "devices": [
-      {
-        "d": "Adreno__TM__613",
-        "m": "V2354A",
-        "s": "Adreno (TM) 613"
-      }
-    ],
-    "folders": [
-      "SecretFlasherManaka"
-    ],
-    "name": "Secretflashermanaka"
   },
   "name:seint-seiya-soldier-s-soul": {
     "config_count": 1,
