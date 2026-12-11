@@ -3955,7 +3955,7 @@
     "name": "The Sims\u2122 4"
   },
   "1222680": {
-    "config_count": 65,
+    "config_count": 66,
     "devices": [
       {
         "d": "Adreno__TM__830",
@@ -4043,6 +4043,11 @@
         "s": "Adreno (TM) 825"
       },
       {
+        "d": "G57_MC2",
+        "m": "Mali",
+        "s": "Mali-G57 MC2"
+      },
+      {
         "d": "Adreno__TM__740",
         "m": "S918N",
         "s": "Adreno (TM) 740"
@@ -4061,11 +4066,6 @@
         "d": "Adreno__TM__722",
         "m": "CPH2825",
         "s": "Adreno (TM) 722"
-      },
-      {
-        "d": "G57_MC2",
-        "m": "Mali",
-        "s": "Mali-G57 MC2"
       },
       {
         "d": "Adreno__TM__650",
@@ -5289,7 +5289,7 @@
     "name": "Need for Speed\u2122 Rivals"
   },
   "1263240": {
-    "config_count": 2,
+    "config_count": 1,
     "devices": [
       {
         "d": "SM8250",
@@ -5298,8 +5298,7 @@
       }
     ],
     "folders": [
-      "Skate_Story",
-      "skate__"
+      "Skate_Story"
     ],
     "name": "Skate Story"
   },
@@ -5803,6 +5802,14 @@
       "Need_for_Speed_Hot_Pursuit"
     ],
     "name": "Need for Speed\u2122 Hot Pursuit Remastered"
+  },
+  "1328670": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "Mass_Effect"
+    ],
+    "name": "Mass Effect\u2122 Legendary Edition"
   },
   "1330000": {
     "config_count": 1,
@@ -9931,7 +9938,7 @@
     "name": "Need For Speed Undercover"
   },
   "17460": {
-    "config_count": 2,
+    "config_count": 1,
     "devices": [
       {
         "d": "Adreno__TM__825",
@@ -18846,6 +18853,14 @@
     ],
     "name": "MOUSE: P.I. For Hire"
   },
+  "2417610": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "Metal_Gear_Solid"
+    ],
+    "name": "METAL GEAR SOLID \u0394: SNAKE EATER"
+  },
   "241930": {
     "config_count": 10,
     "devices": [
@@ -26816,7 +26831,7 @@
     "name": "DRAGON BALL XENOVERSE"
   },
   "3240220": {
-    "config_count": 2616,
+    "config_count": 2617,
     "devices": [
       {
         "d": "G52_MC2",
@@ -29190,7 +29205,7 @@
     "name": "Transformice"
   },
   "3354750": {
-    "config_count": 2,
+    "config_count": 3,
     "devices": [
       {
         "d": "PowerVR_Rogue_GE8322",
@@ -29199,7 +29214,8 @@
       }
     ],
     "folders": [
-      "skate_"
+      "skate_",
+      "skate__"
     ],
     "name": "skate."
   },
@@ -32786,14 +32802,6 @@
     ],
     "name": "Nba 2K17"
   },
-  "3858850": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "Hydra"
-    ],
-    "name": "Hydra Heli"
-  },
   "3859430": {
     "config_count": 1,
     "devices": [
@@ -32807,14 +32815,6 @@
       "WATERPUNK"
     ],
     "name": "Waterpunk"
-  },
-  "3859630": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "Metal_Gear_Solid"
-    ],
-    "name": "METAL GEAR SOLID: MASTER COLLECTION Vol.2"
   },
   "3864890": {
     "config_count": 1,
@@ -34769,10 +34769,17 @@
     "name": "Danganronpa 2: Goodbye Despair"
   },
   "414340": {
-    "config_count": 3,
-    "devices": [],
+    "config_count": 4,
+    "devices": [
+      {
+        "d": "Adreno__TM__730",
+        "m": "23013PC75G",
+        "s": "Adreno (TM) 730"
+      }
+    ],
     "folders": [
-      "Hellblade__Senua_s_Sacrifice"
+      "Hellblade__Senua_s_Sacrifice",
+      "Hellblade_-_Senua_s_Sacrifice"
     ],
     "name": "Hellblade: Senua's Sacrifice"
   },
@@ -35248,6 +35255,14 @@
     ],
     "name": "Trails in the Sky 2nd Chapter"
   },
+  "4231510": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "Simpsons_Hit___Run"
+    ],
+    "name": "The Simpsons\u2122: Hit & Run"
+  },
   "4231820": {
     "config_count": 8,
     "devices": [
@@ -35294,6 +35309,14 @@
       "Deadlight_-_Director_s_Cut"
     ],
     "name": "Deadlight: Director's Cut"
+  },
+  "4241690": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "Hydra"
+    ],
+    "name": "Hydra Heli 2"
   },
   "424280": {
     "config_count": 1,
@@ -48626,7 +48649,7 @@
     "name": "PES 2012"
   },
   "name:pes-2013": {
-    "config_count": 3435,
+    "config_count": 3436,
     "devices": [
       {
         "d": "G52_MC2",
@@ -51083,14 +51106,6 @@
       "SHProto"
     ],
     "name": "Shproto"
-  },
-  "name:simpsons-hit-run": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "Simpsons_Hit___Run"
-    ],
-    "name": "Simpsons Hit Run"
   },
   "name:sinisistar2-v1-3-1": {
     "config_count": 1,
