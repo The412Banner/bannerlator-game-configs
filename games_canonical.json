@@ -5289,7 +5289,7 @@
     "name": "Need for Speed\u2122 Rivals"
   },
   "1263240": {
-    "config_count": 1,
+    "config_count": 2,
     "devices": [
       {
         "d": "SM8250",
@@ -5298,7 +5298,8 @@
       }
     ],
     "folders": [
-      "Skate_Story"
+      "Skate_Story",
+      "skate__"
     ],
     "name": "Skate Story"
   },
@@ -12400,7 +12401,7 @@
     "name": "Voidwrought"
   },
   "201810": {
-    "config_count": 2,
+    "config_count": 3,
     "devices": [
       {
         "d": "Adreno__TM__830",
@@ -12409,7 +12410,8 @@
       }
     ],
     "folders": [
-      "WolfNewOrder"
+      "WolfNewOrder",
+      "Wolfenstein__2009_"
     ],
     "name": "Wolfenstein: The New Order"
   },
@@ -13099,7 +13101,7 @@
     "name": "Call of Juarez: Gunslinger"
   },
   "2050650": {
-    "config_count": 96,
+    "config_count": 97,
     "devices": [
       {
         "d": "G57_MC2",
@@ -13162,11 +13164,6 @@
         "s": "Adreno (TM) 825"
       },
       {
-        "d": "Adreno__TM__825",
-        "m": "25053PC47G",
-        "s": "Adreno (TM) 825"
-      },
-      {
         "d": "Adreno__TM__840",
         "m": "I2501",
         "s": "Adreno (TM) 840"
@@ -13195,6 +13192,11 @@
         "d": "Adreno__TM__830",
         "m": "S938B",
         "s": "Adreno (TM) 830"
+      },
+      {
+        "d": "Adreno__TM__825",
+        "m": "25053PC47G",
+        "s": "Adreno (TM) 825"
       },
       {
         "d": "Adreno__TM__740",
@@ -18836,14 +18838,6 @@
     ],
     "name": "MOUSE: P.I. For Hire"
   },
-  "2417610": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "Metal_Gear_Solid"
-    ],
-    "name": "METAL GEAR SOLID \u0394: SNAKE EATER"
-  },
   "241930": {
     "config_count": 10,
     "devices": [
@@ -20960,6 +20954,14 @@
     ],
     "name": "Promise Mascot Agency"
   },
+  "2590240": {
+    "config_count": 2,
+    "devices": [],
+    "folders": [
+      "metro"
+    ],
+    "name": "METRO 2039"
+  },
   "2592160": {
     "config_count": 8,
     "devices": [
@@ -22020,14 +22022,6 @@
     ],
     "name": "Kindergarten 3"
   },
-  "2696230": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "GBVSR"
-    ],
-    "name": "GBVSR - System Voice Set"
-  },
   "269650": {
     "config_count": 1,
     "devices": [],
@@ -22957,14 +22951,6 @@
       "The_Sinking_City_2"
     ],
     "name": "The Sinking City 2"
-  },
-  "2828020": {
-    "config_count": 2,
-    "devices": [],
-    "folders": [
-      "metro"
-    ],
-    "name": "Citystate Metropolis"
   },
   "2830030": {
     "config_count": 1,
@@ -24101,7 +24087,7 @@
     "name": "Terrible Lizards"
   },
   "292030": {
-    "config_count": 22,
+    "config_count": 20,
     "devices": [
       {
         "d": "Adreno__TM__830",
@@ -24134,16 +24120,6 @@
         "s": "Adreno (TM) 830"
       },
       {
-        "d": "Adreno__TM__750",
-        "m": "V2425A",
-        "s": "Adreno (TM) 750"
-      },
-      {
-        "d": "G57_MC2",
-        "m": "Mali",
-        "s": "Mali-G57 MC2"
-      },
-      {
         "d": "Adreno__TM__840",
         "m": "25102PCBEG",
         "s": "Adreno (TM) 840"
@@ -24168,8 +24144,6 @@
       "The_Witcher_3_-_Wild_Hunt_-_Complete_Edition",
       "The_Witcher_3_-_Wild_Hunt_-_Game_of_the_Year_Edition",
       "The_Witcher_3_-_Wild_Hunt___Remastered",
-      "Witcher_1",
-      "_Witcher",
       "witcher3"
     ],
     "name": "The Witcher 3: Wild Hunt \u2014 Remastered"
@@ -24626,6 +24600,14 @@
       "Far_Cry_4__2_"
     ],
     "name": "Far Cry\u00ae 4"
+  },
+  "2986400": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "Roundscape_Adorevia_Remastered"
+    ],
+    "name": "Roundscape Adorevia"
   },
   "2988580": {
     "config_count": 12,
@@ -26860,7 +26842,7 @@
     "name": "DRAGON BALL XENOVERSE"
   },
   "3240220": {
-    "config_count": 2615,
+    "config_count": 2616,
     "devices": [
       {
         "d": "G52_MC2",
@@ -29234,7 +29216,7 @@
     "name": "Transformice"
   },
   "3354750": {
-    "config_count": 3,
+    "config_count": 2,
     "devices": [
       {
         "d": "PowerVR_Rogue_GE8322",
@@ -29243,8 +29225,7 @@
       }
     ],
     "folders": [
-      "skate_",
-      "skate__"
+      "skate_"
     ],
     "name": "skate."
   },
@@ -31202,6 +31183,14 @@
     ],
     "name": "Mafia III: Definitive Edition"
   },
+  "3604390": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "GBVSR"
+    ],
+    "name": "GBVSR - Additional Character Set (Galleon)"
+  },
   "361420": {
     "config_count": 2,
     "devices": [
@@ -32818,6 +32807,14 @@
       "WATERPUNK"
     ],
     "name": "Waterpunk"
+  },
+  "3859630": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "Metal_Gear_Solid"
+    ],
+    "name": "METAL GEAR SOLID: MASTER COLLECTION Vol.2"
   },
   "3864890": {
     "config_count": 1,
@@ -39617,6 +39614,26 @@
     ],
     "name": "Alone With You"
   },
+  "5660540": {
+    "config_count": 2,
+    "devices": [
+      {
+        "d": "Adreno__TM__750",
+        "m": "V2425A",
+        "s": "Adreno (TM) 750"
+      },
+      {
+        "d": "G57_MC2",
+        "m": "Mali",
+        "s": "Mali-G57 MC2"
+      }
+    ],
+    "folders": [
+      "Witcher_1",
+      "_Witcher"
+    ],
+    "name": "The Witcher 4"
+  },
   "567640": {
     "config_count": 1,
     "devices": [],
@@ -40540,7 +40557,7 @@
     "name": "Fallout 4 VR"
   },
   "612880": {
-    "config_count": 12,
+    "config_count": 11,
     "devices": [
       {
         "d": "Adreno__TM__830",
@@ -48609,7 +48626,7 @@
     "name": "PES 2012"
   },
   "name:pes-2013": {
-    "config_count": 3432,
+    "config_count": 3433,
     "devices": [
       {
         "d": "G52_MC2",
@@ -49844,7 +49861,7 @@
     "name": "PES 2016"
   },
   "name:pes-2017": {
-    "config_count": 260,
+    "config_count": 261,
     "devices": [
       {
         "d": "G615_MC2",
