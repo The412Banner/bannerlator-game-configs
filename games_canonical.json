@@ -925,7 +925,7 @@
     "name": "Terraria"
   },
   "1057090": {
-    "config_count": 11,
+    "config_count": 10,
     "devices": [
       {
         "d": "Adreno__TM__610",
@@ -966,16 +966,10 @@
         "d": "Adreno__TM__740",
         "m": "2211133C",
         "s": "Adreno (TM) 740"
-      },
-      {
-        "d": "Adreno__TM__740",
-        "m": "S928B",
-        "s": "Adreno (TM) 740"
       }
     ],
     "folders": [
       "Ori_and_the_Will_of_the_Wisps",
-      "Ori",
       "Ori_and_the_will_of_the_wisps"
     ],
     "name": "Ori and the Will of the Wisps"
@@ -9156,7 +9150,7 @@
     "name": "REPLACED"
   },
   "1665460": {
-    "config_count": 120,
+    "config_count": 119,
     "devices": [
       {
         "d": "Adreno__TM__610",
@@ -9317,7 +9311,6 @@
       "pes_2013_",
       "pes_2019",
       "pes__2013",
-      "PES_2019",
       "eFootball_PES_2021"
     ],
     "name": "eFootball\u2122"
@@ -11952,6 +11945,25 @@
       "Lethal_Company"
     ],
     "name": "Lethal Company"
+  },
+  "1967610": {
+    "config_count": 1,
+    "devices": [
+      {
+        "d": "Adreno__TM__740",
+        "m": "2211133C",
+        "s": "Adreno (TM) 740"
+      },
+      {
+        "d": "Adreno__TM__740",
+        "m": "S928B",
+        "s": "Adreno (TM) 740"
+      }
+    ],
+    "folders": [
+      "Ori"
+    ],
+    "name": "Turok: Origins"
   },
   "1967630": {
     "config_count": 1,
@@ -22005,14 +22017,6 @@
     ],
     "name": "Kindergarten 3"
   },
-  "2696230": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "GBVSR"
-    ],
-    "name": "GBVSR - System Voice Set"
-  },
   "269650": {
     "config_count": 1,
     "devices": [],
@@ -26833,7 +26837,7 @@
     "name": "DRAGON BALL XENOVERSE"
   },
   "3240220": {
-    "config_count": 2619,
+    "config_count": 2620,
     "devices": [
       {
         "d": "G52_MC2",
@@ -27129,11 +27133,6 @@
         "d": "Adreno__TM__619",
         "m": "X210",
         "s": "Adreno (TM) 619"
-      },
-      {
-        "d": "Adreno__TM__750",
-        "m": "TB321FU",
-        "s": "Adreno (TM) 750"
       },
       {
         "d": "SM7325",
@@ -28234,6 +28233,11 @@
         "d": "Adreno__TM__710",
         "m": "W09",
         "s": "Adreno (TM) 710"
+      },
+      {
+        "d": "Adreno__TM__750",
+        "m": "TB321FU",
+        "s": "Adreno (TM) 750"
       },
       {
         "d": "Adreno__TM__830",
@@ -31205,6 +31209,14 @@
       "Mafia_III__Definitive_Edition"
     ],
     "name": "Mafia III: Definitive Edition"
+  },
+  "3604390": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "GBVSR"
+    ],
+    "name": "GBVSR - Additional Character Set (Galleon)"
   },
   "361420": {
     "config_count": 2,
@@ -37900,20 +37912,6 @@
     ],
     "name": "State of Decay 2: Juggernaut Edition"
   },
-  "4996080": {
-    "config_count": 1,
-    "devices": [
-      {
-        "d": "Immortalis_MC12",
-        "m": "G720",
-        "s": "Mali-G720-Immortalis MC12"
-      }
-    ],
-    "folders": [
-      "Resonance_of_Fate"
-    ],
-    "name": "RESONANCE OF FATE\u2122/END OF ETERNITY\u2122 ENHANCED REMASTER"
-  },
   "500": {
     "config_count": 15,
     "devices": [
@@ -39620,6 +39618,14 @@
     ],
     "name": "DP-47"
   },
+  "5639770": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "PES_2019"
+    ],
+    "name": "PESTBOUND"
+  },
   "564230": {
     "config_count": 1,
     "devices": [
@@ -41016,6 +41022,20 @@
       "Coming_Out_on_Top"
     ],
     "name": "Coming Out on Top"
+  },
+  "645730": {
+    "config_count": 1,
+    "devices": [
+      {
+        "d": "Immortalis_MC12",
+        "m": "G720",
+        "s": "Mali-G720-Immortalis MC12"
+      }
+    ],
+    "folders": [
+      "Resonance_of_Fate"
+    ],
+    "name": "RESONANCE OF FATE\u2122/END OF ETERNITY\u2122 4K/HD EDITION"
   },
   "646570": {
     "config_count": 2,
@@ -42550,6 +42570,30 @@
       "SO2R"
     ],
     "name": "Red Solstice 2: Survivors"
+  },
+  "770240": {
+    "config_count": 4,
+    "devices": [
+      {
+        "d": "Adreno__TM__740",
+        "m": "motorola_edge_plus_2023",
+        "s": "Adreno (TM) 740"
+      },
+      {
+        "d": "Adreno__TM__740",
+        "m": "CPH2449",
+        "s": "Adreno (TM) 740"
+      },
+      {
+        "d": "Adreno__TM__830",
+        "m": "2510DPC44G",
+        "s": "Adreno (TM) 830"
+      }
+    ],
+    "folders": [
+      "PRO_EVOLUTION_SOCCER_2019"
+    ],
+    "name": "Pro Evolution Soccer 2019"
   },
   "773700": {
     "config_count": 1,
@@ -45196,12 +45240,17 @@
     "name": "Predecessor"
   },
   "962130": {
-    "config_count": 2,
+    "config_count": 3,
     "devices": [
       {
         "d": "Adreno__TM__825",
         "m": "25053PC47G",
         "s": "Adreno (TM) 825"
+      },
+      {
+        "d": "Adreno__TM__830",
+        "m": "S936B",
+        "s": "Adreno (TM) 830"
       }
     ],
     "folders": [
@@ -50713,25 +50762,6 @@
       "Pro_Evolution_Soccer_2017_Settings"
     ],
     "name": "Pro Evolution Soccer 2017 Settings"
-  },
-  "name:pro-evolution-soccer-2019": {
-    "config_count": 3,
-    "devices": [
-      {
-        "d": "Adreno__TM__740",
-        "m": "motorola_edge_plus_2023",
-        "s": "Adreno (TM) 740"
-      },
-      {
-        "d": "Adreno__TM__740",
-        "m": "CPH2449",
-        "s": "Adreno (TM) 740"
-      }
-    ],
-    "folders": [
-      "PRO_EVOLUTION_SOCCER_2019"
-    ],
-    "name": "Pro Evolution Soccer 2019"
   },
   "name:projectaether-win64-shipping": {
     "config_count": 1,
