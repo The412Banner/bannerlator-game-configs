@@ -2870,7 +2870,7 @@
     "name": "I.G.I. Origins"
   },
   "1187": {
-    "config_count": 4,
+    "config_count": 2,
     "devices": [
       {
         "d": "G77_MC9",
@@ -2879,8 +2879,7 @@
       }
     ],
     "folders": [
-      "ACC",
-      "Assassin_s_Creed_Rogue"
+      "ACC"
     ],
     "name": "Acc"
   },
@@ -3352,7 +3351,7 @@
     "name": "Bully: Scholarship Edition"
   },
   "12210": {
-    "config_count": 538,
+    "config_count": 539,
     "devices": [
       {
         "d": "ANGLE___Samsung_Xclipse_960__on_Vulkan_1_4_304_",
@@ -3760,11 +3759,6 @@
         "s": "Mali-G720 MC8"
       },
       {
-        "d": "G615_MC6",
-        "m": "Mali",
-        "s": "Mali-G615 MC6"
-      },
-      {
         "d": "G52",
         "m": "Mali",
         "s": "Mali-G52"
@@ -3833,6 +3827,11 @@
         "d": "Adreno__TM__610",
         "m": "LX3",
         "s": "Adreno (TM) 610"
+      },
+      {
+        "d": "G615_MC6",
+        "m": "Mali",
+        "s": "Mali-G615 MC6"
       },
       {
         "d": "Adreno__TM__735",
@@ -5307,7 +5306,7 @@
     "name": "Need for Speed\u2122 Rivals"
   },
   "1263240": {
-    "config_count": 2,
+    "config_count": 1,
     "devices": [
       {
         "d": "SM8250",
@@ -5316,8 +5315,7 @@
       }
     ],
     "folders": [
-      "Skate_Story",
-      "skate__"
+      "Skate_Story"
     ],
     "name": "Skate Story"
   },
@@ -7724,7 +7722,7 @@
     "name": "Grand Theft Auto: Vice City \u2013 The Definitive Edition"
   },
   "1547000": {
-    "config_count": 44,
+    "config_count": 45,
     "devices": [
       {
         "d": "Adreno__TM__825",
@@ -7817,6 +7815,7 @@
       "Grand_Theft_Auto__San_Andreas",
       "gta-sa",
       "gta_sa",
+      "Grand_Theft_Auto_San_Andreas",
       "Grand_Theft_Auto_San_Andreas_Pc_1_0"
     ],
     "name": "Grand Theft Auto: San Andreas \u2013 The Definitive Edition"
@@ -12444,7 +12443,7 @@
     "name": "Voidwrought"
   },
   "201810": {
-    "config_count": 2,
+    "config_count": 3,
     "devices": [
       {
         "d": "Adreno__TM__830",
@@ -12453,7 +12452,8 @@
       }
     ],
     "folders": [
-      "WolfNewOrder"
+      "WolfNewOrder",
+      "Wolfenstein__2009_"
     ],
     "name": "Wolfenstein: The New Order"
   },
@@ -18913,6 +18913,14 @@
     ],
     "name": "MOUSE: P.I. For Hire"
   },
+  "2417610": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "Metal_Gear_Solid"
+    ],
+    "name": "METAL GEAR SOLID \u0394: SNAKE EATER"
+  },
   "241930": {
     "config_count": 10,
     "devices": [
@@ -21941,6 +21949,20 @@
     ],
     "name": "Outbound"
   },
+  "2688": {
+    "config_count": 2,
+    "devices": [
+      {
+        "d": "Adreno__TM__725",
+        "m": "23049PCD8G",
+        "s": "Adreno (TM) 725"
+      }
+    ],
+    "folders": [
+      "Watch_Dogs_2"
+    ],
+    "name": "Watch Dogs 2"
+  },
   "268910": {
     "config_count": 47,
     "devices": [
@@ -22261,9 +22283,51 @@
     "name": "Resonance: A Plague Tale Legacy"
   },
   "271590": {
-    "config_count": 3,
-    "devices": [],
+    "config_count": 25,
+    "devices": [
+      {
+        "d": "Adreno__TM__610",
+        "m": "A235F",
+        "s": "Adreno (TM) 610"
+      },
+      {
+        "d": "Adreno__TM__730",
+        "m": "23013PC75G",
+        "s": "Adreno (TM) 730"
+      },
+      {
+        "d": "Adreno__TM__825",
+        "m": "25053PC47G",
+        "s": "Adreno (TM) 825"
+      },
+      {
+        "d": "Adreno__TM__640",
+        "m": "N970U1",
+        "s": "Adreno (TM) 640"
+      },
+      {
+        "d": "Adreno__TM__618",
+        "m": "Redmi_Note_9_Pro",
+        "s": "Adreno (TM) 618"
+      },
+      {
+        "d": "G615_MC2",
+        "m": "Mali",
+        "s": "Mali-G615 MC2"
+      },
+      {
+        "d": "Adreno__TM__840",
+        "m": "2509FPN0BC",
+        "s": "Adreno (TM) 840"
+      },
+      {
+        "d": "Adreno__TM__735",
+        "m": "24069PC21G",
+        "s": "Adreno (TM) 735"
+      }
+    ],
     "folders": [
+      "Grand_Theft_Auto_V",
       "gta_data"
     ],
     "name": "GTA Data"
@@ -24021,20 +24085,6 @@
       "Pillars_of_Eternity"
     ],
     "name": "Pillars of Eternity"
-  },
-  "2916700": {
-    "config_count": 1,
-    "devices": [
-      {
-        "d": "Adreno__TM__730",
-        "m": "CPH2521",
-        "s": "Adreno (TM) 730"
-      }
-    ],
-    "folders": [
-      "AT"
-    ],
-    "name": "Attack on Titan 3 / A.O.T. 3"
   },
   "2918150": {
     "config_count": 1,
@@ -25901,7 +25951,7 @@
     "name": "Warhammer 40,000: Boltgun 2"
   },
   "311560": {
-    "config_count": 2,
+    "config_count": 4,
     "devices": [
       {
         "d": "G615_MC6",
@@ -25910,6 +25960,7 @@
       }
     ],
     "folders": [
+      "Assassin_s_Creed_Rogue",
       "Assassins_Creed_Rogue"
     ],
     "name": "Assassins Creed Rogue"
@@ -26846,7 +26897,7 @@
     "name": "DRAGON BALL XENOVERSE"
   },
   "3240220": {
-    "config_count": 2643,
+    "config_count": 2621,
     "devices": [
       {
         "d": "G52_MC2",
@@ -28329,21 +28380,6 @@
         "s": "Adreno (TM) 630"
       },
       {
-        "d": "Adreno__TM__640",
-        "m": "N970U1",
-        "s": "Adreno (TM) 640"
-      },
-      {
-        "d": "Adreno__TM__618",
-        "m": "Redmi_Note_9_Pro",
-        "s": "Adreno (TM) 618"
-      },
-      {
-        "d": "Adreno__TM__840",
-        "m": "2509FPN0BC",
-        "s": "Adreno (TM) 840"
-      },
-      {
         "d": "256",
         "m": "8",
         "s": "PowerVR BXM-8-256"
@@ -29257,7 +29293,7 @@
     "name": "Dark Souls Ii - Scholar Of The First Sin"
   },
   "3354750": {
-    "config_count": 2,
+    "config_count": 3,
     "devices": [
       {
         "d": "PowerVR_Rogue_GE8322",
@@ -29266,7 +29302,8 @@
       }
     ],
     "folders": [
-      "skate_"
+      "skate_",
+      "skate__"
     ],
     "name": "skate."
   },
@@ -31933,9 +31970,16 @@
     "name": "Yakuza Kiwami 2"
   },
   "3722330": {
-    "config_count": 1,
-    "devices": [],
+    "config_count": 2,
+    "devices": [
+      {
+        "d": "Adreno__TM__730",
+        "m": "CPH2521",
+        "s": "Adreno (TM) 730"
+      }
+    ],
     "folders": [
+      "AT",
       "SHIFT"
     ],
     "name": "Shift At Midnight"
@@ -32845,6 +32889,14 @@
     ],
     "name": "Nba 2K17"
   },
+  "3858850": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "Hydra"
+    ],
+    "name": "Hydra Heli"
+  },
   "3859430": {
     "config_count": 1,
     "devices": [
@@ -32858,14 +32910,6 @@
       "WATERPUNK"
     ],
     "name": "Waterpunk"
-  },
-  "3859630": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "Metal_Gear_Solid"
-    ],
-    "name": "METAL GEAR SOLID: MASTER COLLECTION Vol.2"
   },
   "3864890": {
     "config_count": 1,
@@ -34263,6 +34307,14 @@
     ],
     "name": "Haunted Heist"
   },
+  "4029400": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "BioshockHD"
+    ],
+    "name": "BioShock"
+  },
   "40350": {
     "config_count": 1,
     "devices": [
@@ -35367,14 +35419,6 @@
     ],
     "name": "Deadlight: Director's Cut"
   },
-  "4241690": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "Hydra"
-    ],
-    "name": "Hydra Heli 2"
-  },
   "424280": {
     "config_count": 1,
     "devices": [
@@ -36342,7 +36386,7 @@
     "name": "Farming Simulator 17"
   },
   "447040": {
-    "config_count": 34,
+    "config_count": 32,
     "devices": [
       {
         "d": "G720_MC7",
@@ -36413,11 +36457,6 @@
         "d": "Adreno__TM__750",
         "m": "S928B",
         "s": "Adreno (TM) 750"
-      },
-      {
-        "d": "Adreno__TM__725",
-        "m": "23049PCD8G",
-        "s": "Adreno (TM) 725"
       }
     ],
     "folders": [
@@ -40641,7 +40680,7 @@
     "name": "Fallout 4 VR"
   },
   "612880": {
-    "config_count": 12,
+    "config_count": 11,
     "devices": [
       {
         "d": "Adreno__TM__830",

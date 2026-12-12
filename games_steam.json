@@ -1023,6 +1023,12 @@
     "method": "naive",
     "steam_name": "BioShock Infinite"
   },
+  "BioshockHD": {
+    "appid": 4029400,
+    "cover": "https://cdn.akamai.steamstatic.com/steam/apps/4029400/header.jpg",
+    "method": "norm",
+    "steam_name": "BioShock"
+  },
   "BlackOps": {
     "appid": 311210,
     "method": "norm",
@@ -3243,7 +3249,6 @@
   },
   "Elf_Girl_Pinball": {
     "appid": 2074890,
-    "cover": "https://cdn.akamai.steamstatic.com/steam/apps/2074890/header.jpg",
     "method": "naive",
     "steam_name": "\u5c11\u5973\u5996\u7cbe\u5f39\u73e0\u53f0 Elf Girl Pinball"
   },
