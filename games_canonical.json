@@ -3359,7 +3359,7 @@
     "name": "Bully: Scholarship Edition"
   },
   "12210": {
-    "config_count": 539,
+    "config_count": 540,
     "devices": [
       {
         "d": "ANGLE___Samsung_Xclipse_960__on_Vulkan_1_4_304_",
@@ -13150,7 +13150,7 @@
     "name": "Castle Crashers\u00ae"
   },
   "204450": {
-    "config_count": 5,
+    "config_count": 6,
     "devices": [
       {
         "d": "Adreno__TM__750",
@@ -13161,10 +13161,16 @@
         "d": "G615_MC6",
         "m": "Mali",
         "s": "Mali-G615 MC6"
+      },
+      {
+        "d": "G57",
+        "m": "Mali",
+        "s": "Mali-G57"
       }
     ],
     "folders": [
       "Call_of_Juarez__Gunslinger",
+      "Call_of_Juarez_-_Gunslinger",
       "Call_of_Juarez_Gunslinger"
     ],
     "name": "Call of Juarez: Gunslinger"
@@ -14749,7 +14755,7 @@
     "name": "Aero GPX"
   },
   "2161700": {
-    "config_count": 17,
+    "config_count": 18,
     "devices": [
       {
         "d": "Adreno__TM__830",
@@ -14800,7 +14806,8 @@
     "folders": [
       "Persona_3_Reload",
       "____-_______Persona_3_Reload",
-      "P3R"
+      "P3R",
+      "re3"
     ],
     "name": "Persona 3 Reload"
   },
@@ -17642,7 +17649,7 @@
     "name": "Sky: Children of the Light"
   },
   "232890": {
-    "config_count": 13,
+    "config_count": 14,
     "devices": [
       {
         "d": "PowerVR_Rogue_GE8320",
@@ -17656,7 +17663,8 @@
       }
     ],
     "folders": [
-      "__Stronghold_Crusader"
+      "__Stronghold_Crusader",
+      "Stronghold_Crusader_HD"
     ],
     "name": "Stronghold Crusader 2"
   },
@@ -18212,7 +18220,7 @@
     "name": "War Thunder"
   },
   "236430": {
-    "config_count": 22,
+    "config_count": 23,
     "devices": [
       {
         "d": "G720_MC7",
@@ -18263,6 +18271,11 @@
         "d": "G57",
         "m": "Mali",
         "s": "Mali-G57"
+      },
+      {
+        "d": "G57_MC2",
+        "m": "Mali",
+        "s": "Mali-G57 MC2"
       }
     ],
     "folders": [
@@ -18939,14 +18952,6 @@
       "MOUSE__P_I__For_Hire"
     ],
     "name": "MOUSE: P.I. For Hire"
-  },
-  "2417610": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "Metal_Gear_Solid"
-    ],
-    "name": "METAL GEAR SOLID \u0394: SNAKE EATER"
   },
   "241930": {
     "config_count": 10,
@@ -32905,14 +32910,6 @@
     ],
     "name": "Nba 2K17"
   },
-  "3858850": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "Hydra"
-    ],
-    "name": "Hydra Heli"
-  },
   "3859430": {
     "config_count": 1,
     "devices": [
@@ -32926,6 +32923,14 @@
       "WATERPUNK"
     ],
     "name": "Waterpunk"
+  },
+  "3859630": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "Metal_Gear_Solid"
+    ],
+    "name": "METAL GEAR SOLID: MASTER COLLECTION Vol.2"
   },
   "3864890": {
     "config_count": 1,
@@ -34606,14 +34611,6 @@
     ],
     "name": "Stronghold 2: Steam Edition"
   },
-  "40970": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "Stronghold_Crusader_HD"
-    ],
-    "name": "Stronghold Crusader HD (2012)"
-  },
   "409710": {
     "config_count": 5,
     "devices": [
@@ -35426,6 +35423,14 @@
       "Deadlight_-_Director_s_Cut"
     ],
     "name": "Deadlight: Director's Cut"
+  },
+  "4241690": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "Hydra"
+    ],
+    "name": "Hydra Heli 2"
   },
   "424280": {
     "config_count": 1,
@@ -45037,7 +45042,7 @@
     "name": "Volcanoids"
   },
   "952060": {
-    "config_count": 96,
+    "config_count": 95,
     "devices": [
       {
         "d": "Adreno__TM__750",
@@ -45194,8 +45199,7 @@
       "Resident_Evil_3",
       "Resident_Evil_3_____________________________________________",
       "_Resident_Evil_3_",
-      "Resident_Evil_3__DX11_",
-      "re3"
+      "Resident_Evil_3__DX11_"
     ],
     "name": "Resident Evil 3"
   },
