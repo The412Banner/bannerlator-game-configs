@@ -2870,7 +2870,7 @@
     "name": "I.G.I. Origins"
   },
   "1187": {
-    "config_count": 4,
+    "config_count": 2,
     "devices": [
       {
         "d": "G77_MC9",
@@ -2879,8 +2879,7 @@
       }
     ],
     "folders": [
-      "ACC",
-      "Assassin_s_Creed_Rogue"
+      "ACC"
     ],
     "name": "Acc"
   },
@@ -21993,6 +21992,20 @@
     ],
     "name": "Outbound"
   },
+  "2688": {
+    "config_count": 2,
+    "devices": [
+      {
+        "d": "Adreno__TM__725",
+        "m": "23049PCD8G",
+        "s": "Adreno (TM) 725"
+      }
+    ],
+    "folders": [
+      "Watch_Dogs_2"
+    ],
+    "name": "Watch Dogs 2"
+  },
   "268910": {
     "config_count": 47,
     "devices": [
@@ -22313,9 +22326,51 @@
     "name": "Resonance: A Plague Tale Legacy"
   },
   "271590": {
-    "config_count": 3,
-    "devices": [],
+    "config_count": 25,
+    "devices": [
+      {
+        "d": "Adreno__TM__610",
+        "m": "A235F",
+        "s": "Adreno (TM) 610"
+      },
+      {
+        "d": "Adreno__TM__730",
+        "m": "23013PC75G",
+        "s": "Adreno (TM) 730"
+      },
+      {
+        "d": "Adreno__TM__825",
+        "m": "25053PC47G",
+        "s": "Adreno (TM) 825"
+      },
+      {
+        "d": "Adreno__TM__640",
+        "m": "N970U1",
+        "s": "Adreno (TM) 640"
+      },
+      {
+        "d": "Adreno__TM__618",
+        "m": "Redmi_Note_9_Pro",
+        "s": "Adreno (TM) 618"
+      },
+      {
+        "d": "G615_MC2",
+        "m": "Mali",
+        "s": "Mali-G615 MC2"
+      },
+      {
+        "d": "Adreno__TM__840",
+        "m": "2509FPN0BC",
+        "s": "Adreno (TM) 840"
+      },
+      {
+        "d": "Adreno__TM__735",
+        "m": "24069PC21G",
+        "s": "Adreno (TM) 735"
+      }
+    ],
     "folders": [
+      "Grand_Theft_Auto_V",
       "gta_data"
     ],
     "name": "GTA Data"
@@ -25939,7 +25994,7 @@
     "name": "Warhammer 40,000: Boltgun 2"
   },
   "311560": {
-    "config_count": 2,
+    "config_count": 4,
     "devices": [
       {
         "d": "G615_MC6",
@@ -25948,6 +26003,7 @@
       }
     ],
     "folders": [
+      "Assassin_s_Creed_Rogue",
       "Assassins_Creed_Rogue"
     ],
     "name": "Assassins Creed Rogue"
@@ -26865,7 +26921,7 @@
     "name": "DRAGON BALL XENOVERSE"
   },
   "3240220": {
-    "config_count": 2646,
+    "config_count": 2624,
     "devices": [
       {
         "d": "G52_MC2",
@@ -28346,21 +28402,6 @@
         "d": "Adreno__TM__630",
         "m": "IN2020",
         "s": "Adreno (TM) 630"
-      },
-      {
-        "d": "Adreno__TM__640",
-        "m": "N970U1",
-        "s": "Adreno (TM) 640"
-      },
-      {
-        "d": "Adreno__TM__618",
-        "m": "Redmi_Note_9_Pro",
-        "s": "Adreno (TM) 618"
-      },
-      {
-        "d": "Adreno__TM__840",
-        "m": "2509FPN0BC",
-        "s": "Adreno (TM) 840"
       },
       {
         "d": "256",
@@ -30535,6 +30576,15 @@
     ],
     "name": "Car Service Together"
   },
+  "35020": {
+    "config_count": 2,
+    "devices": [],
+    "folders": [
+      "Batman_-_Arkham_Asylum_Game_of_the_Year_Edition",
+      "Batman_Arkham_Asylum"
+    ],
+    "name": "Batman: Arkham Asylum Demo"
+  },
   "3502270": {
     "config_count": 1,
     "devices": [],
@@ -30572,7 +30622,7 @@
     "name": "Wuthering Waves"
   },
   "35140": {
-    "config_count": 32,
+    "config_count": 30,
     "devices": [
       {
         "d": "Adreno__TM__825",
@@ -30643,8 +30693,6 @@
     "folders": [
       "Batman_Arkham_Asylum_GOTY___________________________________",
       "Batman__Arkham_Asylum_Game_of_the_Year_Edition",
-      "Batman_-_Arkham_Asylum_Game_of_the_Year_Edition",
-      "Batman_Arkham_Asylum",
       "Batman__Arkham_Asylum_GOTY_Edition"
     ],
     "name": "Batman: Arkham Asylum Game of the Year Edition"
@@ -35022,7 +35070,7 @@
     ],
     "name": "R-Type Dimensions III"
   },
-  "4165910": {
+  "4165890": {
     "config_count": 5,
     "devices": [
       {
@@ -35034,7 +35082,7 @@
     "folders": [
       "Steam"
     ],
-    "name": "Steam Machine"
+    "name": "Steam Frame"
   },
   "418030": {
     "config_count": 1,
@@ -36368,7 +36416,7 @@
     "name": "Farming Simulator 17"
   },
   "447040": {
-    "config_count": 35,
+    "config_count": 33,
     "devices": [
       {
         "d": "G720_MC7",
@@ -36439,11 +36487,6 @@
         "d": "Adreno__TM__750",
         "m": "S928B",
         "s": "Adreno (TM) 750"
-      },
-      {
-        "d": "Adreno__TM__725",
-        "m": "23049PCD8G",
-        "s": "Adreno (TM) 725"
       },
       {
         "d": "Adreno__TM__730",
@@ -37154,7 +37197,7 @@
     "name": "Ride 2"
   },
   "47780": {
-    "config_count": 22,
+    "config_count": 24,
     "devices": [
       {
         "d": "Retroid_Pocket_5",
@@ -37182,11 +37225,6 @@
         "s": "Mali-G57"
       },
       {
-        "d": "G57_MC2",
-        "m": "Mali",
-        "s": "Mali-G57 MC2"
-      },
-      {
         "d": "Adreno__TM__710",
         "m": "moto_g75_5G",
         "s": "Adreno (TM) 710"
@@ -37200,6 +37238,11 @@
         "d": "Adreno__TM__619",
         "m": "moto_g45_5G",
         "s": "Adreno (TM) 619"
+      },
+      {
+        "d": "G57_MC2",
+        "m": "Mali",
+        "s": "Mali-G57 MC2"
       },
       {
         "d": "Adreno__TM__710",
@@ -37411,7 +37454,7 @@
     "name": "Speak Demo"
   },
   "48190": {
-    "config_count": 33,
+    "config_count": 34,
     "devices": [
       {
         "d": "MT6789",
@@ -37462,6 +37505,11 @@
         "d": "G52_MC2",
         "m": "Mali",
         "s": "Mali-G52 MC2"
+      },
+      {
+        "d": "Adreno__TM__710",
+        "m": "moto_g67_power_5G",
+        "s": "Adreno (TM) 710"
       },
       {
         "d": "Adreno__TM__618",
