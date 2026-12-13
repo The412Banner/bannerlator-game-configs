@@ -1127,14 +1127,6 @@
     ],
     "name": "F1 2020"
   },
-  "1080920": {
-    "config_count": 2,
-    "devices": [],
-    "folders": [
-      "GRID_2"
-    ],
-    "name": "Defense Grid 2 - Aftermath"
-  },
   "108600": {
     "config_count": 4,
     "devices": [],
@@ -6738,7 +6730,7 @@
     "name": "You Will Die Here Tonight"
   },
   "1446780": {
-    "config_count": 22,
+    "config_count": 23,
     "devices": [
       {
         "d": "Adreno__TM__825",
@@ -6803,6 +6795,11 @@
       {
         "d": "Adreno__TM__830",
         "m": "Odin3",
+        "s": "Adreno (TM) 830"
+      },
+      {
+        "d": "Adreno__TM__830",
+        "m": "2510DPC44G",
         "s": "Adreno (TM) 830"
       },
       {
@@ -12868,8 +12865,13 @@
     "name": "Alan Wake's American Nightmare"
   },
   "202970": {
-    "config_count": 5,
+    "config_count": 7,
     "devices": [
+      {
+        "d": "PowerVR_Rogue_GE8320",
+        "m": "CPH2015",
+        "s": "PowerVR Rogue GE8320"
+      },
       {
         "d": "Immortalis_MC11",
         "m": "G925",
@@ -12877,6 +12879,7 @@
       }
     ],
     "folders": [
+      "Call_of_Duty___Black_Ops_II",
       "Call_of_Duty_-_Black_Ops_II",
       "Call_of_Duty__Black_Ops_II"
     ],
@@ -16115,7 +16118,7 @@
     "name": "Five Nights at Freddy's: Secret of the Mimic"
   },
   "221540": {
-    "config_count": 4,
+    "config_count": 6,
     "devices": [
       {
         "d": "ANGLE___Samsung_Xclipse_940__on_Vulkan_1_3_279_",
@@ -30572,6 +30575,15 @@
     ],
     "name": "Car Service Together"
   },
+  "35020": {
+    "config_count": 2,
+    "devices": [],
+    "folders": [
+      "Batman_-_Arkham_Asylum_Game_of_the_Year_Edition",
+      "Batman_Arkham_Asylum"
+    ],
+    "name": "Batman: Arkham Asylum Demo"
+  },
   "3502270": {
     "config_count": 1,
     "devices": [],
@@ -30609,7 +30621,7 @@
     "name": "Wuthering Waves"
   },
   "35140": {
-    "config_count": 32,
+    "config_count": 30,
     "devices": [
       {
         "d": "Adreno__TM__825",
@@ -30680,8 +30692,6 @@
     "folders": [
       "Batman_Arkham_Asylum_GOTY___________________________________",
       "Batman__Arkham_Asylum_Game_of_the_Year_Edition",
-      "Batman_-_Arkham_Asylum_Game_of_the_Year_Edition",
-      "Batman_Arkham_Asylum",
       "Batman__Arkham_Asylum_GOTY_Edition"
     ],
     "name": "Batman: Arkham Asylum Game of the Year Edition"
@@ -31330,7 +31340,7 @@
     "name": "Fran Bow"
   },
   "362890": {
-    "config_count": 1,
+    "config_count": 2,
     "devices": [
       {
         "d": "G720_MC7",
