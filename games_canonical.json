@@ -4230,25 +4230,6 @@
     ],
     "name": "Atri -My Dear Moments-"
   },
-  "1230273": {
-    "config_count": 4,
-    "devices": [
-      {
-        "d": "Adreno__TM__830",
-        "m": "Odin3",
-        "s": "Adreno (TM) 830"
-      },
-      {
-        "d": "Adreno__TM__735",
-        "m": "24069PC21G",
-        "s": "Adreno (TM) 735"
-      }
-    ],
-    "folders": [
-      "SB"
-    ],
-    "name": "Train Simulator: SBB RABe 523 EMU Add-On"
-  },
   "1230530": {
     "config_count": 10,
     "devices": [
@@ -5859,14 +5840,6 @@
       "Need_for_Speed_Hot_Pursuit"
     ],
     "name": "Need for Speed\u2122 Hot Pursuit Remastered"
-  },
-  "1328670": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "Mass_Effect"
-    ],
-    "name": "Mass Effect\u2122 Legendary Edition"
   },
   "1330000": {
     "config_count": 1,
@@ -9998,7 +9971,7 @@
     "name": "Need For Speed Undercover"
   },
   "17460": {
-    "config_count": 1,
+    "config_count": 2,
     "devices": [
       {
         "d": "Adreno__TM__825",
@@ -16880,7 +16853,7 @@
     "name": "Warhammer 40,000: Dawn of War IV"
   },
   "227300": {
-    "config_count": 371,
+    "config_count": 372,
     "devices": [
       {
         "d": "PowerVR_Rogue_GE8320",
@@ -17228,11 +17201,6 @@
         "s": "Adreno (TM) 619"
       },
       {
-        "d": "G615_MC6",
-        "m": "Mali",
-        "s": "Mali-G615 MC6"
-      },
-      {
         "d": "G57_MC2",
         "m": "Mali",
         "s": "Mali-G57 MC2"
@@ -17251,6 +17219,11 @@
         "d": "G76_MC4",
         "m": "Mali",
         "s": "Mali-G76 MC4"
+      },
+      {
+        "d": "G615_MC6",
+        "m": "Mali",
+        "s": "Mali-G615 MC6"
       },
       {
         "d": "PowerVR_Rogue_GE8320",
@@ -26347,6 +26320,25 @@
       "Montabi"
     ],
     "name": "Montabi"
+  },
+  "3145740": {
+    "config_count": 4,
+    "devices": [
+      {
+        "d": "Adreno__TM__830",
+        "m": "Odin3",
+        "s": "Adreno (TM) 830"
+      },
+      {
+        "d": "Adreno__TM__735",
+        "m": "24069PC21G",
+        "s": "Adreno (TM) 735"
+      }
+    ],
+    "folders": [
+      "SB"
+    ],
+    "name": "VRider SBK\u2122"
   },
   "314660": {
     "config_count": 1,
@@ -43372,7 +43364,7 @@
     "name": "Monster Sanctuary"
   },
   "814380": {
-    "config_count": 103,
+    "config_count": 104,
     "devices": [
       {
         "d": "Adreno__TM__650",
