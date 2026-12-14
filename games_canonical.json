@@ -3291,7 +3291,7 @@
     "name": "Shaolin vs Wutang 2"
   },
   "1217060": {
-    "config_count": 1,
+    "config_count": 2,
     "devices": [
       {
         "d": "Adreno__TM__825",
@@ -3300,7 +3300,8 @@
       }
     ],
     "folders": [
-      "Gunfire_Reborn"
+      "Gunfire_Reborn",
+      "GUN"
     ],
     "name": "Gunfire Reborn"
   },
@@ -5840,6 +5841,14 @@
       "Need_for_Speed_Hot_Pursuit"
     ],
     "name": "Need for Speed\u2122 Hot Pursuit Remastered"
+  },
+  "1328670": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "Mass_Effect"
+    ],
+    "name": "Mass Effect\u2122 Legendary Edition"
   },
   "1330000": {
     "config_count": 1,
@@ -9971,7 +9980,7 @@
     "name": "Need For Speed Undercover"
   },
   "17460": {
-    "config_count": 2,
+    "config_count": 1,
     "devices": [
       {
         "d": "Adreno__TM__825",
@@ -18957,6 +18966,14 @@
     ],
     "name": "MOUSE: P.I. For Hire"
   },
+  "2417610": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "Metal_Gear_Solid"
+    ],
+    "name": "METAL GEAR SOLID \u0394: SNAKE EATER"
+  },
   "241930": {
     "config_count": 10,
     "devices": [
@@ -23574,7 +23591,7 @@
     "name": "SAW: Genesis"
   },
   "286690": {
-    "config_count": 46,
+    "config_count": 47,
     "devices": [
       {
         "d": "Adreno__TM__830",
@@ -23665,6 +23682,11 @@
         "d": "Adreno__TM__750",
         "m": "S928B",
         "s": "Adreno (TM) 750"
+      },
+      {
+        "d": "Adreno__TM__840",
+        "m": "25113PN0EG",
+        "s": "Adreno (TM) 840"
       }
     ],
     "folders": [
@@ -32067,14 +32089,6 @@
     ],
     "name": "Divinity: Original Sin - Enhanced Edition"
   },
-  "3734220": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "GUN"
-    ],
-    "name": "Guns of Eschaton"
-  },
   "3734630": {
     "config_count": 1,
     "devices": [
@@ -32988,14 +33002,6 @@
       "WATERPUNK"
     ],
     "name": "Waterpunk"
-  },
-  "3859630": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "Metal_Gear_Solid"
-    ],
-    "name": "METAL GEAR SOLID: MASTER COLLECTION Vol.2"
   },
   "3864890": {
     "config_count": 1,
