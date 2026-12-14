@@ -3305,7 +3305,7 @@
     "name": "Gunfire Reborn"
   },
   "12200": {
-    "config_count": 10,
+    "config_count": 11,
     "devices": [
       {
         "d": "G720_MC7",
@@ -3336,6 +3336,11 @@
         "d": "Adreno__TM__640",
         "m": "M2102J20SG",
         "s": "Adreno (TM) 640"
+      },
+      {
+        "d": "Adreno__TM__825",
+        "m": "25053PC47G",
+        "s": "Adreno (TM) 825"
       },
       {
         "d": "Adreno__TM__725",
@@ -5825,6 +5830,14 @@
       "Need_for_Speed_Hot_Pursuit"
     ],
     "name": "Need for Speed\u2122 Hot Pursuit Remastered"
+  },
+  "1328670": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "Mass_Effect"
+    ],
+    "name": "Mass Effect\u2122 Legendary Edition"
   },
   "1330000": {
     "config_count": 1,
@@ -9956,7 +9969,7 @@
     "name": "Need For Speed Undercover"
   },
   "17460": {
-    "config_count": 2,
+    "config_count": 1,
     "devices": [
       {
         "d": "Adreno__TM__825",
@@ -21438,14 +21451,6 @@
     ],
     "name": "Tokyo Xtreme Racer"
   },
-  "2637940": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "Cars"
-    ],
-    "name": "Used Cars Simulator"
-  },
   "2638050": {
     "config_count": 1,
     "devices": [],
@@ -26926,7 +26931,7 @@
     "name": "DRAGON BALL XENOVERSE"
   },
   "3240220": {
-    "config_count": 2626,
+    "config_count": 2627,
     "devices": [
       {
         "d": "G52_MC2",
@@ -37885,7 +37890,7 @@
     "name": "The Apothecary Diaries: The False Imperial Brother"
   },
   "4908110": {
-    "config_count": 1,
+    "config_count": 2,
     "devices": [
       {
         "d": "Adreno__TM__610",
@@ -48355,8 +48360,14 @@
     "name": "Need For Speed Carbon"
   },
   "name:need-for-speed-most-wanted-black-edition": {
-    "config_count": 4,
-    "devices": [],
+    "config_count": 5,
+    "devices": [
+      {
+        "d": "Adreno__TM__650",
+        "m": "M2012K11AG",
+        "s": "Adreno (TM) 650"
+      }
+    ],
     "folders": [
       "Need_For_Speed_Most_Wanted_Black_Edition",
       "Need_For_Speed_Most_wanted_black_edition",
@@ -50123,7 +50134,7 @@
     "name": "PES 2016"
   },
   "name:pes-2017": {
-    "config_count": 261,
+    "config_count": 262,
     "devices": [
       {
         "d": "G615_MC2",
