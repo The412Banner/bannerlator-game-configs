@@ -3291,7 +3291,7 @@
     "name": "Shaolin vs Wutang 2"
   },
   "1217060": {
-    "config_count": 2,
+    "config_count": 1,
     "devices": [
       {
         "d": "Adreno__TM__825",
@@ -3300,8 +3300,7 @@
       }
     ],
     "folders": [
-      "Gunfire_Reborn",
-      "GUN"
+      "Gunfire_Reborn"
     ],
     "name": "Gunfire Reborn"
   },
@@ -5040,7 +5039,7 @@
     "name": "Need for Speed\u2122"
   },
   "1262560": {
-    "config_count": 72,
+    "config_count": 73,
     "devices": [
       {
         "d": "G57_MC2",
@@ -16862,7 +16861,7 @@
     "name": "Warhammer 40,000: Dawn of War IV"
   },
   "227300": {
-    "config_count": 372,
+    "config_count": 373,
     "devices": [
       {
         "d": "PowerVR_Rogue_GE8320",
@@ -22133,6 +22132,14 @@
     ],
     "name": "Kindergarten 3"
   },
+  "2696230": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "GBVSR"
+    ],
+    "name": "GBVSR - System Voice Set"
+  },
   "269650": {
     "config_count": 1,
     "devices": [],
@@ -22425,6 +22432,25 @@
       "Karos_Classic"
     ],
     "name": "Karos Classic"
+  },
+  "2723810": {
+    "config_count": 4,
+    "devices": [
+      {
+        "d": "Adreno__TM__830",
+        "m": "Odin3",
+        "s": "Adreno (TM) 830"
+      },
+      {
+        "d": "Adreno__TM__735",
+        "m": "24069PC21G",
+        "s": "Adreno (TM) 735"
+      }
+    ],
+    "folders": [
+      "SB"
+    ],
+    "name": "SBcatfight game"
   },
   "272510": {
     "config_count": 12,
@@ -26343,25 +26369,6 @@
     ],
     "name": "Montabi"
   },
-  "3145740": {
-    "config_count": 4,
-    "devices": [
-      {
-        "d": "Adreno__TM__830",
-        "m": "Odin3",
-        "s": "Adreno (TM) 830"
-      },
-      {
-        "d": "Adreno__TM__735",
-        "m": "24069PC21G",
-        "s": "Adreno (TM) 735"
-      }
-    ],
-    "folders": [
-      "SB"
-    ],
-    "name": "VRider SBK\u2122"
-  },
   "314660": {
     "config_count": 1,
     "devices": [],
@@ -28876,14 +28883,6 @@
       "Heretic___Hexen"
     ],
     "name": "Heretic + Hexen"
-  },
-  "3287490": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "GBVSR"
-    ],
-    "name": "GBVSR - Deluxe Character Pass 2"
   },
   "3287520": {
     "config_count": 1,
@@ -32088,6 +32087,14 @@
       "Divinity_Original_Sin_Enhanced_Edition"
     ],
     "name": "Divinity: Original Sin - Enhanced Edition"
+  },
+  "3734220": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "GUN"
+    ],
+    "name": "Guns of Eschaton"
   },
   "3734630": {
     "config_count": 1,
