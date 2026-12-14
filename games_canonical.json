@@ -2197,7 +2197,7 @@
     "name": "Horizon Zero Dawn\u2122 Complete Edition"
   },
   "115320": {
-    "config_count": 80,
+    "config_count": 81,
     "devices": [
       {
         "d": "Adreno__TM__640",
@@ -2238,11 +2238,6 @@
         "d": "Adreno__TM__830",
         "m": "Odin3",
         "s": "Adreno (TM) 830"
-      },
-      {
-        "d": "G615_MC6",
-        "m": "Mali",
-        "s": "Mali-G615 MC6"
       },
       {
         "d": "Adreno__TM__618",
@@ -2293,6 +2288,11 @@
         "d": "G57_MC3",
         "m": "Mali",
         "s": "Mali-G57 MC3"
+      },
+      {
+        "d": "G615_MC6",
+        "m": "Mali",
+        "s": "Mali-G615 MC6"
       },
       {
         "d": "Adreno__TM__610",
@@ -5840,14 +5840,6 @@
       "Need_for_Speed_Hot_Pursuit"
     ],
     "name": "Need for Speed\u2122 Hot Pursuit Remastered"
-  },
-  "1328670": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "Mass_Effect"
-    ],
-    "name": "Mass Effect\u2122 Legendary Edition"
   },
   "1330000": {
     "config_count": 1,
@@ -9979,7 +9971,7 @@
     "name": "Need For Speed Undercover"
   },
   "17460": {
-    "config_count": 1,
+    "config_count": 2,
     "devices": [
       {
         "d": "Adreno__TM__825",
@@ -29920,14 +29912,6 @@
     ],
     "name": "Heavy Weapon Deluxe"
   },
-  "3419290": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "GodForsaken"
-    ],
-    "name": "GOD FORSAKEN"
-  },
   "341940": {
     "config_count": 4,
     "devices": [
@@ -34294,6 +34278,14 @@
       "The_Spike"
     ],
     "name": "The Spike Cross"
+  },
+  "3985080": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "GodForsaken"
+    ],
+    "name": "GOD FORSAKEN - Costume Expansion Pack"
   },
   "3991860": {
     "config_count": 1,
@@ -50781,6 +50773,14 @@
       "Pro_Evolution_Soccer_6_DEMO__________________________________________"
     ],
     "name": "PES 6"
+  },
+  "name:pes-6-definitivo": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "PES_6_DEFINITIVO"
+    ],
+    "name": "PES 6 Definitivo"
   },
   "name:pes-lxpes": {
     "config_count": 2,
