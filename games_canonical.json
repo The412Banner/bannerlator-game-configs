@@ -3291,7 +3291,7 @@
     "name": "Shaolin vs Wutang 2"
   },
   "1217060": {
-    "config_count": 1,
+    "config_count": 2,
     "devices": [
       {
         "d": "Adreno__TM__825",
@@ -3300,7 +3300,8 @@
       }
     ],
     "folders": [
-      "Gunfire_Reborn"
+      "Gunfire_Reborn",
+      "GUN"
     ],
     "name": "Gunfire Reborn"
   },
@@ -3356,7 +3357,7 @@
     "name": "Bully: Scholarship Edition"
   },
   "12210": {
-    "config_count": 541,
+    "config_count": 542,
     "devices": [
       {
         "d": "ANGLE___Samsung_Xclipse_960__on_Vulkan_1_4_304_",
@@ -6197,7 +6198,7 @@
     "name": "Monster Harvest"
   },
   "1364780": {
-    "config_count": 4,
+    "config_count": 3,
     "devices": [
       {
         "d": "Adreno__TM__740",
@@ -6208,16 +6209,10 @@
         "d": "PowerVR_Rogue_GE8320",
         "m": "A045F",
         "s": "PowerVR Rogue GE8320"
-      },
-      {
-        "d": "G615_MC6",
-        "m": "Mali",
-        "s": "Mali-G615 MC6"
       }
     ],
     "folders": [
-      "Street_Fighter__6",
-      "STREET_FIGHTER_V"
+      "Street_Fighter__6"
     ],
     "name": "Street Fighter\u2122 6"
   },
@@ -12469,7 +12464,7 @@
     "name": "Voidwrought"
   },
   "201810": {
-    "config_count": 2,
+    "config_count": 3,
     "devices": [
       {
         "d": "Adreno__TM__830",
@@ -12478,7 +12473,8 @@
       }
     ],
     "folders": [
-      "WolfNewOrder"
+      "WolfNewOrder",
+      "Wolfenstein__2009_"
     ],
     "name": "Wolfenstein: The New Order"
   },
@@ -16857,7 +16853,7 @@
     "name": "Warhammer 40,000: Dawn of War IV"
   },
   "227300": {
-    "config_count": 373,
+    "config_count": 374,
     "devices": [
       {
         "d": "PowerVR_Rogue_GE8320",
@@ -18960,6 +18956,14 @@
       "MOUSE__P_I__For_Hire"
     ],
     "name": "MOUSE: P.I. For Hire"
+  },
+  "2417610": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "Metal_Gear_Solid"
+    ],
+    "name": "METAL GEAR SOLID \u0394: SNAKE EATER"
   },
   "241930": {
     "config_count": 10,
@@ -21434,14 +21438,6 @@
       "TokyoXtremeRacer"
     ],
     "name": "Tokyo Xtreme Racer"
-  },
-  "2637940": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "Cars"
-    ],
-    "name": "Used Cars Simulator"
   },
   "2638050": {
     "config_count": 1,
@@ -24163,20 +24159,6 @@
     ],
     "name": "Pillars of Eternity"
   },
-  "2916700": {
-    "config_count": 1,
-    "devices": [
-      {
-        "d": "Adreno__TM__730",
-        "m": "CPH2521",
-        "s": "Adreno (TM) 730"
-      }
-    ],
-    "folders": [
-      "AT"
-    ],
-    "name": "Attack on Titan 3 / A.O.T. 3"
-  },
   "2918150": {
     "config_count": 1,
     "devices": [
@@ -25813,7 +25795,7 @@
     "name": "Geometry Wars\u2122 3: Dimensions Evolved"
   },
   "310950": {
-    "config_count": 6,
+    "config_count": 8,
     "devices": [
       {
         "d": "Adreno__TM__750",
@@ -25824,10 +25806,22 @@
         "d": "Adreno__TM__825",
         "m": "25053PC47G",
         "s": "Adreno (TM) 825"
+      },
+      {
+        "d": "G615_MC6",
+        "m": "Mali",
+        "s": "Mali-G615 MC6"
+      },
+      {
+        "d": "Adreno__TM__720",
+        "m": "CPH2613",
+        "s": "Adreno (TM) 720"
       }
     ],
     "folders": [
-      "Street_Fighter_V"
+      "Street_Fighter_V",
+      "STREET_FIGHTER_V",
+      "StreetFighterV"
     ],
     "name": "Street Fighter V"
   },
@@ -26151,6 +26145,14 @@
     ],
     "name": "FINAL FANTASY XIV Online Free Trial"
   },
+  "3120600": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "RoomGirl"
+    ],
+    "name": "VR Harem Life ~ Your Room Became a Hang-Out for Girls!? ~"
+  },
   "3121490": {
     "config_count": 1,
     "devices": [
@@ -26346,14 +26348,6 @@
       "Lego_Batman_3"
     ],
     "name": "LEGO\u00ae Batman\u2122 3: Beyond Gotham"
-  },
-  "3138460": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "RoomGirl"
-    ],
-    "name": "WolfGirl RoomMate"
   },
   "314160": {
     "config_count": 1,
@@ -26969,7 +26963,7 @@
     "name": "DRAGON BALL XENOVERSE"
   },
   "3240220": {
-    "config_count": 2629,
+    "config_count": 2630,
     "devices": [
       {
         "d": "G52_MC2",
@@ -30869,19 +30863,12 @@
     "name": "Aces of the Luftwaffe"
   },
   "3539440": {
-    "config_count": 2,
-    "devices": [
-      {
-        "d": "Adreno__TM__750",
-        "m": "OPD2403",
-        "s": "Adreno (TM) 750"
-      }
-    ],
+    "config_count": 1,
+    "devices": [],
     "folders": [
-      "Metal_Garden",
-      "metalgarden"
+      "Metal_Garden"
     ],
-    "name": "Metalgarden"
+    "name": "Metal Garden"
   },
   "354140": {
     "config_count": 1,
@@ -32038,9 +32025,16 @@
     "name": "Yakuza Kiwami 2"
   },
   "3722330": {
-    "config_count": 1,
-    "devices": [],
+    "config_count": 2,
+    "devices": [
+      {
+        "d": "Adreno__TM__730",
+        "m": "CPH2521",
+        "s": "Adreno (TM) 730"
+      }
+    ],
     "folders": [
+      "AT",
       "SHIFT"
     ],
     "name": "Shift At Midnight"
@@ -32082,14 +32076,6 @@
       "Divinity_Original_Sin_Enhanced_Edition"
     ],
     "name": "Divinity: Original Sin - Enhanced Edition"
-  },
-  "3734220": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "GUN"
-    ],
-    "name": "Guns of Eschaton"
   },
   "3734630": {
     "config_count": 1,
@@ -33004,14 +32990,6 @@
       "WATERPUNK"
     ],
     "name": "Waterpunk"
-  },
-  "3859630": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "Metal_Gear_Solid"
-    ],
-    "name": "METAL GEAR SOLID: MASTER COLLECTION Vol.2"
   },
   "3864890": {
     "config_count": 1,
@@ -36378,20 +36356,6 @@
     ],
     "name": "World of Tanks Blitz"
   },
-  "444680": {
-    "config_count": 1,
-    "devices": [
-      {
-        "d": "Adreno__TM__720",
-        "m": "CPH2613",
-        "s": "Adreno (TM) 720"
-      }
-    ],
-    "folders": [
-      "StreetFighterV"
-    ],
-    "name": "Street Fighter V Original Soundtrack"
-  },
   "44500": {
     "config_count": 7,
     "devices": [
@@ -36680,20 +36644,6 @@
       "Gold_Mining_Simulator"
     ],
     "name": "Gold Mining Simulator"
-  },
-  "4523200": {
-    "config_count": 1,
-    "devices": [
-      {
-        "d": "Adreno__TM__840",
-        "m": "I2501",
-        "s": "Adreno (TM) 840"
-      }
-    ],
-    "folders": [
-      "SO2R"
-    ],
-    "name": "Diablo II: Resurrected - Original Soundtrack"
   },
   "4533800": {
     "config_count": 2,
@@ -37941,7 +37891,7 @@
     "name": "The Apothecary Diaries: The False Imperial Brother"
   },
   "4908110": {
-    "config_count": 1,
+    "config_count": 2,
     "devices": [
       {
         "d": "Adreno__TM__610",
@@ -38140,6 +38090,20 @@
       "StateOfDecay2"
     ],
     "name": "State of Decay 2: Juggernaut Edition"
+  },
+  "4996080": {
+    "config_count": 1,
+    "devices": [
+      {
+        "d": "Immortalis_MC12",
+        "m": "G720",
+        "s": "Mali-G720-Immortalis MC12"
+      }
+    ],
+    "folders": [
+      "Resonance_of_Fate"
+    ],
+    "name": "RESONANCE OF FATE\u2122/END OF ETERNITY\u2122 ENHANCED REMASTER"
   },
   "500": {
     "config_count": 15,
@@ -40831,7 +40795,7 @@
     "name": "Fallout 4 VR"
   },
   "612880": {
-    "config_count": 12,
+    "config_count": 11,
     "devices": [
       {
         "d": "Adreno__TM__830",
@@ -41262,20 +41226,6 @@
       "Coming_Out_on_Top"
     ],
     "name": "Coming Out on Top"
-  },
-  "645730": {
-    "config_count": 1,
-    "devices": [
-      {
-        "d": "Immortalis_MC12",
-        "m": "G720",
-        "s": "Mali-G720-Immortalis MC12"
-      }
-    ],
-    "folders": [
-      "Resonance_of_Fate"
-    ],
-    "name": "RESONANCE OF FATE\u2122/END OF ETERNITY\u2122 4K/HD EDITION"
   },
   "646570": {
     "config_count": 2,
@@ -42796,6 +42746,20 @@
       "TruckDriver"
     ],
     "name": "Truck Driver"
+  },
+  "768520": {
+    "config_count": 1,
+    "devices": [
+      {
+        "d": "Adreno__TM__840",
+        "m": "I2501",
+        "s": "Adreno (TM) 840"
+      }
+    ],
+    "folders": [
+      "SO2R"
+    ],
+    "name": "Red Solstice 2: Survivors"
   },
   "770240": {
     "config_count": 4,
@@ -50577,7 +50541,7 @@
     "name": "PES 2017 Online Warriors Crack"
   },
   "name:pes-2018": {
-    "config_count": 52,
+    "config_count": 57,
     "devices": [
       {
         "d": "G57",
@@ -50678,6 +50642,11 @@
         "d": "Adreno__TM__825",
         "m": "25053PC47G",
         "s": "Adreno (TM) 825"
+      },
+      {
+        "d": "Adreno__TM__722",
+        "m": "CPH2825",
+        "s": "Adreno (TM) 722"
       }
     ],
     "folders": [
