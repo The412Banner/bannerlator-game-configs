@@ -5885,6 +5885,14 @@
     ],
     "name": "Need for Speed\u2122 Hot Pursuit Remastered"
   },
+  "1328670": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "Mass_Effect"
+    ],
+    "name": "Mass Effect\u2122 Legendary Edition"
+  },
   "1330000": {
     "config_count": 1,
     "devices": [],
@@ -8236,7 +8244,7 @@
     "name": "Selaco"
   },
   "1593500": {
-    "config_count": 199,
+    "config_count": 200,
     "devices": [
       {
         "d": "Adreno__TM__750",
@@ -8569,6 +8577,7 @@
       "God_of_War",
       "God_of_War_2018",
       "God_of_War__________________________________________________",
+      "God_of_War_________",
       "exec"
     ],
     "name": "God of War"
@@ -10014,7 +10023,7 @@
     "name": "Need For Speed Undercover"
   },
   "17460": {
-    "config_count": 2,
+    "config_count": 1,
     "devices": [
       {
         "d": "Adreno__TM__825",
@@ -16270,7 +16279,7 @@
     "name": "THE KING OF FIGHTERS 2002 UNLIMITED MATCH"
   },
   "222480": {
-    "config_count": 21,
+    "config_count": 22,
     "devices": [
       {
         "d": "24040RN64Y",
@@ -16310,7 +16319,8 @@
     ],
     "folders": [
       "Resident_Evil_Revelations",
-      "rerev"
+      "rerev",
+      "resident_revelations"
     ],
     "name": "Resident Evil Revelations"
   },
@@ -16713,7 +16723,7 @@
     "name": "Tomb Raider II (1997)"
   },
   "2254490": {
-    "config_count": 18,
+    "config_count": 19,
     "devices": [
       {
         "d": "G52_MC2",
@@ -19022,14 +19032,6 @@
       "MOUSE__P_I__For_Hire"
     ],
     "name": "MOUSE: P.I. For Hire"
-  },
-  "2417610": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "Metal_Gear_Solid"
-    ],
-    "name": "METAL GEAR SOLID \u0394: SNAKE EATER"
   },
   "241930": {
     "config_count": 10,
@@ -23811,7 +23813,7 @@
     "name": "Decktamer Demo"
   },
   "287290": {
-    "config_count": 32,
+    "config_count": 31,
     "devices": [
       {
         "d": "G615_MC2",
@@ -23851,8 +23853,7 @@
     ],
     "folders": [
       "Resident_Evil_Revelations_2",
-      "rerev2",
-      "resident_revelations"
+      "rerev2"
     ],
     "name": "Resident Evil Revelations 2"
   },
@@ -30679,15 +30680,6 @@
     ],
     "name": "Car Service Together"
   },
-  "35020": {
-    "config_count": 2,
-    "devices": [],
-    "folders": [
-      "Batman_-_Arkham_Asylum_Game_of_the_Year_Edition",
-      "Batman_Arkham_Asylum"
-    ],
-    "name": "Batman: Arkham Asylum Demo"
-  },
   "3502270": {
     "config_count": 1,
     "devices": [],
@@ -30725,7 +30717,7 @@
     "name": "Wuthering Waves"
   },
   "35140": {
-    "config_count": 30,
+    "config_count": 32,
     "devices": [
       {
         "d": "Adreno__TM__825",
@@ -30796,6 +30788,8 @@
     "folders": [
       "Batman_Arkham_Asylum_GOTY___________________________________",
       "Batman__Arkham_Asylum_Game_of_the_Year_Edition",
+      "Batman_-_Arkham_Asylum_Game_of_the_Year_Edition",
+      "Batman_Arkham_Asylum",
       "Batman__Arkham_Asylum_GOTY_Edition"
     ],
     "name": "Batman: Arkham Asylum Game of the Year Edition"
@@ -33062,6 +33056,14 @@
     ],
     "name": "Waterpunk"
   },
+  "3859630": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "Metal_Gear_Solid"
+    ],
+    "name": "METAL GEAR SOLID: MASTER COLLECTION Vol.2"
+  },
   "3864890": {
     "config_count": 1,
     "devices": [
@@ -34166,14 +34168,6 @@
     ],
     "name": "Sally Face 2"
   },
-  "3940610": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "EA"
-    ],
-    "name": "EA SPORTS\u2122 Madden NFL 27"
-  },
   "3941820": {
     "config_count": 1,
     "devices": [],
@@ -34662,7 +34656,7 @@
     "name": "Mousetrap: Theft & Bondage"
   },
   "4080220": {
-    "config_count": 3,
+    "config_count": 4,
     "devices": [
       {
         "d": "G615_MC2",
@@ -34677,6 +34671,7 @@
     ],
     "folders": [
       "EA_Sports_FC_27_____________________________________________",
+      "EA",
       "EA_SPORTS_FC__27",
       "EA_Sports_FC_27"
     ],
@@ -38617,7 +38612,7 @@
     "name": "Mimic Party"
   },
   "5067360": {
-    "config_count": 11,
+    "config_count": 13,
     "devices": [
       {
         "d": "Adreno__TM__618",
@@ -38633,6 +38628,11 @@
         "d": "G615_MC6",
         "m": "Mali",
         "s": "Mali-G615 MC6"
+      },
+      {
+        "d": "Adreno__TM__810",
+        "m": "V2502",
+        "s": "Adreno (TM) 810"
       }
     ],
     "folders": [
@@ -44888,20 +44888,6 @@
     ],
     "name": "LEGO\u00ae Star Wars\u2122: The Skywalker Saga"
   },
-  "920490": {
-    "config_count": 2,
-    "devices": [
-      {
-        "d": "Adreno__TM__810",
-        "m": "V2502",
-        "s": "Adreno (TM) 810"
-      }
-    ],
-    "folders": [
-      "Driver"
-    ],
-    "name": "Driver Booster for Steam"
-  },
   "921570": {
     "config_count": 10,
     "devices": [
@@ -49019,7 +49005,7 @@
     "name": "PES 2012"
   },
   "name:pes-2013": {
-    "config_count": 3455,
+    "config_count": 3456,
     "devices": [
       {
         "d": "G52_MC2",
