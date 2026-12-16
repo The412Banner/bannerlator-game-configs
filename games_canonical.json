@@ -11807,7 +11807,7 @@
     "name": "Darkest Dungeon\u00ae II"
   },
   "1941540": {
-    "config_count": 3,
+    "config_count": 2,
     "devices": [
       {
         "d": "Adreno__TM__830",
@@ -16196,7 +16196,7 @@
     "name": "Five Nights at Freddy's: Secret of the Mimic"
   },
   "221540": {
-    "config_count": 6,
+    "config_count": 4,
     "devices": [
       {
         "d": "ANGLE___Samsung_Xclipse_940__on_Vulkan_1_3_279_",
@@ -20013,9 +20013,10 @@
     "name": "Command & Conquer\u2122 3: Kane\u2019s Wrath"
   },
   "248140": {
-    "config_count": 1,
+    "config_count": 3,
     "devices": [],
     "folders": [
+      "GRID_2",
       "grid2"
     ],
     "name": "GRID 2 Demo"
@@ -23871,10 +23872,17 @@
     "name": "Resident Evil Revelations 2"
   },
   "287390": {
-    "config_count": 4,
-    "devices": [],
+    "config_count": 5,
+    "devices": [
+      {
+        "d": "Adreno__TM__840",
+        "m": "PLK110",
+        "s": "Adreno (TM) 840"
+      }
+    ],
     "folders": [
       "Metro__Last_Light_Redux",
+      "METRO_Last_Light",
       "METRO_Last_Light_Redux",
       "Metro_Last_Light"
     ],
@@ -34795,6 +34803,14 @@
     ],
     "name": "BioShock\u2122 2 Remastered"
   },
+  "40990": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "Mafia"
+    ],
+    "name": "Mafia"
+  },
   "4100940": {
     "config_count": 9,
     "devices": [
@@ -35198,7 +35214,7 @@
     ],
     "name": "R-Type Dimensions III"
   },
-  "4165910": {
+  "4165890": {
     "config_count": 5,
     "devices": [
       {
@@ -35210,7 +35226,7 @@
     "folders": [
       "Steam"
     ],
-    "name": "Steam Machine"
+    "name": "Steam Frame"
   },
   "418030": {
     "config_count": 1,
