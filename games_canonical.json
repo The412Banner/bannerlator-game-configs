@@ -3315,7 +3315,7 @@
     "name": "Shaolin vs Wutang 2"
   },
   "1217060": {
-    "config_count": 1,
+    "config_count": 2,
     "devices": [
       {
         "d": "Adreno__TM__825",
@@ -3324,7 +3324,8 @@
       }
     ],
     "folders": [
-      "Gunfire_Reborn"
+      "Gunfire_Reborn",
+      "GUN"
     ],
     "name": "Gunfire Reborn"
   },
@@ -3380,7 +3381,7 @@
     "name": "Bully: Scholarship Edition"
   },
   "12210": {
-    "config_count": 544,
+    "config_count": 545,
     "devices": [
       {
         "d": "ANGLE___Samsung_Xclipse_960__on_Vulkan_1_4_304_",
@@ -20561,7 +20562,7 @@
     "name": "The Lord of the Rings: War in the North\u2122 - Legacy Edition"
   },
   "252410": {
-    "config_count": 1,
+    "config_count": 2,
     "devices": [],
     "folders": [
       "SteamWorld_Dig"
@@ -20680,7 +20681,7 @@
     "name": "GRIME II"
   },
   "2531310": {
-    "config_count": 6,
+    "config_count": 7,
     "devices": [
       {
         "d": "G57_MC2",
@@ -20690,6 +20691,11 @@
       {
         "d": "Adreno__TM__840",
         "m": "NX741J",
+        "s": "Adreno (TM) 840"
+      },
+      {
+        "d": "Adreno__TM__840",
+        "m": "I2501",
         "s": "Adreno (TM) 840"
       }
     ],
@@ -32142,14 +32148,6 @@
     ],
     "name": "Divinity: Original Sin - Enhanced Edition"
   },
-  "3734220": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "GUN"
-    ],
-    "name": "Guns of Eschaton"
-  },
   "3734630": {
     "config_count": 1,
     "devices": [
@@ -35200,7 +35198,7 @@
     ],
     "name": "R-Type Dimensions III"
   },
-  "4165910": {
+  "4165890": {
     "config_count": 5,
     "devices": [
       {
@@ -35212,7 +35210,7 @@
     "folders": [
       "Steam"
     ],
-    "name": "Steam Machine"
+    "name": "Steam Frame"
   },
   "418030": {
     "config_count": 1,
@@ -36412,20 +36410,13 @@
     "name": "This Is the Police"
   },
   "4439810": {
-    "config_count": 1,
+    "config_count": 3,
     "devices": [],
     "folders": [
-      "Forza_Horizon_2_____________________________________________"
-    ],
-    "name": "Forza Horizon 6 2024 Koenigsegg Gemera"
-  },
-  "4439830": {
-    "config_count": 2,
-    "devices": [],
-    "folders": [
+      "Forza_Horizon_2_____________________________________________",
       "Forza_Horizon_2"
     ],
-    "name": "Forza Horizon 6 2008 Honda Civic Type R (FD2)"
+    "name": "Forza Horizon 6 2024 Koenigsegg Gemera"
   },
   "444200": {
     "config_count": 1,
