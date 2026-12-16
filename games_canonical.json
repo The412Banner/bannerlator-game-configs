@@ -2494,6 +2494,20 @@
     ],
     "name": "Necesse"
   },
+  "1170060": {
+    "config_count": 1,
+    "devices": [
+      {
+        "d": "Adreno__TM__750",
+        "m": "OPD2403",
+        "s": "Adreno (TM) 750"
+      }
+    ],
+    "folders": [
+      "Boomerang_X"
+    ],
+    "name": "Boomerang X"
+  },
   "1170080": {
     "config_count": 1,
     "devices": [
@@ -3362,7 +3376,7 @@
     "name": "Bully: Scholarship Edition"
   },
   "12210": {
-    "config_count": 542,
+    "config_count": 544,
     "devices": [
       {
         "d": "ANGLE___Samsung_Xclipse_960__on_Vulkan_1_4_304_",
@@ -3848,6 +3862,11 @@
         "d": "ANGLE___Samsung_Xclipse_530__on_Vulkan_1_3_304_",
         "m": "A556E",
         "s": "ANGLE ((Samsung Xclipse 530) on Vulkan 1.3.304)"
+      },
+      {
+        "d": "Adreno__TM__610",
+        "m": "25062RN2DY",
+        "s": "Adreno (TM) 610"
       },
       {
         "d": "Adreno__TM__735",
@@ -7220,7 +7239,7 @@
     "name": "Lords of the Fallen"
   },
   "1506830": {
-    "config_count": 128,
+    "config_count": 130,
     "devices": [
       {
         "d": "Adreno__TM__735",
@@ -9470,6 +9489,20 @@
     ],
     "name": "Minecraft Dungeons"
   },
+  "1675200": {
+    "config_count": 5,
+    "devices": [
+      {
+        "d": "Adreno__TM__825",
+        "m": "A024",
+        "s": "Adreno (TM) 825"
+      }
+    ],
+    "folders": [
+      "Steam"
+    ],
+    "name": "Steam Deck"
+  },
   "1676840": {
     "config_count": 1,
     "devices": [],
@@ -10283,6 +10316,25 @@
       "Crab_Game"
     ],
     "name": "Crab Game"
+  },
+  "1785910": {
+    "config_count": 4,
+    "devices": [
+      {
+        "d": "Adreno__TM__830",
+        "m": "Odin3",
+        "s": "Adreno (TM) 830"
+      },
+      {
+        "d": "Adreno__TM__735",
+        "m": "24069PC21G",
+        "s": "Adreno (TM) 735"
+      }
+    ],
+    "folders": [
+      "SB"
+    ],
+    "name": "SBK\u212222"
   },
   "1790600": {
     "config_count": 188,
@@ -11356,7 +11408,7 @@
     "name": "ARMORED CORE\u2122 VI FIRES OF RUBICON\u2122"
   },
   "1888930": {
-    "config_count": 6,
+    "config_count": 7,
     "devices": [
       {
         "d": "Adreno__TM__650",
@@ -16213,7 +16265,7 @@
     "name": "THE KING OF FIGHTERS 2002 UNLIMITED MATCH"
   },
   "222480": {
-    "config_count": 21,
+    "config_count": 22,
     "devices": [
       {
         "d": "24040RN64Y",
@@ -16253,7 +16305,8 @@
     ],
     "folders": [
       "Resident_Evil_Revelations",
-      "rerev"
+      "rerev",
+      "resident_revelations"
     ],
     "name": "Resident Evil Revelations"
   },
@@ -18965,6 +19018,14 @@
       "MOUSE__P_I__For_Hire"
     ],
     "name": "MOUSE: P.I. For Hire"
+  },
+  "2417610": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "Metal_Gear_Solid"
+    ],
+    "name": "METAL GEAR SOLID \u0394: SNAKE EATER"
   },
   "241930": {
     "config_count": 10,
@@ -22410,25 +22471,6 @@
     ],
     "name": "Karos Classic"
   },
-  "2723810": {
-    "config_count": 4,
-    "devices": [
-      {
-        "d": "Adreno__TM__830",
-        "m": "Odin3",
-        "s": "Adreno (TM) 830"
-      },
-      {
-        "d": "Adreno__TM__735",
-        "m": "24069PC21G",
-        "s": "Adreno (TM) 735"
-      }
-    ],
-    "folders": [
-      "SB"
-    ],
-    "name": "SBcatfight game"
-  },
   "272510": {
     "config_count": 12,
     "devices": [
@@ -23760,7 +23802,7 @@
     "name": "Decktamer Demo"
   },
   "287290": {
-    "config_count": 32,
+    "config_count": 31,
     "devices": [
       {
         "d": "G615_MC2",
@@ -23800,8 +23842,7 @@
     ],
     "folders": [
       "Resident_Evil_Revelations_2",
-      "rerev2",
-      "resident_revelations"
+      "rerev2"
     ],
     "name": "Resident Evil Revelations 2"
   },
@@ -24315,7 +24356,7 @@
     "name": "Crazy Taxi: World Tour"
   },
   "2928600": {
-    "config_count": 5,
+    "config_count": 6,
     "devices": [
       {
         "d": "Adreno__TM__610",
@@ -24326,6 +24367,11 @@
         "d": "Adreno__TM__619",
         "m": "moto_g45_5G",
         "s": "Adreno (TM) 619"
+      },
+      {
+        "d": "G615_MC6",
+        "m": "Mali",
+        "s": "Mali-G615 MC6"
       },
       {
         "d": "Adreno__TM__829",
@@ -25264,7 +25310,7 @@
     "name": "Unturned"
   },
   "3050220": {
-    "config_count": 47,
+    "config_count": 48,
     "devices": [
       {
         "d": "2412DPC0AG",
@@ -25335,6 +25381,11 @@
         "d": "G52_MC2",
         "m": "Mali",
         "s": "Mali-G52 MC2"
+      },
+      {
+        "d": "Adreno__TM__618",
+        "m": "Mi_9T",
+        "s": "Adreno (TM) 618"
       },
       {
         "d": "Adreno__TM__840",
@@ -26957,7 +27008,7 @@
     "name": "DRAGON BALL XENOVERSE"
   },
   "3240220": {
-    "config_count": 2630,
+    "config_count": 2632,
     "devices": [
       {
         "d": "G52_MC2",
@@ -28874,6 +28925,14 @@
     ],
     "name": "Heretic + Hexen"
   },
+  "3287490": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "GBVSR"
+    ],
+    "name": "GBVSR - Deluxe Character Pass 2"
+  },
   "3287520": {
     "config_count": 1,
     "devices": [],
@@ -30380,7 +30439,7 @@
     "name": "Stellar Blade\u2122"
   },
   "349040": {
-    "config_count": 96,
+    "config_count": 97,
     "devices": [
       {
         "d": "Adreno__TM__730",
@@ -30520,6 +30579,7 @@
     ],
     "folders": [
       "NARUTO_SHIPPUDEN__Ultimate_Ninja_STORM_4",
+      "NARUTO",
       "NARUTO_SHIPPUDEN_-_Ultimate_Ninja_STORM_4",
       "Naruto_Ultimate_Storm_4"
     ],
@@ -30609,15 +30669,6 @@
     ],
     "name": "Car Service Together"
   },
-  "35020": {
-    "config_count": 2,
-    "devices": [],
-    "folders": [
-      "Batman_-_Arkham_Asylum_Game_of_the_Year_Edition",
-      "Batman_Arkham_Asylum"
-    ],
-    "name": "Batman: Arkham Asylum Demo"
-  },
   "3502270": {
     "config_count": 1,
     "devices": [],
@@ -30655,7 +30706,7 @@
     "name": "Wuthering Waves"
   },
   "35140": {
-    "config_count": 30,
+    "config_count": 32,
     "devices": [
       {
         "d": "Adreno__TM__825",
@@ -30726,6 +30777,8 @@
     "folders": [
       "Batman_Arkham_Asylum_GOTY___________________________________",
       "Batman__Arkham_Asylum_Game_of_the_Year_Edition",
+      "Batman_-_Arkham_Asylum_Game_of_the_Year_Edition",
+      "Batman_Arkham_Asylum",
       "Batman__Arkham_Asylum_GOTY_Edition"
     ],
     "name": "Batman: Arkham Asylum Game of the Year Edition"
@@ -31342,14 +31395,6 @@
       "Mafia_III__Definitive_Edition"
     ],
     "name": "Mafia III: Definitive Edition"
-  },
-  "3604390": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "GBVSR"
-    ],
-    "name": "GBVSR - Additional Character Set (Galleon)"
   },
   "361420": {
     "config_count": 2,
@@ -32999,14 +33044,6 @@
       "WATERPUNK"
     ],
     "name": "Waterpunk"
-  },
-  "3859630": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "Metal_Gear_Solid"
-    ],
-    "name": "METAL GEAR SOLID: MASTER COLLECTION Vol.2"
   },
   "3864890": {
     "config_count": 1,
@@ -35136,20 +35173,6 @@
       "R-Type_III_Dimensions"
     ],
     "name": "R-Type Dimensions III"
-  },
-  "4165890": {
-    "config_count": 5,
-    "devices": [
-      {
-        "d": "Adreno__TM__825",
-        "m": "A024",
-        "s": "Adreno (TM) 825"
-      }
-    ],
-    "folders": [
-      "Steam"
-    ],
-    "name": "Steam Frame"
   },
   "418030": {
     "config_count": 1,
@@ -41102,7 +41125,7 @@
     "name": "Disco Elysium - The Final Cut"
   },
   "633230": {
-    "config_count": 2,
+    "config_count": 1,
     "devices": [
       {
         "d": "Adreno__TM__610",
@@ -41111,8 +41134,7 @@
       }
     ],
     "folders": [
-      "Naruto_",
-      "NARUTO"
+      "Naruto_"
     ],
     "name": "NARUTO TO BORUTO: SHINOBI STRIKER"
   },
@@ -48957,7 +48979,7 @@
     "name": "PES 2012"
   },
   "name:pes-2013": {
-    "config_count": 3450,
+    "config_count": 3454,
     "devices": [
       {
         "d": "G52_MC2",
@@ -49605,11 +49627,6 @@
         "s": "Adreno (TM) 710"
       },
       {
-        "d": "Adreno__TM__619",
-        "m": "M236B",
-        "s": "Adreno (TM) 619"
-      },
-      {
         "d": "Adreno__TM__610",
         "m": "2201117TG",
         "s": "Adreno (TM) 610"
@@ -50008,6 +50025,11 @@
         "d": "G68",
         "m": "Mali",
         "s": "Mali-G68"
+      },
+      {
+        "d": "Adreno__TM__619",
+        "m": "M236B",
+        "s": "Adreno (TM) 619"
       },
       {
         "d": "Adreno__TM__740",
