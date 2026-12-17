@@ -2202,7 +2202,7 @@
     "name": "Horizon Zero Dawn\u2122 Complete Edition"
   },
   "115320": {
-    "config_count": 81,
+    "config_count": 82,
     "devices": [
       {
         "d": "Adreno__TM__640",
@@ -2310,11 +2310,6 @@
         "s": "Mali-G68"
       },
       {
-        "d": "G57_MC2",
-        "m": "Mali",
-        "s": "Mali-G57 MC2"
-      },
-      {
         "d": "Adreno__TM__618",
         "m": "M2101K6G",
         "s": "Adreno (TM) 618"
@@ -2328,6 +2323,11 @@
         "d": "Adreno__TM__750",
         "m": "S928B",
         "s": "Adreno (TM) 750"
+      },
+      {
+        "d": "G57_MC2",
+        "m": "Mali",
+        "s": "Mali-G57 MC2"
       },
       {
         "d": "Adreno__TM__825",
@@ -3315,7 +3315,7 @@
     "name": "Shaolin vs Wutang 2"
   },
   "1217060": {
-    "config_count": 2,
+    "config_count": 1,
     "devices": [
       {
         "d": "Adreno__TM__825",
@@ -3324,8 +3324,7 @@
       }
     ],
     "folders": [
-      "Gunfire_Reborn",
-      "GUN"
+      "Gunfire_Reborn"
     ],
     "name": "Gunfire Reborn"
   },
@@ -5220,7 +5219,7 @@
     "name": "Need for Speed\u2122 Most Wanted"
   },
   "1262580": {
-    "config_count": 24,
+    "config_count": 25,
     "devices": [
       {
         "d": "Adreno__TM__750",
@@ -27051,7 +27050,7 @@
     "name": "DRAGON BALL XENOVERSE"
   },
   "3240220": {
-    "config_count": 2633,
+    "config_count": 2634,
     "devices": [
       {
         "d": "G52_MC2",
@@ -32180,6 +32179,14 @@
     ],
     "name": "Divinity: Original Sin - Enhanced Edition"
   },
+  "3734220": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "GUN"
+    ],
+    "name": "Guns of Eschaton"
+  },
   "3734630": {
     "config_count": 1,
     "devices": [
@@ -34198,6 +34205,14 @@
     ],
     "name": "Sally Face 2"
   },
+  "3940610": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "EA"
+    ],
+    "name": "EA SPORTS\u2122 Madden NFL 27"
+  },
   "3941820": {
     "config_count": 1,
     "devices": [],
@@ -34482,14 +34497,6 @@
     ],
     "name": "Dressmaker"
   },
-  "4024440": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "Heist"
-    ],
-    "name": "Haunted Heist"
-  },
   "4029400": {
     "config_count": 2,
     "devices": [],
@@ -34694,7 +34701,7 @@
     "name": "Mousetrap: Theft & Bondage"
   },
   "4080220": {
-    "config_count": 4,
+    "config_count": 3,
     "devices": [
       {
         "d": "G615_MC2",
@@ -34709,7 +34716,6 @@
     ],
     "folders": [
       "EA_Sports_FC_27_____________________________________________",
-      "EA",
       "EA_SPORTS_FC__27",
       "EA_Sports_FC_27"
     ],
@@ -39951,6 +39957,14 @@
       "FireProWrestlingW"
     ],
     "name": "Fire Pro Wrestling World"
+  },
+  "5644030": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "Heist"
+    ],
+    "name": "Tontics: Gallery Heist"
   },
   "564940": {
     "config_count": 1,
