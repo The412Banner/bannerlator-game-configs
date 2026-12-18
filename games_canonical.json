@@ -3315,7 +3315,7 @@
     "name": "Shaolin vs Wutang 2"
   },
   "1217060": {
-    "config_count": 1,
+    "config_count": 2,
     "devices": [
       {
         "d": "Adreno__TM__825",
@@ -3324,7 +3324,8 @@
       }
     ],
     "folders": [
-      "Gunfire_Reborn"
+      "Gunfire_Reborn",
+      "GUN"
     ],
     "name": "Gunfire Reborn"
   },
@@ -5884,6 +5885,14 @@
     ],
     "name": "Need for Speed\u2122 Hot Pursuit Remastered"
   },
+  "1328670": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "Mass_Effect"
+    ],
+    "name": "Mass Effect\u2122 Legendary Edition"
+  },
   "1330000": {
     "config_count": 1,
     "devices": [],
@@ -8235,7 +8244,7 @@
     "name": "Selaco"
   },
   "1593500": {
-    "config_count": 201,
+    "config_count": 202,
     "devices": [
       {
         "d": "Adreno__TM__750",
@@ -8525,6 +8534,11 @@
       {
         "d": "Adreno__TM__840",
         "m": "S948B",
+        "s": "Adreno (TM) 840"
+      },
+      {
+        "d": "Adreno__TM__840",
+        "m": "NX741J",
         "s": "Adreno (TM) 840"
       },
       {
@@ -10019,7 +10033,7 @@
     "name": "Need For Speed Undercover"
   },
   "17460": {
-    "config_count": 2,
+    "config_count": 1,
     "devices": [
       {
         "d": "Adreno__TM__825",
@@ -11760,7 +11774,7 @@
     "name": "Fifa 19"
   },
   "1938090": {
-    "config_count": 4,
+    "config_count": 3,
     "devices": [
       {
         "d": "Adreno__TM__650",
@@ -11770,7 +11784,6 @@
     ],
     "folders": [
       "Call_Of_Duty_MW2",
-      "CallOf_Duty",
       "Call_of_Duty"
     ],
     "name": "Call of Duty\u00ae"
@@ -14813,7 +14826,7 @@
     "name": "Aero GPX"
   },
   "2161700": {
-    "config_count": 17,
+    "config_count": 18,
     "devices": [
       {
         "d": "Adreno__TM__830",
@@ -14864,7 +14877,8 @@
     "folders": [
       "Persona_3_Reload",
       "____-_______Persona_3_Reload",
-      "P3R"
+      "P3R",
+      "re3"
     ],
     "name": "Persona 3 Reload"
   },
@@ -16186,7 +16200,7 @@
     "name": "Five Nights at Freddy's: Secret of the Mimic"
   },
   "221540": {
-    "config_count": 4,
+    "config_count": 6,
     "devices": [
       {
         "d": "ANGLE___Samsung_Xclipse_940__on_Vulkan_1_3_279_",
@@ -17548,7 +17562,7 @@
     "name": "Warframe"
   },
   "231120": {
-    "config_count": 15,
+    "config_count": 17,
     "devices": [
       {
         "d": "ANGLE___Samsung_Xclipse_940__on_Vulkan_1_3_279_",
@@ -19023,14 +19037,6 @@
     ],
     "name": "MOUSE: P.I. For Hire"
   },
-  "2417610": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "Metal_Gear_Solid"
-    ],
-    "name": "METAL GEAR SOLID \u0394: SNAKE EATER"
-  },
   "241930": {
     "config_count": 10,
     "devices": [
@@ -19699,6 +19705,14 @@
     ],
     "name": "Assetto Corsa"
   },
+  "2442460": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "Vector"
+    ],
+    "name": "Citizen Sleeper 2: Starward Vector"
+  },
   "244450": {
     "config_count": 2,
     "devices": [],
@@ -20003,10 +20017,9 @@
     "name": "Command & Conquer\u2122 3: Kane\u2019s Wrath"
   },
   "248140": {
-    "config_count": 3,
+    "config_count": 1,
     "devices": [],
     "folders": [
-      "GRID_2",
       "grid2"
     ],
     "name": "GRID 2 Demo"
@@ -25128,7 +25141,7 @@
     "name": "BEYBLADE X XONE"
   },
   "302510": {
-    "config_count": 9,
+    "config_count": 10,
     "devices": [
       {
         "d": "Adreno__TM__650",
@@ -26995,6 +27008,20 @@
     ],
     "name": "DreamEcho"
   },
+  "3230430": {
+    "config_count": 1,
+    "devices": [
+      {
+        "d": "Adreno__TM__730",
+        "m": "CPH2521",
+        "s": "Adreno (TM) 730"
+      }
+    ],
+    "folders": [
+      "AT"
+    ],
+    "name": "Atomic Heart: The CUBE"
+  },
   "323190": {
     "config_count": 2,
     "devices": [],
@@ -27049,7 +27076,7 @@
     "name": "DRAGON BALL XENOVERSE"
   },
   "3240220": {
-    "config_count": 2634,
+    "config_count": 2635,
     "devices": [
       {
         "d": "G52_MC2",
@@ -30709,15 +30736,6 @@
     ],
     "name": "Car Service Together"
   },
-  "35020": {
-    "config_count": 2,
-    "devices": [],
-    "folders": [
-      "Batman_-_Arkham_Asylum_Game_of_the_Year_Edition",
-      "Batman_Arkham_Asylum"
-    ],
-    "name": "Batman: Arkham Asylum Demo"
-  },
   "3502270": {
     "config_count": 1,
     "devices": [],
@@ -30755,7 +30773,7 @@
     "name": "Wuthering Waves"
   },
   "35140": {
-    "config_count": 30,
+    "config_count": 32,
     "devices": [
       {
         "d": "Adreno__TM__825",
@@ -30826,6 +30844,8 @@
     "folders": [
       "Batman_Arkham_Asylum_GOTY___________________________________",
       "Batman__Arkham_Asylum_Game_of_the_Year_Edition",
+      "Batman_-_Arkham_Asylum_Game_of_the_Year_Edition",
+      "Batman_Arkham_Asylum",
       "Batman__Arkham_Asylum_GOTY_Edition"
     ],
     "name": "Batman: Arkham Asylum Game of the Year Edition"
@@ -32126,16 +32146,9 @@
     "name": "Yakuza Kiwami 2"
   },
   "3722330": {
-    "config_count": 2,
-    "devices": [
-      {
-        "d": "Adreno__TM__730",
-        "m": "CPH2521",
-        "s": "Adreno (TM) 730"
-      }
-    ],
+    "config_count": 1,
+    "devices": [],
     "folders": [
-      "AT",
       "SHIFT"
     ],
     "name": "Shift At Midnight"
@@ -32177,14 +32190,6 @@
       "Divinity_Original_Sin_Enhanced_Edition"
     ],
     "name": "Divinity: Original Sin - Enhanced Edition"
-  },
-  "3734220": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "GUN"
-    ],
-    "name": "Guns of Eschaton"
   },
   "3734630": {
     "config_count": 1,
@@ -33006,14 +33011,6 @@
     ],
     "name": "Dead Island: Riptide Definitive Edition"
   },
-  "3832030": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "Vector"
-    ],
-    "name": "BOOST VECTOR EX"
-  },
   "383870": {
     "config_count": 2,
     "devices": [
@@ -33099,6 +33096,14 @@
       "WATERPUNK"
     ],
     "name": "Waterpunk"
+  },
+  "3859630": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "Metal_Gear_Solid"
+    ],
+    "name": "METAL GEAR SOLID: MASTER COLLECTION Vol.2"
   },
   "3864890": {
     "config_count": 1,
@@ -34204,14 +34209,6 @@
     ],
     "name": "Sally Face 2"
   },
-  "3940610": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "EA"
-    ],
-    "name": "EA SPORTS\u2122 Madden NFL 27"
-  },
   "3941820": {
     "config_count": 1,
     "devices": [],
@@ -34700,7 +34697,7 @@
     "name": "Mousetrap: Theft & Bondage"
   },
   "4080220": {
-    "config_count": 3,
+    "config_count": 4,
     "devices": [
       {
         "d": "G615_MC2",
@@ -34715,6 +34712,7 @@
     ],
     "folders": [
       "EA_Sports_FC_27_____________________________________________",
+      "EA",
       "EA_SPORTS_FC__27",
       "EA_Sports_FC_27"
     ],
@@ -36385,7 +36383,7 @@
     "name": "Dragon Ball Sparking Zero - Super Limit-Breaking Neo"
   },
   "4435490": {
-    "config_count": 8,
+    "config_count": 9,
     "devices": [
       {
         "d": "G57_MC2",
@@ -36413,6 +36411,7 @@
       "Call_of_Duty_4",
       "Call_of_Duty___Modern_Warfare_",
       "COD__Modern_Warfare",
+      "CallOf_Duty",
       "Call_of_Duty_4_Modern_Warfare",
       "Call_of_duty_Modern_Warfare",
       "call_of_duty_4_modern_Warfare"
@@ -40326,7 +40325,7 @@
     "name": "Matriarch"
   },
   "582010": {
-    "config_count": 8,
+    "config_count": 9,
     "devices": [
       {
         "d": "Adreno__TM__830",
@@ -40341,6 +40340,11 @@
       {
         "d": "Adreno__TM__830",
         "m": "Odin3",
+        "s": "Adreno (TM) 830"
+      },
+      {
+        "d": "Adreno__TM__830",
+        "m": "NX9",
         "s": "Adreno (TM) 830"
       }
     ],
@@ -45279,7 +45283,7 @@
     "name": "Volcanoids"
   },
   "952060": {
-    "config_count": 96,
+    "config_count": 95,
     "devices": [
       {
         "d": "Adreno__TM__750",
@@ -45436,8 +45440,7 @@
       "Resident_Evil_3",
       "Resident_Evil_3_____________________________________________",
       "_Resident_Evil_3_",
-      "Resident_Evil_3__DX11_",
-      "re3"
+      "Resident_Evil_3__DX11_"
     ],
     "name": "Resident Evil 3"
   },
@@ -49054,7 +49057,7 @@
     "name": "PES 2012"
   },
   "name:pes-2013": {
-    "config_count": 3457,
+    "config_count": 3459,
     "devices": [
       {
         "d": "G52_MC2",
