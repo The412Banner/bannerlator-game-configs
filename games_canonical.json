@@ -6315,7 +6315,7 @@
     "name": "ENDER LILIES: Quietus of the Knights"
   },
   "1369760": {
-    "config_count": 2,
+    "config_count": 3,
     "devices": [
       {
         "d": "Adreno__TM__810",
@@ -6326,11 +6326,17 @@
         "d": "Adreno__TM__618",
         "m": "RMX2170",
         "s": "Adreno (TM) 618"
+      },
+      {
+        "d": "Adreno__TM__740",
+        "m": "S911B",
+        "s": "Adreno (TM) 740"
       }
     ],
     "folders": [
       "NINJA_GAIDEN_3__Razor_s_Edge",
-      "_NINJA_GAIDEN__Master_Collection__NINJA_GAIDEN_3__Razor_s_Edge"
+      "_NINJA_GAIDEN__Master_Collection__NINJA_GAIDEN_3__Razor_s_Edge",
+      "NINJA_GAIDEN_3__Razor_s_Edge__NINJA_GAIDEN__Master_Collection_"
     ],
     "name": "NINJA GAIDEN 3: Razor's Edge [NINJA GAIDEN: Master Collection]"
   },
@@ -9587,7 +9593,7 @@
     "name": "Mayday - The Survival Island"
   },
   "1687950": {
-    "config_count": 11,
+    "config_count": 10,
     "devices": [
       {
         "d": "Adreno__TM__740",
@@ -36828,7 +36834,7 @@
     "name": "Zenonia 1"
   },
   "454650": {
-    "config_count": 7,
+    "config_count": 8,
     "devices": [
       {
         "d": "G57_MC2",
@@ -36852,7 +36858,8 @@
       }
     ],
     "folders": [
-      "DRAGON_BALL_XENOVERSE_2"
+      "DRAGON_BALL_XENOVERSE_2",
+      "DragonBall_XenoVerse"
     ],
     "name": "DRAGON BALL XENOVERSE 2"
   },
@@ -40518,14 +40525,6 @@
       "Counter_Strike_1_6__________________________________________"
     ],
     "name": "Fantasy Grounds - CS1 After Winter's Dark: Aihrde Setting (Castles & Crusades)"
-  },
-  "59191": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "DragonBall_XenoVerse"
-    ],
-    "name": "DRAGONBALL XENOVERSE Bundle Edition"
   },
   "593280": {
     "config_count": 1,
@@ -50777,7 +50776,7 @@
     "name": "PES 2017 Online Warriors Crack"
   },
   "name:pes-2018": {
-    "config_count": 58,
+    "config_count": 59,
     "devices": [
       {
         "d": "G57",
@@ -50845,11 +50844,6 @@
         "s": "Adreno (TM) 735"
       },
       {
-        "d": "G57_MC2",
-        "m": "Mali",
-        "s": "Mali-G57 MC2"
-      },
-      {
         "d": "G720_MC7",
         "m": "Mali",
         "s": "Mali-G720 MC7"
@@ -50888,6 +50882,11 @@
         "d": "G68_MC4",
         "m": "Mali",
         "s": "Mali-G68 MC4"
+      },
+      {
+        "d": "G57_MC2",
+        "m": "Mali",
+        "s": "Mali-G57 MC2"
       }
     ],
     "folders": [
