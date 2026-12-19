@@ -19110,7 +19110,7 @@
     "name": "Horizon Forbidden West\u2122 Complete Edition"
   },
   "242050": {
-    "config_count": 111,
+    "config_count": 112,
     "devices": [
       {
         "d": "MT6789",
@@ -19305,6 +19305,11 @@
       {
         "d": "Adreno__TM__740",
         "m": "CPH2585",
+        "s": "Adreno (TM) 740"
+      },
+      {
+        "d": "Adreno__TM__740",
+        "m": "Retroid_Pocket_6",
         "s": "Adreno (TM) 740"
       },
       {
@@ -30774,14 +30779,6 @@
     ],
     "name": "Car Service Together"
   },
-  "35020": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "Batman_Arkham_Asylum"
-    ],
-    "name": "Batman: Arkham Asylum Demo"
-  },
   "3502270": {
     "config_count": 1,
     "devices": [],
@@ -30819,7 +30816,7 @@
     "name": "Wuthering Waves"
   },
   "35140": {
-    "config_count": 32,
+    "config_count": 33,
     "devices": [
       {
         "d": "Adreno__TM__825",
@@ -30891,6 +30888,7 @@
       "Batman_Arkham_Asylum_GOTY___________________________________",
       "Batman__Arkham_Asylum_Game_of_the_Year_Edition",
       "Batman_-_Arkham_Asylum_Game_of_the_Year_Edition",
+      "Batman_Arkham_Asylum",
       "Batman__Arkham_Asylum_GOTY_Edition"
     ],
     "name": "Batman: Arkham Asylum Game of the Year Edition"
@@ -51958,6 +51956,14 @@
       "The_Lust_Voyage"
     ],
     "name": "The Lust Voyage"
+  },
+  "name:the-rogue-prince-of-persia-multi14-elamigos": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "The_Rogue_Prince_of_Persia_MULTi14_-_ElAmigos"
+    ],
+    "name": "The Rogue Prince Of Persia Multi14 Elamigos"
   },
   "name:the-sims-2-launcher": {
     "config_count": 1,
