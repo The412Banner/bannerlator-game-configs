@@ -10342,6 +10342,25 @@
     ],
     "name": "Crab Game"
   },
+  "1785910": {
+    "config_count": 4,
+    "devices": [
+      {
+        "d": "Adreno__TM__830",
+        "m": "Odin3",
+        "s": "Adreno (TM) 830"
+      },
+      {
+        "d": "Adreno__TM__735",
+        "m": "24069PC21G",
+        "s": "Adreno (TM) 735"
+      }
+    ],
+    "folders": [
+      "SB"
+    ],
+    "name": "SBK\u212222"
+  },
   "1790600": {
     "config_count": 188,
     "devices": [
@@ -22542,25 +22561,6 @@
     ],
     "name": "Karos Classic"
   },
-  "2723810": {
-    "config_count": 4,
-    "devices": [
-      {
-        "d": "Adreno__TM__830",
-        "m": "Odin3",
-        "s": "Adreno (TM) 830"
-      },
-      {
-        "d": "Adreno__TM__735",
-        "m": "24069PC21G",
-        "s": "Adreno (TM) 735"
-      }
-    ],
-    "folders": [
-      "SB"
-    ],
-    "name": "SBcatfight game"
-  },
   "272510": {
     "config_count": 12,
     "devices": [
@@ -26874,6 +26874,14 @@
     ],
     "name": "Cinderia"
   },
+  "3216520": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "Sandcastle"
+    ],
+    "name": "Sandcastle"
+  },
   "3217240": {
     "config_count": 1,
     "devices": [
@@ -27119,7 +27127,7 @@
     "name": "DRAGON BALL XENOVERSE"
   },
   "3240220": {
-    "config_count": 2634,
+    "config_count": 2635,
     "devices": [
       {
         "d": "G52_MC2",
@@ -28525,6 +28533,11 @@
         "d": "G610_MC4",
         "m": "Mali",
         "s": "Mali-G610 MC4"
+      },
+      {
+        "d": "Adreno__TM__720",
+        "m": "V2348",
+        "s": "Adreno (TM) 720"
       },
       {
         "d": "Adreno__TM__830",
@@ -30779,6 +30792,14 @@
     ],
     "name": "Car Service Together"
   },
+  "35020": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "Batman_Arkham_Asylum"
+    ],
+    "name": "Batman: Arkham Asylum Demo"
+  },
   "3502270": {
     "config_count": 1,
     "devices": [],
@@ -30816,7 +30837,7 @@
     "name": "Wuthering Waves"
   },
   "35140": {
-    "config_count": 33,
+    "config_count": 32,
     "devices": [
       {
         "d": "Adreno__TM__825",
@@ -30888,7 +30909,6 @@
       "Batman_Arkham_Asylum_GOTY___________________________________",
       "Batman__Arkham_Asylum_Game_of_the_Year_Edition",
       "Batman_-_Arkham_Asylum_Game_of_the_Year_Edition",
-      "Batman_Arkham_Asylum",
       "Batman__Arkham_Asylum_GOTY_Edition"
     ],
     "name": "Batman: Arkham Asylum Game of the Year Edition"
@@ -41339,7 +41359,7 @@
     "name": "FINAL FANTASY XV WINDOWS EDITION"
   },
   "638230": {
-    "config_count": 3,
+    "config_count": 4,
     "devices": [
       {
         "d": "Immortalis_MC12",
@@ -49116,7 +49136,7 @@
     "name": "PES 2012"
   },
   "name:pes-2013": {
-    "config_count": 3463,
+    "config_count": 3470,
     "devices": [
       {
         "d": "G52_MC2",
@@ -49709,11 +49729,6 @@
         "s": "Adreno (TM) 610"
       },
       {
-        "d": "Adreno__TM__710",
-        "m": "23122PCD1G",
-        "s": "Adreno (TM) 710"
-      },
-      {
         "d": "Adreno__TM__610",
         "m": "M2010J19SG",
         "s": "Adreno (TM) 610"
@@ -50177,6 +50192,11 @@
         "d": "G52",
         "m": "Mali",
         "s": "Mali-G52"
+      },
+      {
+        "d": "Adreno__TM__710",
+        "m": "23122PCD1G",
+        "s": "Adreno (TM) 710"
       },
       {
         "d": "Adreno__TM__740",
