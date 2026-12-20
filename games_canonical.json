@@ -3386,7 +3386,7 @@
     "name": "Bully: Scholarship Edition"
   },
   "12210": {
-    "config_count": 545,
+    "config_count": 546,
     "devices": [
       {
         "d": "ANGLE___Samsung_Xclipse_960__on_Vulkan_1_4_304_",
@@ -3879,6 +3879,11 @@
         "s": "Adreno (TM) 610"
       },
       {
+        "d": "mt6785",
+        "m": "Redmi_Note_8_Pro",
+        "s": "mt6785"
+      },
+      {
         "d": "Adreno__TM__735",
         "m": "NX9",
         "s": "Adreno (TM) 735"
@@ -4238,7 +4243,7 @@
     "name": "Chained Echoes"
   },
   "1229490": {
-    "config_count": 4,
+    "config_count": 6,
     "devices": [
       {
         "d": "G720_MC7",
@@ -4249,6 +4254,11 @@
         "d": "Adreno__TM__610",
         "m": "A057M",
         "s": "Adreno (TM) 610"
+      },
+      {
+        "d": "G615_MC6",
+        "m": "Mali",
+        "s": "Mali-G615 MC6"
       }
     ],
     "folders": [
@@ -10363,6 +10373,25 @@
       "Crab_Game"
     ],
     "name": "Crab Game"
+  },
+  "1785910": {
+    "config_count": 4,
+    "devices": [
+      {
+        "d": "Adreno__TM__830",
+        "m": "Odin3",
+        "s": "Adreno (TM) 830"
+      },
+      {
+        "d": "Adreno__TM__735",
+        "m": "24069PC21G",
+        "s": "Adreno (TM) 735"
+      }
+    ],
+    "folders": [
+      "SB"
+    ],
+    "name": "SBK\u212222"
   },
   "1790600": {
     "config_count": 188,
@@ -21640,7 +21669,7 @@
     "name": "Onimusha: Way of the Sword"
   },
   "264710": {
-    "config_count": 10,
+    "config_count": 11,
     "devices": [
       {
         "d": "Adreno__TM__722",
@@ -21656,6 +21685,11 @@
         "d": "Adreno__TM__830",
         "m": "TB322FC",
         "s": "Adreno (TM) 830"
+      },
+      {
+        "d": "G720_MC8",
+        "m": "Mali",
+        "s": "Mali-G720 MC8"
       }
     ],
     "folders": [
@@ -25085,7 +25119,7 @@
     "name": "Dying Light: The Beast"
   },
   "3010850": {
-    "config_count": 12,
+    "config_count": 13,
     "devices": [
       {
         "d": "Adreno__TM__750",
@@ -25101,6 +25135,11 @@
         "d": "Adreno__TM__660",
         "m": "LE2115",
         "s": "Adreno (TM) 660"
+      },
+      {
+        "d": "Adreno__TM__830",
+        "m": "2410DPN6CC",
+        "s": "Adreno (TM) 830"
       },
       {
         "d": "Adreno__TM__825",
@@ -26525,25 +26564,6 @@
       "Montabi"
     ],
     "name": "Montabi"
-  },
-  "3145740": {
-    "config_count": 4,
-    "devices": [
-      {
-        "d": "Adreno__TM__830",
-        "m": "Odin3",
-        "s": "Adreno (TM) 830"
-      },
-      {
-        "d": "Adreno__TM__735",
-        "m": "24069PC21G",
-        "s": "Adreno (TM) 735"
-      }
-    ],
-    "folders": [
-      "SB"
-    ],
-    "name": "VRider SBK\u2122"
   },
   "314660": {
     "config_count": 1,
@@ -34600,14 +34620,6 @@
     ],
     "name": "Dressmaker"
   },
-  "4024440": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "Heist"
-    ],
-    "name": "Haunted Heist"
-  },
   "4029400": {
     "config_count": 2,
     "devices": [],
@@ -35349,7 +35361,7 @@
     ],
     "name": "R-Type Dimensions III"
   },
-  "4165910": {
+  "4165890": {
     "config_count": 5,
     "devices": [
       {
@@ -35361,7 +35373,7 @@
     "folders": [
       "Steam"
     ],
-    "name": "Steam Machine"
+    "name": "Steam Frame"
   },
   "418030": {
     "config_count": 1,
@@ -40070,6 +40082,14 @@
       "FireProWrestlingW"
     ],
     "name": "Fire Pro Wrestling World"
+  },
+  "5644030": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "Heist"
+    ],
+    "name": "Tontics: Gallery Heist"
   },
   "564940": {
     "config_count": 1,
@@ -46132,6 +46152,14 @@
     ],
     "name": "1 Sekiro Shadows Normal"
   },
+  "name:12-chairs": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "12_Chairs"
+    ],
+    "name": "12 Chairs"
+  },
   "name:2-grand-theft-auto-v-optimizacion": {
     "config_count": 1,
     "devices": [],
@@ -50454,7 +50482,7 @@
     "name": "PES 2016"
   },
   "name:pes-2017": {
-    "config_count": 262,
+    "config_count": 263,
     "devices": [
       {
         "d": "G615_MC2",
