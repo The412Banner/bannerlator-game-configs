@@ -21163,7 +21163,7 @@
     "name": "The Talos Principle"
   },
   "2581700": {
-    "config_count": 4,
+    "config_count": 5,
     "devices": [
       {
         "d": "G52_MC2",
@@ -21174,10 +21174,16 @@
         "d": "G57_MC2",
         "m": "Mali",
         "s": "Mali-G57 MC2"
+      },
+      {
+        "d": "Adreno__TM__732",
+        "m": "2410CRP4CG",
+        "s": "Adreno (TM) 732"
       }
     ],
     "folders": [
-      "MotoGP_24"
+      "MotoGP_24",
+      "MotoGP24__2_"
     ],
     "name": "MotoGP\u212224"
   },
@@ -38508,7 +38514,7 @@
     "name": "Trails in the Sky 2nd Chapter Demo"
   },
   "50130": {
-    "config_count": 73,
+    "config_count": 75,
     "devices": [
       {
         "d": "MT6781",
@@ -38644,6 +38650,11 @@
         "d": "G57_MC2",
         "m": "Mali",
         "s": "Mali-G57 MC2"
+      },
+      {
+        "d": "Adreno__TM__650",
+        "m": "M2012K11AG",
+        "s": "Adreno (TM) 650"
       }
     ],
     "folders": [
@@ -49266,7 +49277,7 @@
     "name": "PES 2012"
   },
   "name:pes-2013": {
-    "config_count": 3476,
+    "config_count": 3477,
     "devices": [
       {
         "d": "G52_MC2",
