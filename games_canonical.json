@@ -6676,8 +6676,14 @@
     "name": "Run Die Run Again (RDRA)"
   },
   "1419160": {
-    "config_count": 1,
-    "devices": [],
+    "config_count": 2,
+    "devices": [
+      {
+        "d": "Adreno__TM__618",
+        "m": "RMX2170",
+        "s": "Adreno (TM) 618"
+      }
+    ],
     "folders": [
       "Souldiers"
     ],
@@ -42514,7 +42520,7 @@
     "name": "Starship EVO"
   },
   "71340": {
-    "config_count": 4,
+    "config_count": 5,
     "devices": [
       {
         "d": "G52_MC2",
