@@ -8294,7 +8294,7 @@
     "name": "Selaco"
   },
   "1593500": {
-    "config_count": 203,
+    "config_count": 204,
     "devices": [
       {
         "d": "Adreno__TM__750",
@@ -8477,11 +8477,6 @@
         "s": "Adreno (TM) 720"
       },
       {
-        "d": "G720_MC7",
-        "m": "Mali",
-        "s": "Mali-G720 MC7"
-      },
-      {
         "d": "Adreno__TM__810",
         "m": "RMX5051",
         "s": "Adreno (TM) 810"
@@ -8590,6 +8585,11 @@
         "d": "Adreno__TM__725",
         "m": "RMX3701",
         "s": "Adreno (TM) 725"
+      },
+      {
+        "d": "G720_MC7",
+        "m": "Mali",
+        "s": "Mali-G720 MC7"
       },
       {
         "d": "Adreno__TM__840",
@@ -24215,7 +24215,7 @@
     "name": "RC Cars"
   },
   "289650": {
-    "config_count": 25,
+    "config_count": 26,
     "devices": [
       {
         "d": "SM8735",
@@ -26271,7 +26271,7 @@
     "name": "Warhammer 40,000: Boltgun 2"
   },
   "311560": {
-    "config_count": 4,
+    "config_count": 5,
     "devices": [
       {
         "d": "G615_MC6",
@@ -38528,7 +38528,7 @@
     "name": "Trails in the Sky 2nd Chapter Demo"
   },
   "50130": {
-    "config_count": 75,
+    "config_count": 76,
     "devices": [
       {
         "d": "MT6781",
@@ -49291,7 +49291,7 @@
     "name": "PES 2012"
   },
   "name:pes-2013": {
-    "config_count": 3479,
+    "config_count": 3480,
     "devices": [
       {
         "d": "G52_MC2",
