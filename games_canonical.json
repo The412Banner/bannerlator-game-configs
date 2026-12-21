@@ -27114,20 +27114,6 @@
     ],
     "name": "DreamEcho"
   },
-  "3230430": {
-    "config_count": 1,
-    "devices": [
-      {
-        "d": "Adreno__TM__730",
-        "m": "CPH2521",
-        "s": "Adreno (TM) 730"
-      }
-    ],
-    "folders": [
-      "AT"
-    ],
-    "name": "Atomic Heart: The CUBE"
-  },
   "323190": {
     "config_count": 2,
     "devices": [],
@@ -29808,7 +29794,7 @@
     "name": "Arma 2 Free"
   },
   "339034": {
-    "config_count": 38,
+    "config_count": 39,
     "devices": [
       {
         "d": "Adreno__TM__750",
@@ -32256,9 +32242,16 @@
     "name": "Yakuza Kiwami 2"
   },
   "3722330": {
-    "config_count": 1,
-    "devices": [],
+    "config_count": 2,
+    "devices": [
+      {
+        "d": "Adreno__TM__730",
+        "m": "CPH2521",
+        "s": "Adreno (TM) 730"
+      }
+    ],
     "folders": [
+      "AT",
       "SHIFT"
     ],
     "name": "Shift At Midnight"
@@ -52392,7 +52385,7 @@
     "name": "Wwe2K24 X64"
   },
   "name:x-men-origins-wolverine": {
-    "config_count": 6,
+    "config_count": 7,
     "devices": [],
     "folders": [
       "X-Men_Origins_-_Wolverine",
