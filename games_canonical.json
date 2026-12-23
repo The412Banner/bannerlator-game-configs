@@ -3348,7 +3348,7 @@
     "name": "Shaolin vs Wutang 2"
   },
   "1217060": {
-    "config_count": 2,
+    "config_count": 1,
     "devices": [
       {
         "d": "Adreno__TM__825",
@@ -3357,8 +3357,7 @@
       }
     ],
     "folders": [
-      "Gunfire_Reborn",
-      "GUN"
+      "Gunfire_Reborn"
     ],
     "name": "Gunfire Reborn"
   },
@@ -4494,6 +4493,20 @@
       "Titanfall2"
     ],
     "name": "Titanfall\u00ae 2"
+  },
+  "1237980": {
+    "config_count": 1,
+    "devices": [
+      {
+        "d": "Adreno__TM__720",
+        "m": "W00",
+        "s": "Adreno (TM) 720"
+      }
+    ],
+    "folders": [
+      "STAR_WARS_Battlefront"
+    ],
+    "name": "Star Wars Battlefront"
   },
   "1238000": {
     "config_count": 2,
@@ -10431,6 +10444,25 @@
       "Crab_Game"
     ],
     "name": "Crab Game"
+  },
+  "1785910": {
+    "config_count": 4,
+    "devices": [
+      {
+        "d": "Adreno__TM__830",
+        "m": "Odin3",
+        "s": "Adreno (TM) 830"
+      },
+      {
+        "d": "Adreno__TM__735",
+        "m": "24069PC21G",
+        "s": "Adreno (TM) 735"
+      }
+    ],
+    "folders": [
+      "SB"
+    ],
+    "name": "SBK\u212222"
   },
   "1790600": {
     "config_count": 188,
@@ -18430,7 +18462,7 @@
     "name": "War Thunder"
   },
   "236430": {
-    "config_count": 23,
+    "config_count": 24,
     "devices": [
       {
         "d": "G720_MC7",
@@ -18451,11 +18483,6 @@
         "d": "Adreno__TM__740",
         "m": "AYN_Thor",
         "s": "Adreno (TM) 740"
-      },
-      {
-        "d": "Adreno__TM__619",
-        "m": "moto_g45_5G",
-        "s": "Adreno (TM) 619"
       },
       {
         "d": "Adreno__TM__710",
@@ -18486,6 +18513,11 @@
         "d": "G57_MC2",
         "m": "Mali",
         "s": "Mali-G57 MC2"
+      },
+      {
+        "d": "Adreno__TM__619",
+        "m": "moto_g45_5G",
+        "s": "Adreno (TM) 619"
       }
     ],
     "folders": [
@@ -22682,25 +22714,6 @@
       "Karos_Classic"
     ],
     "name": "Karos Classic"
-  },
-  "2723810": {
-    "config_count": 4,
-    "devices": [
-      {
-        "d": "Adreno__TM__830",
-        "m": "Odin3",
-        "s": "Adreno (TM) 830"
-      },
-      {
-        "d": "Adreno__TM__735",
-        "m": "24069PC21G",
-        "s": "Adreno (TM) 735"
-      }
-    ],
-    "folders": [
-      "SB"
-    ],
-    "name": "SBcatfight game"
   },
   "272510": {
     "config_count": 12,
@@ -27278,7 +27291,7 @@
     "name": "DRAGON BALL XENOVERSE"
   },
   "3240220": {
-    "config_count": 2645,
+    "config_count": 2647,
     "devices": [
       {
         "d": "G52_MC2",
@@ -30276,7 +30289,7 @@
     "name": "Quarantine Zone: The Last Check"
   },
   "341960": {
-    "config_count": 21,
+    "config_count": 19,
     "devices": [
       {
         "d": "Adreno__TM__722",
@@ -30312,16 +30325,6 @@
         "d": "Adreno__TM__825",
         "m": "25053PC47G",
         "s": "Adreno (TM) 825"
-      },
-      {
-        "d": "Adreno__TM__740",
-        "m": "F731B",
-        "s": "Adreno (TM) 740"
-      },
-      {
-        "d": "G68_MC4",
-        "m": "Mali",
-        "s": "Mali-G68 MC4"
       }
     ],
     "folders": [
@@ -32419,6 +32422,14 @@
       "Divinity_Original_Sin_Enhanced_Edition"
     ],
     "name": "Divinity: Original Sin - Enhanced Edition"
+  },
+  "3734220": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "GUN"
+    ],
+    "name": "Guns of Eschaton"
   },
   "3734630": {
     "config_count": 1,
@@ -40167,6 +40178,25 @@
       "Tanki_Online"
     ],
     "name": "Tanki Online"
+  },
+  "5634060": {
+    "config_count": 2,
+    "devices": [
+      {
+        "d": "Adreno__TM__740",
+        "m": "F731B",
+        "s": "Adreno (TM) 740"
+      },
+      {
+        "d": "G68_MC4",
+        "m": "Mali",
+        "s": "Mali-G68 MC4"
+      }
+    ],
+    "folders": [
+      "DP"
+    ],
+    "name": "DP-47"
   },
   "5639770": {
     "config_count": 1,
@@ -49354,7 +49384,7 @@
     "name": "PES 2012"
   },
   "name:pes-2013": {
-    "config_count": 3484,
+    "config_count": 3485,
     "devices": [
       {
         "d": "G52_MC2",
@@ -50412,14 +50442,14 @@
         "s": "Mali-G57 MC2"
       },
       {
-        "d": "Adreno__TM__630",
-        "m": "G9650",
-        "s": "Adreno (TM) 630"
-      },
-      {
         "d": "Adreno__TM__710",
         "m": "A366E",
         "s": "Adreno (TM) 710"
+      },
+      {
+        "d": "Adreno__TM__630",
+        "m": "G9650",
+        "s": "Adreno (TM) 630"
       },
       {
         "d": "Adreno__TM__740",
