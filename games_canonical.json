@@ -24018,7 +24018,7 @@
     "name": "METRO 2033 Redux"
   },
   "2868840": {
-    "config_count": 20,
+    "config_count": 21,
     "devices": [
       {
         "d": "Adreno__TM__613",
@@ -24043,6 +24043,11 @@
       {
         "d": "Adreno__TM__650",
         "m": "Retroid_Pocket_5",
+        "s": "Adreno (TM) 650"
+      },
+      {
+        "d": "Adreno__TM__650",
+        "m": "22021211RG",
         "s": "Adreno (TM) 650"
       }
     ],
@@ -38958,7 +38963,7 @@
     "name": "Mimic Party"
   },
   "5067360": {
-    "config_count": 13,
+    "config_count": 14,
     "devices": [
       {
         "d": "Adreno__TM__618",
@@ -38974,6 +38979,11 @@
         "d": "G615_MC6",
         "m": "Mali",
         "s": "Mali-G615 MC6"
+      },
+      {
+        "d": "G57",
+        "m": "Mali",
+        "s": "Mali-G57"
       },
       {
         "d": "Adreno__TM__810",
