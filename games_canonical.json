@@ -6200,6 +6200,20 @@
     ],
     "name": "Prince of Persia: Warrior Within\u2122"
   },
+  "1351000": {
+    "config_count": 1,
+    "devices": [
+      {
+        "d": "G57",
+        "m": "Mali",
+        "s": "Mali-G57"
+      }
+    ],
+    "folders": [
+      "Gangs_of_Sherwood"
+    ],
+    "name": "Gangs of Sherwood"
+  },
   "1351080": {
     "config_count": 1,
     "devices": [],
@@ -13936,7 +13950,7 @@
     "name": "Resident Evil - Operation Raccoon City"
   },
   "209120": {
-    "config_count": 3,
+    "config_count": 4,
     "devices": [
       {
         "d": "Immortalis_MC11",
@@ -13947,6 +13961,11 @@
         "d": "G57_MC2",
         "m": "Mali",
         "s": "Mali-G57 MC2"
+      },
+      {
+        "d": "Adreno__TM__650",
+        "m": "Retroid_Pocket_Flip2",
+        "s": "Adreno (TM) 650"
       }
     ],
     "folders": [
@@ -30308,7 +30327,7 @@
     "name": "Quarantine Zone: The Last Check"
   },
   "341960": {
-    "config_count": 19,
+    "config_count": 20,
     "devices": [
       {
         "d": "Adreno__TM__722",
@@ -30344,6 +30363,11 @@
         "d": "Adreno__TM__825",
         "m": "25053PC47G",
         "s": "Adreno (TM) 825"
+      },
+      {
+        "d": "G615_MC2",
+        "m": "Mali",
+        "s": "Mali-G615 MC2"
       }
     ],
     "folders": [
@@ -48334,6 +48358,14 @@
       "Ikenai_Kozukuri"
     ],
     "name": "Ikenai Kozukuri"
+  },
+  "name:installshield": {
+    "config_count": 2,
+    "devices": [],
+    "folders": [
+      "InstallShield"
+    ],
+    "name": "Installshield"
   },
   "name:internet-download-manager-idm": {
     "config_count": 1,
