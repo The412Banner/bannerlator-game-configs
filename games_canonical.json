@@ -25786,7 +25786,7 @@
     "name": "Portrait of a Torn"
   },
   "3059520": {
-    "config_count": 25,
+    "config_count": 26,
     "devices": [
       {
         "d": "G57_MC2",
@@ -25842,6 +25842,11 @@
         "d": "Adreno__TM__650",
         "m": "G780G",
         "s": "Adreno (TM) 650"
+      },
+      {
+        "d": "Adreno__TM__830",
+        "m": "S931B",
+        "s": "Adreno (TM) 830"
       },
       {
         "d": "Adreno__TM__610",
@@ -39226,6 +39231,20 @@
       "Just_Cause_4_Reloaded"
     ],
     "name": "Just Cause 4 Reloaded"
+  },
+  "5181520": {
+    "config_count": 1,
+    "devices": [
+      {
+        "d": "Maleoon_910",
+        "m": "LX9",
+        "s": "Maleoon 910"
+      }
+    ],
+    "folders": [
+      "Mycelarium"
+    ],
+    "name": "Mycelarium"
   },
   "518790": {
     "config_count": 1,

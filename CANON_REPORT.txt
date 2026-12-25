@@ -1,10 +1,10 @@
-raw folders: 3144   total configs: 18945
+raw folders: 3144   total configs: 18947
 non-game (filtered out): 177
-MERGED canonical games (have appid): 2576
+MERGED canonical games (have appid): 2577
   folders collapsed by merge: 887
 still-unresolved real games (no appid): 783
-GAME-COUNT RATE: 2576/3359 = 77%  (vs 67% raw baseline)
-CONFIG-COVERAGE (matters for matching): 19785/21221 = 93%
+GAME-COUNT RATE: 2577/3360 = 77%  (vs 67% raw baseline)
+CONFIG-COVERAGE (matters for matching): 19787/21224 = 93%
 top-merged examples:
   appid 1665460: 23 folders, 121 configs, 28 devices  ['PES', 'PES_13', 'PES_2013']
   appid 3240220: 18 folders, 2649 configs, 306 devices  ['GRAND_THEFT_AUTO_V', 'GTA_V', 'Grand_Theft_Auto_V']
