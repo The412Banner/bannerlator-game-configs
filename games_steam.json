@@ -3066,7 +3066,6 @@
   },
   "Dungeon_Siege_II": {
     "appid": 39200,
-    "cover": "https://cdn.akamai.steamstatic.com/steam/apps/39200/header.jpg",
     "method": "naive",
     "steam_name": "Dungeon Siege II"
   },
@@ -14482,6 +14481,10 @@
     "method": "unresolved"
   },
   "sonic-exe-one-last-round-tails-demo": {
+    "appid": null,
+    "method": "unresolved"
+  },
+  "sonic-exe-one-more-time": {
     "appid": null,
     "method": "unresolved"
   },
