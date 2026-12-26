@@ -49003,10 +49003,17 @@
     "name": "Need For Speed Black Edition"
   },
   "name:need-for-speed-carbon": {
-    "config_count": 1,
-    "devices": [],
+    "config_count": 2,
+    "devices": [
+      {
+        "d": "G57_MC2",
+        "m": "Mali",
+        "s": "Mali-G57 MC2"
+      }
+    ],
     "folders": [
-      "Need_For_Speed_Carbon"
+      "Need_For_Speed_Carbon",
+      "Need_for_Speed_Carbon"
     ],
     "name": "Need For Speed Carbon"
   },
