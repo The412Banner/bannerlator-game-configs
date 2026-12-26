@@ -4328,25 +4328,6 @@
     ],
     "name": "Atri -My Dear Moments-"
   },
-  "1230273": {
-    "config_count": 4,
-    "devices": [
-      {
-        "d": "Adreno__TM__830",
-        "m": "Odin3",
-        "s": "Adreno (TM) 830"
-      },
-      {
-        "d": "Adreno__TM__735",
-        "m": "24069PC21G",
-        "s": "Adreno (TM) 735"
-      }
-    ],
-    "folders": [
-      "SB"
-    ],
-    "name": "Train Simulator: SBB RABe 523 EMU Add-On"
-  },
   "1230530": {
     "config_count": 10,
     "devices": [
@@ -5175,7 +5156,7 @@
     "name": "Need for Speed\u2122"
   },
   "1262560": {
-    "config_count": 74,
+    "config_count": 76,
     "devices": [
       {
         "d": "G57_MC2",
@@ -5319,6 +5300,7 @@
       "Need_for_Speed_-_Most_Wanted",
       "Need_for_Speed_Most_Wanted_2005",
       "Need_for_Speed__Most_Wanted_2005",
+      "Need_for_Speed__Most_Wanted__2005_",
       "Need_for_Speed__Most_wanted__2012_",
       "need_for_speed_most_wa",
       "need_for_speed_most_wanted_2005"
@@ -16120,7 +16102,7 @@
     "name": "Total Chaos"
   },
   "221040": {
-    "config_count": 90,
+    "config_count": 92,
     "devices": [
       {
         "d": "G720_MC7",
@@ -16256,6 +16238,11 @@
         "d": "Adreno__TM__619",
         "m": "2201116SG",
         "s": "Adreno (TM) 619"
+      },
+      {
+        "d": "Adreno__TM__610",
+        "m": "vivo_1920",
+        "s": "Adreno (TM) 610"
       },
       {
         "d": "Adreno__TM__650",
@@ -22751,6 +22738,25 @@
     ],
     "name": "Karos Classic"
   },
+  "2723810": {
+    "config_count": 4,
+    "devices": [
+      {
+        "d": "Adreno__TM__830",
+        "m": "Odin3",
+        "s": "Adreno (TM) 830"
+      },
+      {
+        "d": "Adreno__TM__735",
+        "m": "24069PC21G",
+        "s": "Adreno (TM) 735"
+      }
+    ],
+    "folders": [
+      "SB"
+    ],
+    "name": "SBcatfight game"
+  },
   "272510": {
     "config_count": 12,
     "devices": [
@@ -27370,7 +27376,7 @@
     "name": "DRAGON BALL XENOVERSE"
   },
   "3240220": {
-    "config_count": 2649,
+    "config_count": 2650,
     "devices": [
       {
         "d": "G52_MC2",
@@ -28781,6 +28787,11 @@
         "d": "Adreno__TM__810",
         "m": "NX1",
         "s": "Adreno (TM) 810"
+      },
+      {
+        "d": "Adreno__TM__660",
+        "m": "Infinix_X1301",
+        "s": "Adreno (TM) 660"
       },
       {
         "d": "Adreno__TM__830",
@@ -31644,6 +31655,25 @@
     ],
     "name": "Ash & Adam's Existential Treads"
   },
+  "3581230": {
+    "config_count": 4,
+    "devices": [
+      {
+        "d": "256",
+        "m": "8",
+        "s": "PowerVR B-Series BXM-8-256"
+      },
+      {
+        "d": "G57_MC2",
+        "m": "Mali",
+        "s": "Mali-G57 MC2"
+      }
+    ],
+    "folders": [
+      "Game"
+    ],
+    "name": "Cozy Game Restoration"
+  },
   "3587610": {
     "config_count": 2,
     "devices": [],
@@ -33627,25 +33657,6 @@
     ],
     "name": "Darksiders II Deathinitive Edition"
   },
-  "3886550": {
-    "config_count": 4,
-    "devices": [
-      {
-        "d": "256",
-        "m": "8",
-        "s": "PowerVR B-Series BXM-8-256"
-      },
-      {
-        "d": "G57_MC2",
-        "m": "Mali",
-        "s": "Mali-G57 MC2"
-      }
-    ],
-    "folders": [
-      "Game"
-    ],
-    "name": "Twin Peaks: The Game"
-  },
   "388790": {
     "config_count": 1,
     "devices": [
@@ -33847,7 +33858,7 @@
     "name": "Dementium: The Ward"
   },
   "391220": {
-    "config_count": 251,
+    "config_count": 255,
     "devices": [
       {
         "d": "Adreno__TM__650",
@@ -33983,6 +33994,11 @@
         "d": "ANGLE___Samsung_Xclipse_940__on_Vulkan_1_3_304_",
         "m": "S921B",
         "s": "ANGLE ((Samsung Xclipse 940) on Vulkan 1.3.304)"
+      },
+      {
+        "d": "Adreno__TM__610",
+        "m": "vivo_1920",
+        "s": "Adreno (TM) 610"
       },
       {
         "d": "QCS8550",
@@ -49518,7 +49534,7 @@
     "name": "PES 2012"
   },
   "name:pes-2013": {
-    "config_count": 3488,
+    "config_count": 3490,
     "devices": [
       {
         "d": "G52_MC2",
@@ -50341,11 +50357,6 @@
         "s": "Adreno (TM) 830"
       },
       {
-        "d": "Adreno__TM__610",
-        "m": "23129RA5FL",
-        "s": "Adreno (TM) 610"
-      },
-      {
         "d": "Adreno__TM__732",
         "m": "25099RP08G",
         "s": "Adreno (TM) 732"
@@ -50589,6 +50600,11 @@
         "d": "Adreno__TM__644",
         "m": "motorola_edge_50",
         "s": "Adreno (TM) 644"
+      },
+      {
+        "d": "Adreno__TM__610",
+        "m": "23129RA5FL",
+        "s": "Adreno (TM) 610"
       },
       {
         "d": "Adreno__TM__740",
