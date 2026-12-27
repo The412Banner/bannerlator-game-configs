@@ -13053,6 +13053,12 @@
     "method": "naive",
     "steam_name": "Yu-Gi-Oh! Legacy of the Duelist"
   },
+  "Yusyachan": {
+    "appid": 4056370,
+    "cover": "https://cdn.akamai.steamstatic.com/steam/apps/4056370/header.jpg",
+    "method": "naive",
+    "steam_name": "Magical Girl Yusya-chan and the Labyrinth of Lust"
+  },
   "ZAT": {
     "appid": 4122990,
     "method": "naive",
@@ -13763,6 +13769,10 @@
     "method": "alias"
   },
   "gta3patch": {
+    "appid": null,
+    "method": "unresolved"
+  },
+  "gta7-vc": {
     "appid": null,
     "method": "unresolved"
   },

@@ -3369,7 +3369,7 @@
     "name": "Shaolin vs Wutang 2"
   },
   "1217060": {
-    "config_count": 1,
+    "config_count": 2,
     "devices": [
       {
         "d": "Adreno__TM__825",
@@ -3378,7 +3378,8 @@
       }
     ],
     "folders": [
-      "Gunfire_Reborn"
+      "Gunfire_Reborn",
+      "GUN"
     ],
     "name": "Gunfire Reborn"
   },
@@ -23593,7 +23594,7 @@
     "name": "Nunholy"
   },
   "2856190": {
-    "config_count": 134,
+    "config_count": 135,
     "devices": [
       {
         "d": "ANGLE___Samsung_Xclipse_940__on_Vulkan_1_3_279_",
@@ -23774,6 +23775,11 @@
         "d": "G57_MC2",
         "m": "Mali",
         "s": "Mali-G57 MC2"
+      },
+      {
+        "d": "G610_MC3",
+        "m": "Mali",
+        "s": "Mali-G610 MC3"
       }
     ],
     "folders": [
@@ -27318,20 +27324,6 @@
       "DreamEcho___________________________________________________"
     ],
     "name": "DreamEcho"
-  },
-  "3230430": {
-    "config_count": 1,
-    "devices": [
-      {
-        "d": "Adreno__TM__730",
-        "m": "CPH2521",
-        "s": "Adreno (TM) 730"
-      }
-    ],
-    "folders": [
-      "AT"
-    ],
-    "name": "Atomic Heart: The CUBE"
   },
   "323190": {
     "config_count": 2,
@@ -32484,9 +32476,16 @@
     "name": "Yakuza Kiwami 2"
   },
   "3722330": {
-    "config_count": 1,
-    "devices": [],
+    "config_count": 2,
+    "devices": [
+      {
+        "d": "Adreno__TM__730",
+        "m": "CPH2521",
+        "s": "Adreno (TM) 730"
+      }
+    ],
     "folders": [
+      "AT",
       "SHIFT"
     ],
     "name": "Shift At Midnight"
@@ -32528,14 +32527,6 @@
       "Divinity_Original_Sin_Enhanced_Edition"
     ],
     "name": "Divinity: Original Sin - Enhanced Edition"
-  },
-  "3734220": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "GUN"
-    ],
-    "name": "Guns of Eschaton"
   },
   "3734630": {
     "config_count": 1,
@@ -34941,6 +34932,20 @@
       "Shift_At_Midnight_Demo"
     ],
     "name": "Shift At Midnight Multiplayer Demo"
+  },
+  "4056370": {
+    "config_count": 1,
+    "devices": [
+      {
+        "d": "Adreno__TM__825",
+        "m": "A024",
+        "s": "Adreno (TM) 825"
+      }
+    ],
+    "folders": [
+      "Yusyachan"
+    ],
+    "name": "Magical Girl Yusya-chan and the Labyrinth of Lust"
   },
   "405820": {
     "config_count": 1,
@@ -39026,7 +39031,7 @@
     "name": "Mimic Party"
   },
   "5067360": {
-    "config_count": 14,
+    "config_count": 12,
     "devices": [
       {
         "d": "Adreno__TM__618",
@@ -39047,11 +39052,6 @@
         "d": "G57",
         "m": "Mali",
         "s": "Mali-G57"
-      },
-      {
-        "d": "Adreno__TM__810",
-        "m": "V2502",
-        "s": "Adreno (TM) 810"
       }
     ],
     "folders": [
@@ -40885,6 +40885,14 @@
       "Counter_Strike_1_6__________________________________________"
     ],
     "name": "Fantasy Grounds - CS1 After Winter's Dark: Aihrde Setting (Castles & Crusades)"
+  },
+  "5932740": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "Taffy_Tales_Redux_Season_1"
+    ],
+    "name": "Taffy Tales Redux: Season 3"
   },
   "593280": {
     "config_count": 1,
@@ -45400,6 +45408,20 @@
     ],
     "name": "LEGO\u00ae Star Wars\u2122: The Skywalker Saga"
   },
+  "920490": {
+    "config_count": 2,
+    "devices": [
+      {
+        "d": "Adreno__TM__810",
+        "m": "V2502",
+        "s": "Adreno (TM) 810"
+      }
+    ],
+    "folders": [
+      "Driver"
+    ],
+    "name": "Driver Booster for Steam"
+  },
   "921570": {
     "config_count": 10,
     "devices": [
@@ -49557,7 +49579,7 @@
     "name": "PES 2012"
   },
   "name:pes-2013": {
-    "config_count": 3490,
+    "config_count": 3493,
     "devices": [
       {
         "d": "G52_MC2",
@@ -50628,6 +50650,16 @@
         "d": "Adreno__TM__610",
         "m": "23129RA5FL",
         "s": "Adreno (TM) 610"
+      },
+      {
+        "d": "Adreno__TM__610",
+        "m": "CPH2711",
+        "s": "Adreno (TM) 610"
+      },
+      {
+        "d": "Adreno__TM__642L",
+        "m": "A736B",
+        "s": "Adreno (TM) 642L"
       },
       {
         "d": "Adreno__TM__740",
@@ -52316,14 +52348,6 @@
     ],
     "name": "T6Mp Multiplayer Offline"
   },
-  "name:taffy-tales-redux-season-1": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "Taffy_Tales_Redux_Season_1"
-    ],
-    "name": "Taffy Tales Redux Season 1"
-  },
   "name:tainted-grail-the-fall-of-avalon-p2p": {
     "config_count": 1,
     "devices": [],
@@ -52399,6 +52423,14 @@
       "The_Long_Drive_02d"
     ],
     "name": "The Long Drive 02D"
+  },
+  "name:the-lord-of-the-rings-the-return-of-the-king": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "The_Lord_of_the_Rings_The_Return_of_the_King"
+    ],
+    "name": "The Lord Of The Rings The Return Of The King"
   },
   "name:the-lust-voyage": {
     "config_count": 1,
