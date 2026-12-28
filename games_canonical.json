@@ -14,6 +14,20 @@
     ],
     "name": "Counter-Strike"
   },
+  "1002300": {
+    "config_count": 1,
+    "devices": [
+      {
+        "d": "Adreno__TM__840",
+        "m": "NX809J",
+        "s": "Adreno (TM) 840"
+      }
+    ],
+    "folders": [
+      "Fear___Hunger"
+    ],
+    "name": "Fear & Hunger"
+  },
   "1004640": {
     "config_count": 3,
     "devices": [
@@ -888,7 +902,7 @@
     "name": "Survivalist: Invisible Strain"
   },
   "1055540": {
-    "config_count": 2,
+    "config_count": 3,
     "devices": [
       {
         "d": "Adreno__TM__750",
@@ -15332,20 +15346,6 @@
     ],
     "name": "Each Other"
   },
-  "2171440": {
-    "config_count": 1,
-    "devices": [
-      {
-        "d": "Adreno__TM__840",
-        "m": "NX809J",
-        "s": "Adreno (TM) 840"
-      }
-    ],
-    "folders": [
-      "Fear___Hunger"
-    ],
-    "name": "Fear & Hunger 2: Termina"
-  },
   "2172910": {
     "config_count": 1,
     "devices": [
@@ -17136,7 +17136,7 @@
     "name": "Warhammer 40,000: Dawn of War IV"
   },
   "227300": {
-    "config_count": 381,
+    "config_count": 382,
     "devices": [
       {
         "d": "PowerVR_Rogue_GE8320",
@@ -27433,7 +27433,7 @@
     "name": "DRAGON BALL XENOVERSE"
   },
   "3240220": {
-    "config_count": 2652,
+    "config_count": 2654,
     "devices": [
       {
         "d": "G52_MC2",
@@ -28841,11 +28841,6 @@
         "s": "Adreno (TM) 720"
       },
       {
-        "d": "Adreno__TM__810",
-        "m": "NX1",
-        "s": "Adreno (TM) 810"
-      },
-      {
         "d": "Adreno__TM__660",
         "m": "Infinix_X1301",
         "s": "Adreno (TM) 660"
@@ -28854,6 +28849,11 @@
         "d": "Adreno__TM__618",
         "m": "P619",
         "s": "Adreno (TM) 618"
+      },
+      {
+        "d": "Adreno__TM__810",
+        "m": "NX1",
+        "s": "Adreno (TM) 810"
       },
       {
         "d": "Adreno__TM__830",
@@ -37211,7 +37211,7 @@
     "name": "Zenonia 1"
   },
   "454650": {
-    "config_count": 8,
+    "config_count": 9,
     "devices": [
       {
         "d": "G57_MC2",
@@ -37240,7 +37240,8 @@
       }
     ],
     "folders": [
-      "DRAGON_BALL_XENOVERSE_2"
+      "DRAGON_BALL_XENOVERSE_2",
+      "DragonBall_XenoVerse"
     ],
     "name": "DRAGON BALL XENOVERSE 2"
   },
@@ -40954,14 +40955,6 @@
       "Counter_Strike_1_6__________________________________________"
     ],
     "name": "Fantasy Grounds - CS1 After Winter's Dark: Aihrde Setting (Castles & Crusades)"
-  },
-  "59191": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "DragonBall_XenoVerse"
-    ],
-    "name": "DRAGONBALL XENOVERSE Bundle Edition"
   },
   "5932740": {
     "config_count": 1,
@@ -49643,7 +49636,7 @@
     "name": "PES 2012"
   },
   "name:pes-2013": {
-    "config_count": 3496,
+    "config_count": 3498,
     "devices": [
       {
         "d": "G52_MC2",
@@ -50686,11 +50679,6 @@
         "s": "Adreno (TM) 710"
       },
       {
-        "d": "Adreno__TM__810",
-        "m": "NX1",
-        "s": "Adreno (TM) 810"
-      },
-      {
         "d": "Adreno__TM__710",
         "m": "A366E",
         "s": "Adreno (TM) 710"
@@ -50724,6 +50712,11 @@
         "d": "G57_MC2",
         "m": "Mali",
         "s": "Mali-G57 MC2"
+      },
+      {
+        "d": "Adreno__TM__810",
+        "m": "NX1",
+        "s": "Adreno (TM) 810"
       },
       {
         "d": "Adreno__TM__740",
