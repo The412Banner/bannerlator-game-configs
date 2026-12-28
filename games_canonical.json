@@ -10773,8 +10773,8 @@
     "config_count": 2,
     "devices": [],
     "folders": [
-      "vampire_Survivor",
-      "Vampire_Survivors"
+      "Vampire_Survivors",
+      "vampire_Survivor"
     ],
     "name": "Vampire Survivors"
   },
@@ -11026,7 +11026,7 @@
     "name": "Harvestella"
   },
   "1817070": {
-    "config_count": 31,
+    "config_count": 32,
     "devices": [
       {
         "d": "Adreno__TM__840",
@@ -11117,6 +11117,11 @@
         "d": "Adreno__TM__740",
         "m": "X910",
         "s": "Adreno (TM) 740"
+      },
+      {
+        "d": "Adreno__TM__830",
+        "m": "NX9",
+        "s": "Adreno (TM) 830"
       }
     ],
     "folders": [
@@ -49627,7 +49632,7 @@
     "name": "PES 2012"
   },
   "name:pes-2013": {
-    "config_count": 3494,
+    "config_count": 3495,
     "devices": [
       {
         "d": "G52_MC2",
@@ -50675,11 +50680,6 @@
         "s": "Adreno (TM) 810"
       },
       {
-        "d": "G57_MC2",
-        "m": "Mali",
-        "s": "Mali-G57 MC2"
-      },
-      {
         "d": "Adreno__TM__710",
         "m": "A366E",
         "s": "Adreno (TM) 710"
@@ -50708,6 +50708,11 @@
         "d": "Adreno__TM__642L",
         "m": "A736B",
         "s": "Adreno (TM) 642L"
+      },
+      {
+        "d": "G57_MC2",
+        "m": "Mali",
+        "s": "Mali-G57 MC2"
       },
       {
         "d": "Adreno__TM__740",
