@@ -14,20 +14,6 @@
     ],
     "name": "Counter-Strike"
   },
-  "1002300": {
-    "config_count": 1,
-    "devices": [
-      {
-        "d": "Adreno__TM__840",
-        "m": "NX809J",
-        "s": "Adreno (TM) 840"
-      }
-    ],
-    "folders": [
-      "Fear___Hunger"
-    ],
-    "name": "Fear & Hunger"
-  },
   "1004640": {
     "config_count": 3,
     "devices": [
@@ -214,7 +200,7 @@
     "name": "The Long Drive"
   },
   "10180": {
-    "config_count": 54,
+    "config_count": 55,
     "devices": [
       {
         "d": "Adreno__TM__710",
@@ -345,6 +331,11 @@
         "d": "Adreno__TM__810",
         "m": "RMX5051",
         "s": "Adreno (TM) 810"
+      },
+      {
+        "d": "PowerVR_Rogue_GE8320",
+        "m": "CPH2015",
+        "s": "PowerVR Rogue GE8320"
       }
     ],
     "folders": [
@@ -10487,25 +10478,6 @@
     ],
     "name": "Crab Game"
   },
-  "1785910": {
-    "config_count": 4,
-    "devices": [
-      {
-        "d": "Adreno__TM__830",
-        "m": "Odin3",
-        "s": "Adreno (TM) 830"
-      },
-      {
-        "d": "Adreno__TM__735",
-        "m": "24069PC21G",
-        "s": "Adreno (TM) 735"
-      }
-    ],
-    "folders": [
-      "SB"
-    ],
-    "name": "SBK\u212222"
-  },
   "1790600": {
     "config_count": 188,
     "devices": [
@@ -11151,7 +11123,7 @@
     "name": "Marvel\u2019s Spider-Man Remastered"
   },
   "1817190": {
-    "config_count": 33,
+    "config_count": 34,
     "devices": [
       {
         "d": "Adreno__TM__825",
@@ -15359,6 +15331,20 @@
       "Each_Other"
     ],
     "name": "Each Other"
+  },
+  "2171440": {
+    "config_count": 1,
+    "devices": [
+      {
+        "d": "Adreno__TM__840",
+        "m": "NX809J",
+        "s": "Adreno (TM) 840"
+      }
+    ],
+    "folders": [
+      "Fear___Hunger"
+    ],
+    "name": "Fear & Hunger 2: Termina"
   },
   "2172910": {
     "config_count": 1,
@@ -22803,6 +22789,25 @@
       "Karos_Classic"
     ],
     "name": "Karos Classic"
+  },
+  "2723810": {
+    "config_count": 4,
+    "devices": [
+      {
+        "d": "Adreno__TM__830",
+        "m": "Odin3",
+        "s": "Adreno (TM) 830"
+      },
+      {
+        "d": "Adreno__TM__735",
+        "m": "24069PC21G",
+        "s": "Adreno (TM) 735"
+      }
+    ],
+    "folders": [
+      "SB"
+    ],
+    "name": "SBcatfight game"
   },
   "272510": {
     "config_count": 12,
@@ -33898,7 +33903,7 @@
     "name": "Dementium: The Ward"
   },
   "391220": {
-    "config_count": 257,
+    "config_count": 258,
     "devices": [
       {
         "d": "Adreno__TM__650",
@@ -37206,7 +37211,7 @@
     "name": "Zenonia 1"
   },
   "454650": {
-    "config_count": 9,
+    "config_count": 8,
     "devices": [
       {
         "d": "G57_MC2",
@@ -37235,8 +37240,7 @@
       }
     ],
     "folders": [
-      "DRAGON_BALL_XENOVERSE_2",
-      "DragonBall_XenoVerse"
+      "DRAGON_BALL_XENOVERSE_2"
     ],
     "name": "DRAGON BALL XENOVERSE 2"
   },
@@ -40950,6 +40954,14 @@
       "Counter_Strike_1_6__________________________________________"
     ],
     "name": "Fantasy Grounds - CS1 After Winter's Dark: Aihrde Setting (Castles & Crusades)"
+  },
+  "59191": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "DragonBall_XenoVerse"
+    ],
+    "name": "DRAGONBALL XENOVERSE Bundle Edition"
   },
   "5932740": {
     "config_count": 1,
@@ -49631,7 +49643,7 @@
     "name": "PES 2012"
   },
   "name:pes-2013": {
-    "config_count": 3495,
+    "config_count": 3496,
     "devices": [
       {
         "d": "G52_MC2",
