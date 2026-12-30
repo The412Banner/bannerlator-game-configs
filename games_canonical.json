@@ -926,7 +926,7 @@
     "name": "Terraria"
   },
   "1057090": {
-    "config_count": 11,
+    "config_count": 10,
     "devices": [
       {
         "d": "Adreno__TM__610",
@@ -967,16 +967,10 @@
         "d": "Adreno__TM__740",
         "m": "2211133C",
         "s": "Adreno (TM) 740"
-      },
-      {
-        "d": "Adreno__TM__740",
-        "m": "S928B",
-        "s": "Adreno (TM) 740"
       }
     ],
     "folders": [
       "Ori_and_the_Will_of_the_Wisps",
-      "Ori",
       "Ori_and_the_will_of_the_wisps"
     ],
     "name": "Ori and the Will of the Wisps"
@@ -2674,7 +2668,7 @@
     "name": "FINAL FANTASY"
   },
   "1174180": {
-    "config_count": 90,
+    "config_count": 91,
     "devices": [
       {
         "d": "SM8750P",
@@ -2847,6 +2841,11 @@
         "s": "Adreno (TM) 750"
       },
       {
+        "d": "Adreno__TM__735",
+        "m": "24069PC21I",
+        "s": "Adreno (TM) 735"
+      },
+      {
         "d": "Adreno__TM__650",
         "m": "G780G",
         "s": "Adreno (TM) 650"
@@ -2933,7 +2932,7 @@
     "name": "I.G.I. Origins"
   },
   "1187": {
-    "config_count": 5,
+    "config_count": 2,
     "devices": [
       {
         "d": "G77_MC9",
@@ -2942,8 +2941,7 @@
       }
     ],
     "folders": [
-      "ACC",
-      "Assassin_s_Creed_Rogue"
+      "ACC"
     ],
     "name": "Acc"
   },
@@ -15137,7 +15135,7 @@
     "name": "Bionic Commando: Rearmed"
   },
   "21690": {
-    "config_count": 147,
+    "config_count": 148,
     "devices": [
       {
         "d": "Adreno__TM__642L",
@@ -16505,7 +16503,7 @@
     "name": "THE KING OF FIGHTERS 2002 UNLIMITED MATCH"
   },
   "222480": {
-    "config_count": 22,
+    "config_count": 21,
     "devices": [
       {
         "d": "24040RN64Y",
@@ -16545,8 +16543,7 @@
     ],
     "folders": [
       "Resident_Evil_Revelations",
-      "rerev",
-      "resident_revelations"
+      "rerev"
     ],
     "name": "Resident Evil Revelations"
   },
@@ -22713,9 +22710,51 @@
     "name": "Resonance: A Plague Tale Legacy"
   },
   "271590": {
-    "config_count": 3,
-    "devices": [],
+    "config_count": 25,
+    "devices": [
+      {
+        "d": "Adreno__TM__610",
+        "m": "A235F",
+        "s": "Adreno (TM) 610"
+      },
+      {
+        "d": "Adreno__TM__730",
+        "m": "23013PC75G",
+        "s": "Adreno (TM) 730"
+      },
+      {
+        "d": "Adreno__TM__825",
+        "m": "25053PC47G",
+        "s": "Adreno (TM) 825"
+      },
+      {
+        "d": "Adreno__TM__640",
+        "m": "N970U1",
+        "s": "Adreno (TM) 640"
+      },
+      {
+        "d": "Adreno__TM__618",
+        "m": "Redmi_Note_9_Pro",
+        "s": "Adreno (TM) 618"
+      },
+      {
+        "d": "G615_MC2",
+        "m": "Mali",
+        "s": "Mali-G615 MC2"
+      },
+      {
+        "d": "Adreno__TM__840",
+        "m": "2509FPN0BC",
+        "s": "Adreno (TM) 840"
+      },
+      {
+        "d": "Adreno__TM__735",
+        "m": "24069PC21G",
+        "s": "Adreno (TM) 735"
+      }
+    ],
     "folders": [
+      "Grand_Theft_Auto_V",
       "gta_data"
     ],
     "name": "GTA Data"
@@ -24107,7 +24146,7 @@
     "name": "Decktamer Demo"
   },
   "287290": {
-    "config_count": 31,
+    "config_count": 32,
     "devices": [
       {
         "d": "G615_MC2",
@@ -24147,7 +24186,8 @@
     ],
     "folders": [
       "Resident_Evil_Revelations_2",
-      "rerev2"
+      "rerev2",
+      "resident_revelations"
     ],
     "name": "Resident Evil Revelations 2"
   },
@@ -25796,7 +25836,7 @@
     "name": "Portrait of a Torn"
   },
   "3059520": {
-    "config_count": 26,
+    "config_count": 27,
     "devices": [
       {
         "d": "G57_MC2",
@@ -25859,6 +25899,11 @@
         "s": "Adreno (TM) 830"
       },
       {
+        "d": "G57",
+        "m": "Mali",
+        "s": "Mali-G57"
+      },
+      {
         "d": "Adreno__TM__610",
         "m": "23129RA5FL",
         "s": "Adreno (TM) 610"
@@ -25869,7 +25914,8 @@
       "F1_2012",
       "F1_2013",
       "F1_2014",
-      "F1_2015"
+      "F1_2015",
+      "F1"
     ],
     "name": "F1\u00ae 25"
   },
@@ -26417,7 +26463,7 @@
     "name": "Warhammer 40,000: Boltgun 2"
   },
   "311560": {
-    "config_count": 2,
+    "config_count": 5,
     "devices": [
       {
         "d": "G615_MC6",
@@ -26426,6 +26472,7 @@
       }
     ],
     "folders": [
+      "Assassin_s_Creed_Rogue",
       "Assassins_Creed_Rogue"
     ],
     "name": "Assassins Creed Rogue"
@@ -26524,14 +26571,6 @@
       "FINAL_FANTASY_XIV_Online_Free_Trial"
     ],
     "name": "FINAL FANTASY XIV Online Free Trial"
-  },
-  "3120600": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "RoomGirl"
-    ],
-    "name": "VR Harem Life ~ Your Room Became a Hang-Out for Girls!? ~"
   },
   "3121490": {
     "config_count": 1,
@@ -27398,7 +27437,7 @@
     "name": "DRAGON BALL XENOVERSE"
   },
   "3240220": {
-    "config_count": 2676,
+    "config_count": 2658,
     "devices": [
       {
         "d": "G52_MC2",
@@ -28899,21 +28938,6 @@
         "d": "Adreno__TM__630",
         "m": "IN2020",
         "s": "Adreno (TM) 630"
-      },
-      {
-        "d": "Adreno__TM__640",
-        "m": "N970U1",
-        "s": "Adreno (TM) 640"
-      },
-      {
-        "d": "Adreno__TM__618",
-        "m": "Redmi_Note_9_Pro",
-        "s": "Adreno (TM) 618"
-      },
-      {
-        "d": "Adreno__TM__840",
-        "m": "2509FPN0BC",
-        "s": "Adreno (TM) 840"
       },
       {
         "d": "256",
@@ -30421,7 +30445,7 @@
     "name": "Quarantine Zone: The Last Check"
   },
   "341960": {
-    "config_count": 20,
+    "config_count": 22,
     "devices": [
       {
         "d": "Adreno__TM__722",
@@ -30462,6 +30486,16 @@
         "d": "G615_MC2",
         "m": "Mali",
         "s": "Mali-G615 MC2"
+      },
+      {
+        "d": "Adreno__TM__740",
+        "m": "F731B",
+        "s": "Adreno (TM) 740"
+      },
+      {
+        "d": "G68_MC4",
+        "m": "Mali",
+        "s": "Mali-G68 MC4"
       }
     ],
     "folders": [
@@ -32253,7 +32287,7 @@
     "name": "TBH: Task Bar Hero"
   },
   "3679080": {
-    "config_count": 13,
+    "config_count": 14,
     "devices": [
       {
         "d": "G68_MC4",
@@ -32274,11 +32308,22 @@
         "d": "G57_MC2",
         "m": "Mali",
         "s": "Mali-G57 MC2"
+      },
+      {
+        "d": "Adreno__TM__740",
+        "m": "2211133C",
+        "s": "Adreno (TM) 740"
+      },
+      {
+        "d": "Adreno__TM__740",
+        "m": "S928B",
+        "s": "Adreno (TM) 740"
       }
     ],
     "folders": [
       "The_Seven_Deadly_Sins__Origin",
-      "oriDE"
+      "oriDE",
+      "Ori"
     ],
     "name": "The Seven Deadly Sins: Origin"
   },
@@ -33466,6 +33511,14 @@
     ],
     "name": "Nba 2K17"
   },
+  "3858850": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "Hydra"
+    ],
+    "name": "Hydra Heli"
+  },
   "3859430": {
     "config_count": 1,
     "devices": [
@@ -34347,7 +34400,7 @@
     "name": "MDS: Metro dispatcher simulator"
   },
   "391720": {
-    "config_count": 59,
+    "config_count": 60,
     "devices": [
       {
         "d": "Adreno__TM__650",
@@ -34420,14 +34473,14 @@
         "s": "Mali-G57"
       },
       {
-        "d": "G57_MC2",
-        "m": "Mali",
-        "s": "Mali-G57 MC2"
-      },
-      {
         "d": "G52_MC2",
         "m": "Mali",
         "s": "Mali-G52 MC2"
+      },
+      {
+        "d": "G57_MC2",
+        "m": "Mali",
+        "s": "Mali-G57 MC2"
       }
     ],
     "folders": [
@@ -36013,14 +36066,6 @@
     ],
     "name": "Deadlight: Director's Cut"
   },
-  "4241690": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "Hydra"
-    ],
-    "name": "Hydra Heli 2"
-  },
   "424280": {
     "config_count": 1,
     "devices": [
@@ -36074,6 +36119,14 @@
       "Little_Nightmares_Enhanced_Edition"
     ],
     "name": "Little Nightmares"
+  },
+  "4250010": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "RoomGirl"
+    ],
+    "name": "My Roommate is a cute Ghost Girl!?"
   },
   "425220": {
     "config_count": 1,
@@ -38784,7 +38837,7 @@
     "name": "Trails in the Sky 2nd Chapter Demo"
   },
   "50130": {
-    "config_count": 78,
+    "config_count": 79,
     "devices": [
       {
         "d": "MT6781",
@@ -38907,11 +38960,6 @@
         "s": "Adreno (TM) 825"
       },
       {
-        "d": "G57_MC2",
-        "m": "Mali",
-        "s": "Mali-G57 MC2"
-      },
-      {
         "d": "Adreno__TM__650",
         "m": "M2012K11AG",
         "s": "Adreno (TM) 650"
@@ -38925,6 +38973,11 @@
         "d": "G57",
         "m": "Mali",
         "s": "Mali-G57"
+      },
+      {
+        "d": "G57_MC2",
+        "m": "Mali",
+        "s": "Mali-G57 MC2"
       }
     ],
     "folders": [
@@ -40162,7 +40215,7 @@
     "name": "TUNIC"
   },
   "553520": {
-    "config_count": 39,
+    "config_count": 40,
     "devices": [
       {
         "d": "Adreno__TM__730",
@@ -40253,6 +40306,11 @@
         "d": "Immortalis_MC11",
         "m": "G925",
         "s": "Mali-G925-Immortalis MC11"
+      },
+      {
+        "d": "Adreno__TM__740",
+        "m": "F731B",
+        "s": "Adreno (TM) 740"
       }
     ],
     "folders": [
@@ -40399,25 +40457,6 @@
       "Tanki_Online"
     ],
     "name": "Tanki Online"
-  },
-  "5634060": {
-    "config_count": 2,
-    "devices": [
-      {
-        "d": "Adreno__TM__740",
-        "m": "F731B",
-        "s": "Adreno (TM) 740"
-      },
-      {
-        "d": "G68_MC4",
-        "m": "Mali",
-        "s": "Mali-G68 MC4"
-      }
-    ],
-    "folders": [
-      "DP"
-    ],
-    "name": "DP-47"
   },
   "5639770": {
     "config_count": 1,
@@ -44020,7 +44059,7 @@
     "name": "Monster Sanctuary"
   },
   "814380": {
-    "config_count": 107,
+    "config_count": 108,
     "devices": [
       {
         "d": "Adreno__TM__650",
@@ -44061,11 +44100,6 @@
         "d": "Adreno__TM__830",
         "m": "S931B",
         "s": "Adreno (TM) 830"
-      },
-      {
-        "d": "G720_MC7",
-        "m": "Mali",
-        "s": "Mali-G720 MC7"
       },
       {
         "d": "G52_MC2",
@@ -44171,6 +44205,11 @@
         "d": "Adreno__TM__610",
         "m": "25062RN2DE",
         "s": "Adreno (TM) 610"
+      },
+      {
+        "d": "G720_MC7",
+        "m": "Mali",
+        "s": "Mali-G720 MC7"
       },
       {
         "d": "Adreno__TM__710",
@@ -49644,7 +49683,7 @@
     "name": "PES 2012"
   },
   "name:pes-2013": {
-    "config_count": 3499,
+    "config_count": 3500,
     "devices": [
       {
         "d": "G52_MC2",
