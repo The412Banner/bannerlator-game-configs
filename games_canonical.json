@@ -926,7 +926,7 @@
     "name": "Terraria"
   },
   "1057090": {
-    "config_count": 10,
+    "config_count": 11,
     "devices": [
       {
         "d": "Adreno__TM__610",
@@ -967,10 +967,16 @@
         "d": "Adreno__TM__740",
         "m": "2211133C",
         "s": "Adreno (TM) 740"
+      },
+      {
+        "d": "Adreno__TM__740",
+        "m": "S928B",
+        "s": "Adreno (TM) 740"
       }
     ],
     "folders": [
       "Ori_and_the_Will_of_the_Wisps",
+      "Ori",
       "Ori_and_the_will_of_the_wisps"
     ],
     "name": "Ori and the Will of the Wisps"
@@ -6214,12 +6220,17 @@
     "name": "Prince of Persia: Warrior Within\u2122"
   },
   "1351000": {
-    "config_count": 2,
+    "config_count": 3,
     "devices": [
       {
         "d": "G57",
         "m": "Mali",
         "s": "Mali-G57"
+      },
+      {
+        "d": "G52_MC2",
+        "m": "Mali",
+        "s": "Mali-G52 MC2"
       }
     ],
     "folders": [
@@ -8250,12 +8261,17 @@
     "name": "The Signal State"
   },
   "1579730": {
-    "config_count": 1,
+    "config_count": 2,
     "devices": [
       {
         "d": "Adreno__TM__725",
         "m": "RMX3700",
         "s": "Adreno (TM) 725"
+      },
+      {
+        "d": "G68",
+        "m": "Mali",
+        "s": "Mali-G68"
       }
     ],
     "folders": [
@@ -13659,20 +13675,6 @@
     ],
     "name": "Ravenswatch"
   },
-  "2073620": {
-    "config_count": 1,
-    "devices": [
-      {
-        "d": "G57_MC2",
-        "m": "Mali",
-        "s": "Mali-G57 MC2"
-      }
-    ],
-    "folders": [
-      "Arena_Breakout__Infinite"
-    ],
-    "name": "Arena Breakout: Infinite"
-  },
   "2073850": {
     "config_count": 2,
     "devices": [],
@@ -16503,7 +16505,7 @@
     "name": "THE KING OF FIGHTERS 2002 UNLIMITED MATCH"
   },
   "222480": {
-    "config_count": 21,
+    "config_count": 22,
     "devices": [
       {
         "d": "24040RN64Y",
@@ -16543,7 +16545,8 @@
     ],
     "folders": [
       "Resident_Evil_Revelations",
-      "rerev"
+      "rerev",
+      "resident_revelations"
     ],
     "name": "Resident Evil Revelations"
   },
@@ -17152,7 +17155,7 @@
     "name": "Warhammer 40,000: Dawn of War IV"
   },
   "227300": {
-    "config_count": 382,
+    "config_count": 383,
     "devices": [
       {
         "d": "PowerVR_Rogue_GE8320",
@@ -17515,14 +17518,14 @@
         "s": "Mali-G68 MC4"
       },
       {
-        "d": "G57_MC2",
-        "m": "Mali",
-        "s": "Mali-G57 MC2"
-      },
-      {
         "d": "G615_MC6",
         "m": "Mali",
         "s": "Mali-G615 MC6"
+      },
+      {
+        "d": "G57_MC2",
+        "m": "Mali",
+        "s": "Mali-G57 MC2"
       },
       {
         "d": "PowerVR_Rogue_GE8320",
@@ -22795,6 +22798,25 @@
     ],
     "name": "Karos Classic"
   },
+  "2723810": {
+    "config_count": 4,
+    "devices": [
+      {
+        "d": "Adreno__TM__830",
+        "m": "Odin3",
+        "s": "Adreno (TM) 830"
+      },
+      {
+        "d": "Adreno__TM__735",
+        "m": "24069PC21G",
+        "s": "Adreno (TM) 735"
+      }
+    ],
+    "folders": [
+      "SB"
+    ],
+    "name": "SBcatfight game"
+  },
   "272510": {
     "config_count": 12,
     "devices": [
@@ -24146,7 +24168,7 @@
     "name": "Decktamer Demo"
   },
   "287290": {
-    "config_count": 32,
+    "config_count": 31,
     "devices": [
       {
         "d": "G615_MC2",
@@ -24186,8 +24208,7 @@
     ],
     "folders": [
       "Resident_Evil_Revelations_2",
-      "rerev2",
-      "resident_revelations"
+      "rerev2"
     ],
     "name": "Resident Evil Revelations 2"
   },
@@ -25839,6 +25860,11 @@
     "config_count": 27,
     "devices": [
       {
+        "d": "G57",
+        "m": "Mali",
+        "s": "Mali-G57"
+      },
+      {
         "d": "G57_MC2",
         "m": "Mali",
         "s": "Mali-G57 MC2"
@@ -25899,23 +25925,18 @@
         "s": "Adreno (TM) 830"
       },
       {
-        "d": "G57",
-        "m": "Mali",
-        "s": "Mali-G57"
-      },
-      {
         "d": "Adreno__TM__610",
         "m": "23129RA5FL",
         "s": "Adreno (TM) 610"
       }
     ],
     "folders": [
+      "F1",
       "F1_2011",
       "F1_2012",
       "F1_2013",
       "F1_2014",
-      "F1_2015",
-      "F1"
+      "F1_2015"
     ],
     "name": "F1\u00ae 25"
   },
@@ -26572,6 +26593,14 @@
     ],
     "name": "FINAL FANTASY XIV Online Free Trial"
   },
+  "3120600": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "RoomGirl"
+    ],
+    "name": "VR Harem Life ~ Your Room Became a Hang-Out for Girls!? ~"
+  },
   "3121490": {
     "config_count": 1,
     "devices": [
@@ -26783,25 +26812,6 @@
       "Montabi"
     ],
     "name": "Montabi"
-  },
-  "3145740": {
-    "config_count": 4,
-    "devices": [
-      {
-        "d": "Adreno__TM__830",
-        "m": "Odin3",
-        "s": "Adreno (TM) 830"
-      },
-      {
-        "d": "Adreno__TM__735",
-        "m": "24069PC21G",
-        "s": "Adreno (TM) 735"
-      }
-    ],
-    "folders": [
-      "SB"
-    ],
-    "name": "VRider SBK\u2122"
   },
   "314660": {
     "config_count": 1,
@@ -30445,7 +30455,7 @@
     "name": "Quarantine Zone: The Last Check"
   },
   "341960": {
-    "config_count": 22,
+    "config_count": 20,
     "devices": [
       {
         "d": "Adreno__TM__722",
@@ -30486,16 +30496,6 @@
         "d": "G615_MC2",
         "m": "Mali",
         "s": "Mali-G615 MC2"
-      },
-      {
-        "d": "Adreno__TM__740",
-        "m": "F731B",
-        "s": "Adreno (TM) 740"
-      },
-      {
-        "d": "G68_MC4",
-        "m": "Mali",
-        "s": "Mali-G68 MC4"
       }
     ],
     "folders": [
@@ -32287,7 +32287,7 @@
     "name": "TBH: Task Bar Hero"
   },
   "3679080": {
-    "config_count": 14,
+    "config_count": 13,
     "devices": [
       {
         "d": "G68_MC4",
@@ -32308,22 +32308,11 @@
         "d": "G57_MC2",
         "m": "Mali",
         "s": "Mali-G57 MC2"
-      },
-      {
-        "d": "Adreno__TM__740",
-        "m": "2211133C",
-        "s": "Adreno (TM) 740"
-      },
-      {
-        "d": "Adreno__TM__740",
-        "m": "S928B",
-        "s": "Adreno (TM) 740"
       }
     ],
     "folders": [
       "The_Seven_Deadly_Sins__Origin",
-      "oriDE",
-      "Ori"
+      "oriDE"
     ],
     "name": "The Seven Deadly Sins: Origin"
   },
@@ -32913,52 +32902,17 @@
     "name": "SpiritVale"
   },
   "3768760": {
-    "config_count": 5,
+    "config_count": 4,
     "devices": [
-      {
-        "d": "Adreno__TM__825",
-        "m": "25053PC47G",
-        "s": "Adreno (TM) 825"
-      },
-      {
-        "d": "G52_MC2",
-        "m": "Mali",
-        "s": "Mali-G52 MC2"
-      },
-      {
-        "d": "Adreno__TM__830",
-        "m": "NX789S_V1B",
-        "s": "Adreno (TM) 830"
-      },
-      {
-        "d": "Adreno__TM__830",
-        "m": "Odin3",
-        "s": "Adreno (TM) 830"
-      },
       {
         "d": "G720_MC7",
         "m": "Mali",
         "s": "Mali-G720 MC7"
-      },
-      {
-        "d": "G57_MC2",
-        "m": "Mali",
-        "s": "Mali-G57 MC2"
-      },
-      {
-        "d": "Adreno__TM__740",
-        "m": "F946B",
-        "s": "Adreno (TM) 740"
-      },
-      {
-        "d": "Adreno__TM__840",
-        "m": "OPD2514",
-        "s": "Adreno (TM) 840"
       }
     ],
     "folders": [
-      "007_First_Light",
-      "007FirstLight"
+      "007FirstLight",
+      "007_First_Light"
     ],
     "name": "007 First Light"
   },
@@ -33510,14 +33464,6 @@
       "NBA_2K17"
     ],
     "name": "Nba 2K17"
-  },
-  "3858850": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "Hydra"
-    ],
-    "name": "Hydra Heli"
   },
   "3859430": {
     "config_count": 1,
@@ -35695,7 +35641,7 @@
     ],
     "name": "R-Type Dimensions III"
   },
-  "4165910": {
+  "4165890": {
     "config_count": 5,
     "devices": [
       {
@@ -35707,7 +35653,7 @@
     "folders": [
       "Steam"
     ],
-    "name": "Steam Machine"
+    "name": "Steam Frame"
   },
   "418030": {
     "config_count": 1,
@@ -36066,6 +36012,14 @@
     ],
     "name": "Deadlight: Director's Cut"
   },
+  "4241690": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "Hydra"
+    ],
+    "name": "Hydra Heli 2"
+  },
   "424280": {
     "config_count": 1,
     "devices": [
@@ -36119,14 +36073,6 @@
       "Little_Nightmares_Enhanced_Edition"
     ],
     "name": "Little Nightmares"
-  },
-  "4250010": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "RoomGirl"
-    ],
-    "name": "My Roommate is a cute Ghost Girl!?"
   },
   "425220": {
     "config_count": 1,
@@ -39135,7 +39081,7 @@
     "name": "Mimic Party"
   },
   "5067360": {
-    "config_count": 14,
+    "config_count": 12,
     "devices": [
       {
         "d": "Adreno__TM__618",
@@ -39156,11 +39102,6 @@
         "d": "G57",
         "m": "Mali",
         "s": "Mali-G57"
-      },
-      {
-        "d": "Adreno__TM__810",
-        "m": "V2502",
-        "s": "Adreno (TM) 810"
       }
     ],
     "folders": [
@@ -40457,6 +40398,25 @@
       "Tanki_Online"
     ],
     "name": "Tanki Online"
+  },
+  "5634060": {
+    "config_count": 2,
+    "devices": [
+      {
+        "d": "Adreno__TM__740",
+        "m": "F731B",
+        "s": "Adreno (TM) 740"
+      },
+      {
+        "d": "G68_MC4",
+        "m": "Mali",
+        "s": "Mali-G68 MC4"
+      }
+    ],
+    "folders": [
+      "DP"
+    ],
+    "name": "DP-47"
   },
   "5639770": {
     "config_count": 1,
@@ -45524,6 +45484,20 @@
       "LEGO_STAR_WARS_SKYWALKER_SAGA"
     ],
     "name": "LEGO\u00ae Star Wars\u2122: The Skywalker Saga"
+  },
+  "920490": {
+    "config_count": 2,
+    "devices": [
+      {
+        "d": "Adreno__TM__810",
+        "m": "V2502",
+        "s": "Adreno (TM) 810"
+      }
+    ],
+    "folders": [
+      "Driver"
+    ],
+    "name": "Driver Booster for Steam"
   },
   "921570": {
     "config_count": 10,
