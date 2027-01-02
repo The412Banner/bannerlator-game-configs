@@ -577,7 +577,7 @@
     "name": "Torchlight Iii"
   },
   "1030300": {
-    "config_count": 58,
+    "config_count": 59,
     "devices": [
       {
         "d": "Adreno__TM__610",
@@ -675,14 +675,14 @@
         "s": "Adreno (TM) 710"
       },
       {
-        "d": "G52_MC2",
-        "m": "Mali",
-        "s": "Mali-G52 MC2"
-      },
-      {
         "d": "G720_MC7",
         "m": "Mali",
         "s": "Mali-G720 MC7"
+      },
+      {
+        "d": "G52_MC2",
+        "m": "Mali",
+        "s": "Mali-G52 MC2"
       },
       {
         "d": "G610_MC2",
@@ -10528,7 +10528,7 @@
     "name": "Crab Game"
   },
   "1790600": {
-    "config_count": 188,
+    "config_count": 189,
     "devices": [
       {
         "d": "Adreno__TM__750",
@@ -10764,6 +10764,11 @@
         "d": "Adreno__TM__610",
         "m": "A057M",
         "s": "Adreno (TM) 610"
+      },
+      {
+        "d": "Adreno__TM__644",
+        "m": "NX9",
+        "s": "Adreno (TM) 644"
       },
       {
         "d": "Adreno__TM__830",
@@ -11066,7 +11071,7 @@
     "name": "Harvestella"
   },
   "1817070": {
-    "config_count": 31,
+    "config_count": 32,
     "devices": [
       {
         "d": "Adreno__TM__840",
@@ -11166,7 +11171,8 @@
     ],
     "folders": [
       "Marvel_s_Spider-Man_Remastered",
-      "REM"
+      "REM",
+      "Spider-man_Remastered"
     ],
     "name": "Marvel\u2019s Spider-Man Remastered"
   },
@@ -14563,7 +14569,7 @@
     "name": "Outcore: Desktop Adventure: The Amazing Super Duper Ultra Hyper Mama Mia Papa Pipa Wawa Wee Waa Five Shekel Kosher Falafel Deluxe Extra Sugoi Mega Kawaii Gold Diamond Nirosta Plastic Director's Cut Special Edition Supporter Pack Plus PLUS"
   },
   "2129530": {
-    "config_count": 14,
+    "config_count": 15,
     "devices": [
       {
         "d": "G57",
@@ -14589,6 +14595,11 @@
         "d": "Adreno__TM__825",
         "m": "25053PC47G",
         "s": "Adreno (TM) 825"
+      },
+      {
+        "d": "256",
+        "m": "8",
+        "s": "PowerVR B-Series BXM-8-256"
       },
       {
         "d": "Adreno__TM__830",
@@ -18000,7 +18011,7 @@
     "name": "Sky: Children of the Light"
   },
   "232890": {
-    "config_count": 14,
+    "config_count": 13,
     "devices": [
       {
         "d": "PowerVR_Rogue_GE8320",
@@ -18014,8 +18025,7 @@
       }
     ],
     "folders": [
-      "__Stronghold_Crusader",
-      "Stronghold_Crusader_HD"
+      "__Stronghold_Crusader"
     ],
     "name": "Stronghold Crusader 2"
   },
@@ -21921,7 +21931,7 @@
     "name": "Subnautica"
   },
   "2651280": {
-    "config_count": 28,
+    "config_count": 27,
     "devices": [
       {
         "d": "Adreno__TM__619",
@@ -21977,19 +21987,13 @@
         "d": "Adreno__TM__730",
         "m": "motorola_edge_30_ultra",
         "s": "Adreno (TM) 730"
-      },
-      {
-        "d": "G615_MC6",
-        "m": "Mali",
-        "s": "Mali-G615 MC6"
       }
     ],
     "folders": [
       "Activision_Spider-Man_3",
       "Marvel_s_Spider-Man_2",
       "Spider-Man_3",
-      "Spider-Man",
-      "Spider-man_Remastered"
+      "Spider-Man"
     ],
     "name": "Marvel's Spider-Man 2"
   },
@@ -26601,14 +26605,6 @@
     ],
     "name": "FINAL FANTASY XIV Online Free Trial"
   },
-  "3120600": {
-    "config_count": 1,
-    "devices": [],
-    "folders": [
-      "RoomGirl"
-    ],
-    "name": "VR Harem Life ~ Your Room Became a Hang-Out for Girls!? ~"
-  },
   "3121490": {
     "config_count": 1,
     "devices": [
@@ -27386,6 +27382,20 @@
       "DreamEcho___________________________________________________"
     ],
     "name": "DreamEcho"
+  },
+  "3230430": {
+    "config_count": 1,
+    "devices": [
+      {
+        "d": "Adreno__TM__730",
+        "m": "CPH2521",
+        "s": "Adreno (TM) 730"
+      }
+    ],
+    "folders": [
+      "AT"
+    ],
+    "name": "Atomic Heart: The CUBE"
   },
   "323190": {
     "config_count": 2,
@@ -32582,16 +32592,9 @@
     "name": "Yakuza Kiwami 2"
   },
   "3722330": {
-    "config_count": 2,
-    "devices": [
-      {
-        "d": "Adreno__TM__730",
-        "m": "CPH2521",
-        "s": "Adreno (TM) 730"
-      }
-    ],
+    "config_count": 1,
+    "devices": [],
     "folders": [
-      "AT",
       "SHIFT"
     ],
     "name": "Shift At Midnight"
@@ -35247,6 +35250,14 @@
     ],
     "name": "Stronghold 2: Steam Edition"
   },
+  "40970": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "Stronghold_Crusader_HD"
+    ],
+    "name": "Stronghold Crusader HD (2012)"
+  },
   "409710": {
     "config_count": 5,
     "devices": [
@@ -35689,7 +35700,7 @@
     ],
     "name": "R-Type Dimensions III"
   },
-  "4165890": {
+  "4165910": {
     "config_count": 5,
     "devices": [
       {
@@ -35701,7 +35712,7 @@
     "folders": [
       "Steam"
     ],
-    "name": "Steam Frame"
+    "name": "Steam Machine"
   },
   "418030": {
     "config_count": 1,
@@ -36113,6 +36124,14 @@
       "Little_Nightmares_Enhanced_Edition"
     ],
     "name": "Little Nightmares"
+  },
+  "4250010": {
+    "config_count": 1,
+    "devices": [],
+    "folders": [
+      "RoomGirl"
+    ],
+    "name": "My Roommate is a cute Ghost Girl!?"
   },
   "425220": {
     "config_count": 1,
@@ -36894,11 +36913,10 @@
     "name": "This Is the Police"
   },
   "4439810": {
-    "config_count": 3,
+    "config_count": 1,
     "devices": [],
     "folders": [
-      "Forza_Horizon_2_____________________________________________",
-      "Forza_Horizon_2"
+      "Forza_Horizon_2_____________________________________________"
     ],
     "name": "Forza Horizon 6 2024 Koenigsegg Gemera"
   },
@@ -38501,6 +38519,20 @@
     ],
     "name": "Autorun"
   },
+  "4918300": {
+    "config_count": 1,
+    "devices": [
+      {
+        "d": "Adreno__TM__840",
+        "m": "NX809J",
+        "s": "Adreno (TM) 840"
+      }
+    ],
+    "folders": [
+      "WheelMan____________________________________________________"
+    ],
+    "name": "The Wheelchair Man 2"
+  },
   "492720": {
     "config_count": 1,
     "devices": [],
@@ -39187,6 +39219,14 @@
       "The_Rhapsody_of_Zephyr_Remastered"
     ],
     "name": "The Rhapsody of Zephyr Remastered"
+  },
+  "5104170": {
+    "config_count": 2,
+    "devices": [],
+    "folders": [
+      "Forza_Horizon_2"
+    ],
+    "name": "Forza Horizon 6 2025 Ford Mustang GTD"
   },
   "510500": {
     "config_count": 1,
